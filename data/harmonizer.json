@@ -1,13 +1,13 @@
 {
-  "market_score": 38.8,
+  "market_score": 39.9,
   "stance": "Temkinli Risk-Off",
   "confidence": 75.0,
   "component_scores": {
     "macro": 31.0,
     "credit": 5,
     "options": 60,
-    "crypto": 43.1,
-    "crypto_derivatives": 31,
+    "crypto": 45.1,
+    "crypto_derivatives": 43,
     "equities": 56.2,
     "news": 50
   },
@@ -19,32 +19,39 @@
   "news_analysis": {
     "score": 50,
     "tone": "Karışık / Nötr",
-    "summary": "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 0 risk artırıcı, 12 nötr/karışık benzersiz başlık. Haber skoru 50/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
+    "summary": "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 0 risk artırıcı, 10 nötr/karışık benzersiz başlık. Haber skoru 50/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
     "positive_count": 0,
     "negative_count": 0,
-    "neutral_count": 12,
-    "headline_count": 12,
-    "unique_story_count": 12,
+    "neutral_count": 10,
+    "headline_count": 10,
+    "unique_story_count": 10,
     "article_context_count": 0,
     "topic_summaries": [
       {
         "topic": "Bitcoin",
         "tone": "karışık",
         "count": 10,
-        "digest": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization | Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+        "digest": "ana piyasa founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’ | Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042."
-      },
-      {
-        "topic": "Makro / Fed / Hazine",
-        "tone": "karışık",
-        "count": 2,
-        "digest": "ABD tarafından bugün açıklanan ikinci tahmine göre, reel gayri safi yurt içi hasıla (GSYİH), 2026 yılının üçüncü çeyreğinde (Temmuz, Ağustos ve Eylül) yıllık yüzde 4,3 oranında arttı. Reel GSYİH, öncelikle yatırım ve tüketici harcamalarındaki yukarı yönlü revizyonları yansıtarak, ön tahminden 0,9… | küçük:not(.mime-type) { display: blok; yazı tipi boyutu: %85; } ABD tarafından bugün açıklanan tahminlere göre kişisel gelir Ekim ayında 201,8 milyar dolar (aylık oranda yüzde 0,7) arttı. ABD tarafından bugün açıklanan tahminlere göre kişisel gelir Ekim ayında 201,8 milyar dolar (aylık oranda yüzde…",
-        "interpretation": "Enflasyon-büyüme dengesi ve Fed faiz patikası üzerinden geniş piyasayı etkiler.",
-        "data_confirmation": "Makro skor 31/100; 30Y değişim -0.07 puan."
+        "data_confirmation": "BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060."
       }
     ],
     "important_news": [
+      {
+        "title": "ana piyasa founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+        "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+        "published_at": "2026-11-29T12:43:57+00:00",
+        "topic": "Bitcoin",
+        "theme": "crypto",
+        "impact_score": 0,
+        "impact": "Nötr / karışık",
+        "brief_summary": "ana piyasa founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+        "summary_mode": "headline_only",
+        "read_mode": "trusted_feed_headline",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060.",
+        "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
+        "data_confirmation": "BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060."
+      },
       {
         "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
         "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
@@ -56,9 +63,9 @@
         "brief_summary": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
         "summary_mode": "headline_only",
         "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042.",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060.",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042."
+        "data_confirmation": "BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060."
       },
       {
         "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
@@ -86,9 +93,9 @@
         "brief_summary": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
         "summary_mode": "headline_only",
         "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042.",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060.",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042."
+        "data_confirmation": "BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060."
       },
       {
         "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
@@ -101,9 +108,9 @@
         "brief_summary": "Trump-linked crypto token WLFI plunges 50% to record lows",
         "summary_mode": "headline_only",
         "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042.",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060.",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042."
+        "data_confirmation": "BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060."
       },
       {
         "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
@@ -116,9 +123,9 @@
         "brief_summary": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
         "summary_mode": "headline_only",
         "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042.",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060.",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042."
+        "data_confirmation": "BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060."
       },
       {
         "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
@@ -131,31 +138,17 @@
         "brief_summary": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
         "summary_mode": "headline_only",
         "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042.",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060.",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042."
-      },
-      {
-        "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-        "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-        "published_at": "2026-11-27T11:34:37+00:00",
-        "topic": "Bitcoin",
-        "theme": "crypto",
-        "impact_score": 0,
-        "impact": "Nötr / karışık",
-        "brief_summary": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-        "summary_mode": "headline_only",
-        "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042.",
-        "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %+1.2; OI-ağırlıklı funding %+0.0042."
+        "data_confirmation": "BTC 24s %+1.6; çoklu-borsa OI 24s %+4.2; OI-ağırlıklı funding %+0.0060."
       }
     ],
     "principle": "Her haberde önce 'ne oldu?' kısa özeti, sonra piyasa etkisi ve mevcut veri teyidi gösterilir. Haber tek başına pozisyon sinyali değildir."
   },
   "supportive_factors": [
     "GDPNow büyüme momentumu resesyon baskısını kısa vadede azaltıyor.",
-    "TGA düşüyor; Hazine harcaması sisteme kısa vadeli likidite bırakıyor."
+    "TGA düşüyor; Hazine harcaması sisteme kısa vadeli likidite bırakıyor.",
+    "vadeli piyasa ve vadeli piyasa funding pozitif ama aşırı değil; perp talebi şimdilik kontrollü."
   ],
   "risk_factors": [
     "Enflasyon seviyesi hâlâ makro rahatlama alanını sınırlıyor.",
@@ -163,13 +156,12 @@
     "ON RRP tamponu neredeyse tükenmiş; yeni Hazine arzını absorbe edecek eski likidite yastığı çok daha küçük.",
     "Kredi döngüsü Contraction (Kriz); kredi rejimi risk iştahını sınırlıyor.",
     "CCC spreadi %14.17 ve son 3 ayda +3.75 puan genişledi; düşük kaliteli kredide gizli stres var.",
-    "Kripto opsiyon IV Rank %90; oynaklık tarihsel olarak yüksek, yükselişi kovalamak riskli.",
     "Funding örneklerinin %90'ı pozitif; long tarafında kalabalıklaşma riski artmış."
   ],
   "cross_asset_read": [
-    "Kriptoda spot momentum: BTC 24s %-1.2, ETH %-1.3.",
+    "Kriptoda spot momentum: BTC 24s %+1.6, ETH %+1.3.",
     "Teknoloji içinde genişlik zayıf; bazı yüksek beta hisselerde sert satış varken endeks resmi daha sakin.",
-    "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 0 risk artırıcı, 12 nötr/karışık benzersiz başlık. Haber skoru 50/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
+    "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 0 risk artırıcı, 10 nötr/karışık benzersiz başlık. Haber skoru 50/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
     "Resmi Treasury tentative buyback takviminde 18 operasyon kaydı otomatik izlendi; operasyon duyurusu takvimi supersede edebilir."
   ],
   "investment_view": {
@@ -364,7 +356,7 @@
     "note": "Tentative schedule planlamadır; preliminary/final announcement ve sonuçlar operasyon günü önceliklidir. Treasury buyback, Fed QE ile aynı mekanizma değildir.",
     "schedule_count": 18,
     "result_count": 0,
-    "generated_at": "2026-11-29T04:47:51.322212+00:00"
+    "generated_at": "2026-11-29T18:28:15.437068+00:00"
   },
   "buyback_news": [],
   "agent_status": {
@@ -379,5 +371,5 @@
     "news": "ok"
   },
   "method": "9 uzman ajan -> normalize alt skorlar -> haber kısa özeti + piyasa etkisi -> veri kalitesi cezası -> mekanizma + on-chain + çapraz-borsa türev + çapraz-varlık yorum katmanı.",
-  "generated_at": "2026-11-29T04:44:06.490607+00:00"
+  "generated_at": "2026-11-29T18:24:28.956970+00:00"
 }
