@@ -1,54 +1,54 @@
 {
   "movers": [
     {
-      "symbol": "BCH",
-      "name": "Bitcoin Cash",
-      "coingecko_id": "bitcoin-cash",
+      "symbol": "HBAR",
+      "name": "Hedera",
+      "coingecko_id": "hedera-hashgraph",
       "exchange": "ana piyasa",
-      "exchange_symbol": "BCHUSDT",
-      "price": 215.54,
-      "change_24h": 2.45774,
-      "volume_zscore_15m": 3.0679949259379495,
-      "pine_z_delta_15m": 3.6460459894818884,
-      "pine_raw_delta_15m_base": 605.091,
-      "pine_delta_mean_20": 51.137750000000004,
-      "pine_delta_stdev_20": 151.93260084980938,
+      "exchange_symbol": "HBARUSDT",
+      "price": 0.05066,
+      "change_24h": -3.83319,
+      "volume_zscore_15m": 2.6864273731199395,
+      "pine_z_delta_15m": 3.172913164827059,
+      "pine_raw_delta_15m_base": 1150342.0,
+      "pine_delta_mean_20": 181744.5,
+      "pine_delta_stdev_20": 305270.7243101605,
       "zscore_length": 20,
       "zscore_volume_type": "base_asset_volume",
-      "base_volume_15m": 636.665,
-      "base_volume_mean_20": 160.30495,
-      "base_volume_stdev_20": 155.26754818682332,
-      "volume_15m_usd": 137112.9189,
-      "buyer_share_pct": 80.12498769727526,
-      "taker_buy_15m_usd": 109861.7094,
-      "taker_sell_15m_usd": 27251.209499999983,
-      "spot_delta_15m_usd": 82610.49990000002,
-      "price_change_15m_pct": 0.4184100418409997,
+      "base_volume_15m": 2453764.0,
+      "base_volume_mean_20": 851454.6,
+      "base_volume_stdev_20": 596446.2006427235,
+      "volume_15m_usd": 124387.64815,
+      "buyer_share_pct": 77.70656208841585,
+      "taker_buy_15m_usd": 96657.36504,
+      "taker_sell_15m_usd": 27730.28310999999,
+      "spot_delta_15m_usd": 68927.08193000001,
+      "price_change_15m_pct": 0.019708316909738954,
       "price_candle_green": true,
       "cvd_last3": [
         {
-          "ts": 1796099400000,
-          "delta_usd": -396.2727999999988,
-          "green": false
+          "ts": 1796193000000,
+          "delta_usd": 14040.904349999997,
+          "green": true
         },
         {
-          "ts": 1796100300000,
-          "delta_usd": -1560.2126999999991,
-          "green": false
+          "ts": 1796193900000,
+          "delta_usd": 23117.945030000003,
+          "green": true
         },
         {
-          "ts": 1796101200000,
-          "delta_usd": 82610.49990000002,
+          "ts": 1796194800000,
+          "delta_usd": 68927.08193000001,
           "green": true
         }
       ],
-      "cvd_green_count_3": 1,
-      "cvd_green_streak": 1,
-      "cvd_45m_delta_usd": 80654.01440000003,
-      "cvd_note": "✅ Pine Z-Delta + true Spot CVD aynı yönde",
-      "signal_score": 10.076539685147365,
+      "cvd_green_count_3": 3,
+      "cvd_green_streak": 3,
+      "cvd_45m_delta_usd": 106085.93131000001,
+      "cvd_note": "✅ Pine Z-Delta + true Spot CVD teyitli · son 3×15dk CVD yeşil",
+      "signal_score": 9.679996746788582,
       "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
-      "signal_time_utc": "2026-12-01T05:00:00+00:00"
+      "signal_time_utc": "2026-12-02T07:00:00+00:00"
     }
   ],
   "window": "15m",
@@ -69,5 +69,5 @@
   "zscore_formula": "z = (X_current - mean(X_last20_including_current)) / population_stdev(X_last20_including_current)",
   "pine_delta_formula": "raw_delta_15m = sum(1m volume * (+1 if close>=open else -1)); z_delta = zscore(raw_delta_15m, 20)",
   "cvd_rule": "True Spot CVD = taker-buy quote - taker-sell quote; Pine Z-Delta ile karıştırılmaz, ek teyit olarak kullanılır.",
-  "generated_at": "2026-12-01T05:19:56.647210+00:00"
+  "generated_at": "2026-12-02T07:24:59.259369+00:00"
 }
