@@ -1,15 +1,15 @@
 {
-  "market_score": 42.0,
+  "market_score": 37.2,
   "stance": "Temkinli Risk-Off",
   "confidence": 75.0,
   "component_scores": {
-    "macro": 32.6,
+    "macro": 33.8,
     "credit": 5,
-    "options": 68,
-    "crypto": 44.8,
-    "crypto_derivatives": 43,
-    "equities": 68.9,
-    "news": 47
+    "options": 32,
+    "crypto": 37.3,
+    "crypto_derivatives": 31,
+    "equities": 71.8,
+    "news": 50
   },
   "plain_summary": [
     "Ana görüş: aşağı yönlü risk belirginleşmiş durumda. Yeni risk eklemek yerine pozisyon boyutunu küçültmek ve savunmayı artırmak daha uygun.",
@@ -17,160 +17,160 @@
     "Görüşü güçlendirecek teyit: CCC ve IG spreadleri yeniden daralmaya başlar, HY düşük kalırsa risk artırma teyidi. Görüşü bozacak sinyal: HY OAS %4.0 üzerine çıkar veya kredi döngüsü Late Cycle/Contraction'a dönerse riski azalt."
   ],
   "news_analysis": {
-    "score": 47,
+    "score": 50,
     "tone": "Karışık / Nötr",
-    "summary": "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 1 risk artırıcı, 11 nötr/karışık benzersiz başlık. Haber skoru 47/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
+    "summary": "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 0 risk artırıcı, 13 nötr/karışık benzersiz başlık. Haber skoru 50/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
     "positive_count": 0,
-    "negative_count": 1,
-    "neutral_count": 11,
-    "headline_count": 12,
-    "unique_story_count": 12,
+    "negative_count": 0,
+    "neutral_count": 13,
+    "headline_count": 13,
+    "unique_story_count": 13,
     "article_context_count": 0,
     "topic_summaries": [
       {
         "topic": "Bitcoin",
-        "tone": "risk artırıcı",
+        "tone": "karışık",
         "count": 10,
-        "digest": "ana piyasa serves North Korean hackers a court order via 23,444 tiny bitcoin payments | Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+        "digest": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears | South Korea delays crypto income tax for fourth time",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %-2.8; OI-ağırlıklı funding %+0.0037."
+        "data_confirmation": "BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014."
       },
       {
         "topic": "Makro / Fed / Hazine",
         "tone": "karışık",
-        "count": 2,
-        "digest": "Salı günü Federal Rezerv Kurulu, ABD'ye izin verecek bir kurala son şeklini verdi. Nihai kural, Federal Kayıt'ta yayınlandıktan 30 gün sonra yürürlüğe girecek. | Çalışma İstatistikleri Bürosu, çalışma ekonomisi ve istatistiklerinin geniş alanında Federal Hükümetin başlıca bilgi toplama kurumudur. Ekim ayında açılan iş sayısı pek değişmeyerek 7,7 milyon oldu.",
+        "count": 3,
+        "digest": "Çalışma İstatistikleri Bürosu, çalışma ekonomisi ve istatistiklerinin geniş alanında Federal Hükümetin başlıca bilgi toplama kurumudur. 2025'in ikinci çeyreğinden 2026'nın ikinci çeyreğine kadar ortalama haftalık ücretlerde yüzde 19,8 ile en büyük ilçe yüzdesi artışı Santa Clara, CA'da görüldü. | ABD tarafından bugün açıklanan tahminlere göre, gerçek gayri safi yurt içi hasıla (GSYİH) 2025 yılında 2.131 ilçede arttı, 947 ilçede azaldı ve 37 ilçede değişmedi. Gerçek GSYH'deki yüzde değişim Esmeralda County, NV'de yüzde 127,2'lik bir artıştan Haskell County, KS'de yüzde 32,4'lük bir düşüşe…",
         "interpretation": "Enflasyon-büyüme dengesi ve Fed faiz patikası üzerinden geniş piyasayı etkiler.",
-        "data_confirmation": "Makro skor 33/100; 30Y değişim -0.06 puan."
+        "data_confirmation": "Makro skor 34/100; 30Y değişim +0.09 puan."
       }
     ],
     "important_news": [
       {
-        "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
-        "link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
-        "published_at": "2026-12-01T11:43:15+00:00",
-        "topic": "Bitcoin",
-        "theme": "crypto",
-        "impact_score": -1,
-        "impact": "Risk artırıcı",
-        "brief_summary": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
-        "summary_mode": "headline_only",
-        "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada risk artırıcı. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-1.2; çoklu-borsa OI 24s %-2.8; OI-ağırlıklı funding %+0.0037.",
-        "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %-2.8; OI-ağırlıklı funding %+0.0037."
-      },
-      {
-        "title": "ana piyasa serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-        "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-        "published_at": "2026-12-02T07:03:17+00:00",
+        "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+        "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+        "published_at": "2026-12-03T11:48:26+00:00",
         "topic": "Bitcoin",
         "theme": "crypto",
         "impact_score": 0,
         "impact": "Nötr / karışık",
-        "brief_summary": "ana piyasa serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+        "brief_summary": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
         "summary_mode": "headline_only",
         "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-1.2; çoklu-borsa OI 24s %-2.8; OI-ağırlıklı funding %+0.0037.",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014.",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %-2.8; OI-ağırlıklı funding %+0.0037."
+        "data_confirmation": "BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014."
       },
       {
-        "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-        "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-        "published_at": "2026-12-02T05:16:57+00:00",
+        "title": "South Korea delays crypto income tax for fourth time",
+        "link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+        "published_at": "2026-12-03T11:18:48+00:00",
         "topic": "Bitcoin",
         "theme": "crypto",
         "impact_score": 0,
         "impact": "Nötr / karışık",
-        "brief_summary": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+        "brief_summary": "South Korea delays crypto income tax for fourth time",
         "summary_mode": "headline_only",
         "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-1.2; çoklu-borsa OI 24s %-2.8; OI-ağırlıklı funding %+0.0037.",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014.",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %-2.8; OI-ağırlıklı funding %+0.0037."
+        "data_confirmation": "BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014."
       },
       {
-        "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-        "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-        "published_at": "2026-12-02T04:49:30+00:00",
+        "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+        "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+        "published_at": "2026-12-03T10:27:34+00:00",
         "topic": "Bitcoin",
         "theme": "crypto",
         "impact_score": 0,
         "impact": "Nötr / karışık",
-        "brief_summary": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+        "brief_summary": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
         "summary_mode": "headline_only",
         "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-1.2; çoklu-borsa OI 24s %-2.8; OI-ağırlıklı funding %+0.0037.",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014.",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %-2.8; OI-ağırlıklı funding %+0.0037."
+        "data_confirmation": "BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014."
       },
       {
-        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-        "published_at": "2026-12-01T21:00:00+00:00",
-        "topic": "Makro / Fed / Hazine",
+        "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+        "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+        "published_at": "2026-12-03T10:00:49+00:00",
+        "topic": "Bitcoin",
+        "theme": "crypto",
+        "impact_score": 0,
+        "impact": "Nötr / karışık",
+        "brief_summary": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+        "summary_mode": "headline_only",
+        "read_mode": "trusted_feed_headline",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014.",
+        "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
+        "data_confirmation": "BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014."
+      },
+      {
+        "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
+        "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+        "published_at": "2026-12-03T08:56:27+00:00",
+        "topic": "Bitcoin",
         "theme": "macro",
         "impact_score": 0,
         "impact": "Nötr / karışık",
-        "brief_summary": "Salı günü Federal Rezerv Kurulu, ABD'ye izin verecek bir kurala son şeklini verdi. Nihai kural, Federal Kayıt'ta yayınlandıktan 30 gün sonra yürürlüğe girecek.",
-        "summary_mode": "article_context",
-        "read_mode": "publisher_article",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Büyüme-enflasyon dengesi üzerinden Fed faiz patikasını etkiler; düşük enflasyon/sağlam büyüme risk varlıkları için olumlu, tersi olumsuzdur. Veri teyidi: Makro skor 33/100; 30Y değişim -0.06 puan.",
+        "brief_summary": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
+        "summary_mode": "headline_only",
+        "read_mode": "trusted_feed_headline",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Büyüme-enflasyon dengesi üzerinden Fed faiz patikasını etkiler; düşük enflasyon/sağlam büyüme risk varlıkları için olumlu, tersi olumsuzdur. Veri teyidi: Makro skor 34/100; 30Y değişim +0.09 puan.",
         "interpretation": "Enflasyon-büyüme dengesi ve Fed faiz patikası üzerinden geniş piyasayı etkiler.",
-        "data_confirmation": "Makro skor 33/100; 30Y değişim -0.06 puan."
+        "data_confirmation": "Makro skor 34/100; 30Y değişim +0.09 puan."
       },
       {
-        "title": "Major Economic Indicators Latest Numbers",
-        "link": "https://www.bls.gov/",
-        "published_at": "2026-12-01T15:00:17+00:00",
-        "topic": "Makro / Fed / Hazine",
-        "theme": "macro",
-        "impact_score": 0,
-        "impact": "Nötr / karışık",
-        "brief_summary": "Çalışma İstatistikleri Bürosu, çalışma ekonomisi ve istatistiklerinin geniş alanında Federal Hükümetin başlıca bilgi toplama kurumudur. Ekim ayında açılan iş sayısı pek değişmeyerek 7,7 milyon oldu.",
-        "summary_mode": "article_context",
-        "read_mode": "publisher_article",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Büyüme-enflasyon dengesi üzerinden Fed faiz patikasını etkiler; düşük enflasyon/sağlam büyüme risk varlıkları için olumlu, tersi olumsuzdur. Veri teyidi: Makro skor 33/100; 30Y değişim -0.06 puan.",
-        "interpretation": "Enflasyon-büyüme dengesi ve Fed faiz patikası üzerinden geniş piyasayı etkiler.",
-        "data_confirmation": "Makro skor 33/100; 30Y değişim -0.06 puan."
-      },
-      {
-        "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-        "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-        "published_at": "2026-12-01T14:05:47+00:00",
+        "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+        "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+        "published_at": "2026-12-03T07:28:07+00:00",
         "topic": "Bitcoin",
         "theme": "crypto",
         "impact_score": 0,
         "impact": "Nötr / karışık",
-        "brief_summary": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+        "brief_summary": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
         "summary_mode": "headline_only",
         "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-1.2; çoklu-borsa OI 24s %-2.8; OI-ağırlıklı funding %+0.0037.",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014.",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-1.2; çoklu-borsa OI 24s %-2.8; OI-ağırlıklı funding %+0.0037."
+        "data_confirmation": "BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014."
+      },
+      {
+        "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+        "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+        "published_at": "2026-12-03T06:46:21+00:00",
+        "topic": "Bitcoin",
+        "theme": "crypto",
+        "impact_score": 0,
+        "impact": "Nötr / karışık",
+        "brief_summary": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+        "summary_mode": "headline_only",
+        "read_mode": "trusted_feed_headline",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014.",
+        "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
+        "data_confirmation": "BTC 24s %-13.2; çoklu-borsa OI 24s %-3.8; OI-ağırlıklı funding %-0.0014."
       }
     ],
     "principle": "Her haberde önce 'ne oldu?' kısa özeti, sonra piyasa etkisi ve mevcut veri teyidi gösterilir. Haber tek başına pozisyon sinyali değildir."
   },
   "supportive_factors": [
     "GDPNow büyüme momentumu resesyon baskısını kısa vadede azaltıyor.",
-    "TGA düşüyor; Hazine harcaması sisteme kısa vadeli likidite bırakıyor.",
-    "vadeli piyasa ve vadeli piyasa funding pozitif ama aşırı değil; perp talebi şimdilik kontrollü."
+    "TGA düşüyor; Hazine harcaması sisteme kısa vadeli likidite bırakıyor."
   ],
   "risk_factors": [
     "Enflasyon seviyesi hâlâ makro rahatlama alanını sınırlıyor.",
     "10 yıllık reel faiz yüksek; uzun duration teknoloji/hisse değerlemeleri için yapısal baskı oluşturabilir.",
     "ON RRP tamponu neredeyse tükenmiş; yeni Hazine arzını absorbe edecek eski likidite yastığı çok daha küçük.",
     "Kredi döngüsü Contraction (Kriz); kredi rejimi risk iştahını sınırlıyor.",
-    "CCC spreadi %13.71 ve son 3 ayda +3.18 puan genişledi; düşük kaliteli kredide gizli stres var.",
+    "CCC spreadi %13.53 ve son 3 ayda +3.02 puan genişledi; düşük kaliteli kredide gizli stres var.",
+    "Kripto opsiyon IV Rank %100; oynaklık tarihsel olarak yüksek, yükselişi kovalamak riskli.",
     "Funding örneklerinin %90'ı pozitif; long tarafında kalabalıklaşma riski artmış."
   ],
   "cross_asset_read": [
-    "Kriptoda spot momentum: BTC 24s %-1.2, ETH %-1.9.",
+    "Kriptoda spot momentum: BTC 24s %-13.2, ETH %-10.1.",
     "Teknoloji içinde genişlik zayıf; bazı yüksek beta hisselerde sert satış varken endeks resmi daha sakin.",
-    "Altın %+2.8; savunma/enflasyon hedge talebi aynı anda güçlü.",
-    "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 1 risk artırıcı, 11 nötr/karışık benzersiz başlık. Haber skoru 47/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
+    "Altın %+2.7; savunma/enflasyon hedge talebi aynı anda güçlü.",
+    "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 0 risk artırıcı, 13 nötr/karışık benzersiz başlık. Haber skoru 50/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
     "Resmi Treasury tentative buyback takviminde 18 operasyon kaydı otomatik izlendi; operasyon duyurusu takvimi supersede edebilir."
   ],
   "investment_view": {
@@ -365,7 +365,7 @@
     "note": "Tentative schedule planlamadır; preliminary/final announcement ve sonuçlar operasyon günü önceliklidir. Treasury buyback, Fed QE ile aynı mekanizma değildir.",
     "schedule_count": 18,
     "result_count": 0,
-    "generated_at": "2026-12-02T07:28:43.007016+00:00"
+    "generated_at": "2026-12-03T12:14:17.949470+00:00"
   },
   "buyback_news": [],
   "agent_status": {
@@ -380,5 +380,5 @@
     "news": "ok"
   },
   "method": "9 uzman ajan -> normalize alt skorlar -> haber kısa özeti + piyasa etkisi -> veri kalitesi cezası -> mekanizma + on-chain + çapraz-borsa türev + çapraz-varlık yorum katmanı.",
-  "generated_at": "2026-12-02T07:24:59.259369+00:00"
+  "generated_at": "2026-12-03T12:10:34.662265+00:00"
 }
