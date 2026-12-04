@@ -1,15 +1,15 @@
 {
-  "market_score": 38.4,
+  "market_score": 39.3,
   "stance": "Temkinli Risk-Off",
   "confidence": 75.0,
   "component_scores": {
-    "macro": 33.8,
+    "macro": 33.6,
     "credit": 5,
-    "options": 32,
-    "crypto": 44.0,
-    "crypto_derivatives": 32,
-    "equities": 78.8,
-    "news": 50
+    "options": 60,
+    "crypto": 46.1,
+    "crypto_derivatives": 33,
+    "equities": 53.4,
+    "news": 47
   },
   "plain_summary": [
     "Ana görüş: aşağı yönlü risk belirginleşmiş durumda. Yeni risk eklemek yerine pozisyon boyutunu küçültmek ve savunmayı artırmak daha uygun.",
@@ -17,138 +17,138 @@
     "Görüşü güçlendirecek teyit: CCC ve IG spreadleri yeniden daralmaya başlar, HY düşük kalırsa risk artırma teyidi. Görüşü bozacak sinyal: HY OAS %4.0 üzerine çıkar veya kredi döngüsü Late Cycle/Contraction'a dönerse riski azalt."
   ],
   "news_analysis": {
-    "score": 50,
+    "score": 47,
     "tone": "Karışık / Nötr",
-    "summary": "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 0 risk artırıcı, 13 nötr/karışık benzersiz başlık. Haber skoru 50/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
-    "positive_count": 0,
-    "negative_count": 0,
-    "neutral_count": 13,
+    "summary": "Son 96 saatte haber akışı karışık / nötr: 1 destekleyici, 2 risk artırıcı, 10 nötr/karışık benzersiz başlık. Haber skoru 47/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
+    "positive_count": 1,
+    "negative_count": 2,
+    "neutral_count": 10,
     "headline_count": 13,
     "unique_story_count": 13,
     "article_context_count": 0,
     "topic_summaries": [
       {
         "topic": "Bitcoin",
-        "tone": "karışık",
+        "tone": "risk artırıcı",
         "count": 10,
-        "digest": "Quantum scare makes bitcoin nearly 3 times more risky than gold | Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+        "digest": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years | Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014."
+        "data_confirmation": "BTC 24s %-3.8; çoklu-borsa OI 24s %-2.7; OI-ağırlıklı funding %+0.0085."
       },
       {
         "topic": "Makro / Fed / Hazine",
         "tone": "karışık",
         "count": 3,
-        "digest": "Çalışma İstatistikleri Bürosu, çalışma ekonomisi ve istatistiklerinin geniş alanında Federal Hükümetin başlıca bilgi toplama kurumudur. 2025'in ikinci çeyreğinden 2026'nın ikinci çeyreğine kadar ortalama haftalık ücretlerde yüzde 19,8 ile en büyük ilçe yüzdesi artışı Santa Clara, CA'da görüldü. | ABD tarafından bugün açıklanan tahminlere göre, gerçek gayri safi yurt içi hasıla (GSYİH) 2025 yılında 2.131 ilçede arttı, 947 ilçede azaldı ve 37 ilçede değişmedi. Reel GSYİH'deki yüzde değişim Esmeralda County, NV'de yüzde 127,2'lik bir artıştan Haskell County, KS'de yüzde 32,4'lük bir düşüşe…",
+        "digest": "Çalışma İstatistikleri Bürosu, çalışma ekonomisi ve istatistiklerinin geniş alanında Federal Hükümetin başlıca bilgi toplama kurumudur. Hassas bilgileri paylaşmadan önce bir federal hükümet sitesinde olduğunuzdan emin olun. | ABD tarafından bugün açıklanan tahminlere göre, gerçek gayri safi yurt içi hasıla (GSYİH) 2025 yılında 2.131 ilçede arttı, 947 ilçede azaldı ve 37 ilçede değişmedi. Reel GSYİH'deki yüzde değişim Esmeralda County, NV'de yüzde 127,2'lik bir artıştan Haskell County, KS'de yüzde 32,4'lük bir düşüşe…",
         "interpretation": "Enflasyon-büyüme dengesi ve Fed faiz patikası üzerinden geniş piyasayı etkiler.",
         "data_confirmation": "Makro skor 34/100; 30Y değişim +0.11 puan."
       }
     ],
     "important_news": [
       {
-        "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-        "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-        "published_at": "2026-12-04T06:48:07+00:00",
+        "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+        "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+        "published_at": "2026-12-04T15:10:31+00:00",
+        "topic": "Bitcoin",
+        "theme": "crypto",
+        "impact_score": 1,
+        "impact": "Destekleyici",
+        "brief_summary": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+        "summary_mode": "headline_only",
+        "read_mode": "trusted_feed_headline",
+        "market_effect": "Bu haber şu aşamada destekleyici. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-3.8; çoklu-borsa OI 24s %-2.7; OI-ağırlıklı funding %+0.0085.",
+        "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
+        "data_confirmation": "BTC 24s %-3.8; çoklu-borsa OI 24s %-2.7; OI-ağırlıklı funding %+0.0085."
+      },
+      {
+        "title": "Bitcoin Price $52,274: Rebounds After Quantum Sell-Off",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0dDXzA5TWhVUkZKaVNJOVBfMDIySUpCSU5GQS1MbnNGUnpJcjY4VnN2WDdQQW5OMUlNMzFNbDA4aFFDSXM3X21ZR0QxUEtvMHJXeXFRRXR2aU5vd3BrdnZiVGo0TTVYTk8zUVJnTDhyRjE4Q2hBT0ZsX1hCamtmbUFXZ0M4djNLN0twaU9uejIxYnNLTkcxeDQ3TUYxRUNOWW4yeDZoS0thMG1saUNCVWIxNEpUbER1Mll6YQ?oc=5",
+        "published_at": "2026-12-04T13:39:11+00:00",
+        "topic": "Bitcoin",
+        "theme": "crypto",
+        "impact_score": -1,
+        "impact": "Risk artırıcı",
+        "brief_summary": "Bitcoin Price $52,274: Rebounds After Quantum Sell-Off",
+        "summary_mode": "headline_only",
+        "read_mode": "trusted_google_headline",
+        "market_effect": "Bu haber şu aşamada risk artırıcı. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-3.8; çoklu-borsa OI 24s %-2.7; OI-ağırlıklı funding %+0.0085.",
+        "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
+        "data_confirmation": "BTC 24s %-3.8; çoklu-borsa OI 24s %-2.7; OI-ağırlıklı funding %+0.0085."
+      },
+      {
+        "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+        "link": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+        "published_at": "2026-12-04T10:27:10+00:00",
+        "topic": "Bitcoin",
+        "theme": "macro",
+        "impact_score": -1,
+        "impact": "Risk artırıcı",
+        "brief_summary": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+        "summary_mode": "headline_only",
+        "read_mode": "trusted_feed_headline",
+        "market_effect": "Bu haber şu aşamada risk artırıcı. Büyüme-enflasyon dengesi üzerinden Fed faiz patikasını etkiler; düşük enflasyon/sağlam büyüme risk varlıkları için olumlu, tersi olumsuzdur. Veri teyidi: Makro skor 34/100; 30Y değişim +0.11 puan.",
+        "interpretation": "Enflasyon-büyüme dengesi ve Fed faiz patikası üzerinden geniş piyasayı etkiler.",
+        "data_confirmation": "Makro skor 34/100; 30Y değişim +0.11 puan."
+      },
+      {
+        "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+        "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+        "published_at": "2026-12-04T16:40:07+00:00",
         "topic": "Bitcoin",
         "theme": "crypto",
         "impact_score": 0,
         "impact": "Nötr / karışık",
-        "brief_summary": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+        "brief_summary": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
         "summary_mode": "headline_only",
         "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014.",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-3.8; çoklu-borsa OI 24s %-2.7; OI-ağırlıklı funding %+0.0085.",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014."
+        "data_confirmation": "BTC 24s %-3.8; çoklu-borsa OI 24s %-2.7; OI-ağırlıklı funding %+0.0085."
       },
       {
-        "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-        "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-        "published_at": "2026-12-04T06:05:43+00:00",
-        "topic": "Bitcoin",
-        "theme": "crypto",
-        "impact_score": 0,
-        "impact": "Nötr / karışık",
-        "brief_summary": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-        "summary_mode": "headline_only",
-        "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014.",
-        "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014."
-      },
-      {
-        "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-        "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-        "published_at": "2026-12-04T04:53:55+00:00",
-        "topic": "Bitcoin",
+        "title": "Major Economic Indicators Latest Numbers",
+        "link": "https://www.bls.gov/",
+        "published_at": "2026-12-04T13:31:54+00:00",
+        "topic": "Makro / Fed / Hazine",
         "theme": "macro",
         "impact_score": 0,
         "impact": "Nötr / karışık",
-        "brief_summary": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-        "summary_mode": "headline_only",
-        "read_mode": "trusted_feed_headline",
+        "brief_summary": "Çalışma İstatistikleri Bürosu, çalışma ekonomisi ve istatistiklerinin geniş alanında Federal Hükümetin başlıca bilgi toplama kurumudur. Hassas bilgileri paylaşmadan önce bir federal hükümet sitesinde olduğunuzdan emin olun.",
+        "summary_mode": "article_context",
+        "read_mode": "publisher_article",
         "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Büyüme-enflasyon dengesi üzerinden Fed faiz patikasını etkiler; düşük enflasyon/sağlam büyüme risk varlıkları için olumlu, tersi olumsuzdur. Veri teyidi: Makro skor 34/100; 30Y değişim +0.11 puan.",
         "interpretation": "Enflasyon-büyüme dengesi ve Fed faiz patikası üzerinden geniş piyasayı etkiler.",
         "data_confirmation": "Makro skor 34/100; 30Y değişim +0.11 puan."
       },
       {
-        "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-        "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-        "published_at": "2026-12-04T04:16:22+00:00",
+        "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+        "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+        "published_at": "2026-12-04T11:55:07+00:00",
         "topic": "Bitcoin",
         "theme": "crypto",
         "impact_score": 0,
         "impact": "Nötr / karışık",
-        "brief_summary": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+        "brief_summary": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
         "summary_mode": "headline_only",
         "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014.",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-3.8; çoklu-borsa OI 24s %-2.7; OI-ağırlıklı funding %+0.0085.",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014."
+        "data_confirmation": "BTC 24s %-3.8; çoklu-borsa OI 24s %-2.7; OI-ağırlıklı funding %+0.0085."
       },
       {
-        "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-        "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-        "published_at": "2026-12-03T21:42:27+00:00",
+        "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+        "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+        "published_at": "2026-12-04T11:20:46+00:00",
         "topic": "Bitcoin",
         "theme": "crypto",
         "impact_score": 0,
         "impact": "Nötr / karışık",
-        "brief_summary": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+        "brief_summary": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
         "summary_mode": "headline_only",
         "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014.",
+        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-3.8; çoklu-borsa OI 24s %-2.7; OI-ağırlıklı funding %+0.0085.",
         "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014."
-      },
-      {
-        "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-        "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-        "published_at": "2026-12-03T17:03:38+00:00",
-        "topic": "Bitcoin",
-        "theme": "crypto",
-        "impact_score": 0,
-        "impact": "Nötr / karışık",
-        "brief_summary": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-        "summary_mode": "headline_only",
-        "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014.",
-        "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014."
-      },
-      {
-        "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-        "link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
-        "published_at": "2026-12-03T16:00:00+00:00",
-        "topic": "Bitcoin",
-        "theme": "crypto",
-        "impact_score": 0,
-        "impact": "Nötr / karışık",
-        "brief_summary": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-        "summary_mode": "headline_only",
-        "read_mode": "trusted_feed_headline",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Spot talep ve likiditeyi etkileyebilir; fiyat hareketi CVD/OI/funding tarafından teyit edilmiyorsa haber rallisinin kalıcılığına temkinli yaklaşılır. Veri teyidi: BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014.",
-        "interpretation": "Spot talep, ETF/likidite akışı ve kaldıraç kalitesi üzerinden BTC/ETH yönünü etkiler.",
-        "data_confirmation": "BTC 24s %-9.2; çoklu-borsa OI 24s %-5.8; OI-ağırlıklı funding %+0.0014."
+        "data_confirmation": "BTC 24s %-3.8; çoklu-borsa OI 24s %-2.7; OI-ağırlıklı funding %+0.0085."
       }
     ],
     "principle": "Her haberde önce 'ne oldu?' kısa özeti, sonra piyasa etkisi ve mevcut veri teyidi gösterilir. Haber tek başına pozisyon sinyali değildir."
@@ -161,16 +161,18 @@
     "Enflasyon seviyesi hâlâ makro rahatlama alanını sınırlıyor.",
     "10 yıllık reel faiz yüksek; uzun duration teknoloji/hisse değerlemeleri için yapısal baskı oluşturabilir.",
     "ON RRP tamponu neredeyse tükenmiş; yeni Hazine arzını absorbe edecek eski likidite yastığı çok daha küçük.",
+    "Net likidite 3 haftada yaklaşık $-70B düştü; kısa vadede risk varlıkları için likidite rüzgârı olumsuz.",
     "Kredi döngüsü Contraction (Kriz); kredi rejimi risk iştahını sınırlıyor.",
-    "CCC spreadi %13.46 ve son 3 ayda +2.92 puan genişledi; düşük kaliteli kredide gizli stres var.",
-    "Stablecoin piyasa değeri 7 günde %-0.69; kripto içi likidite daralıyor.",
+    "CCC spreadi %13.50 ve son 3 ayda +2.95 puan genişledi; düşük kaliteli kredide gizli stres var.",
+    "Stablecoin piyasa değeri 7 günde %-0.59; kripto içi likidite daralıyor.",
     "Kripto opsiyon IV Rank %100; oynaklık tarihsel olarak yüksek, yükselişi kovalamak riskli.",
-    "Funding örneklerinin %90'ı pozitif; long tarafında kalabalıklaşma riski artmış."
+    "Funding örneklerinin %95'ı pozitif; long tarafında kalabalıklaşma riski artmış."
   ],
   "cross_asset_read": [
-    "Kriptoda spot momentum: BTC 24s %-9.2, ETH %-1.5.",
+    "Kriptoda spot momentum: BTC 24s %-3.8, ETH %-1.2.",
     "Teknoloji içinde genişlik zayıf; bazı yüksek beta hisselerde sert satış varken endeks resmi daha sakin.",
-    "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 0 risk artırıcı, 13 nötr/karışık benzersiz başlık. Haber skoru 50/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
+    "Altın %+3.2; savunma/enflasyon hedge talebi aynı anda güçlü.",
+    "Son 96 saatte haber akışı karışık / nötr: 1 destekleyici, 2 risk artırıcı, 10 nötr/karışık benzersiz başlık. Haber skoru 47/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
     "Resmi Treasury tentative buyback takviminde 18 operasyon kaydı otomatik izlendi; operasyon duyurusu takvimi supersede edebilir."
   ],
   "investment_view": {
@@ -365,7 +367,7 @@
     "note": "Tentative schedule planlamadır; preliminary/final announcement ve sonuçlar operasyon günü önceliklidir. Treasury buyback, Fed QE ile aynı mekanizma değildir.",
     "schedule_count": 18,
     "result_count": 0,
-    "generated_at": "2026-12-04T08:45:59.952464+00:00"
+    "generated_at": "2026-12-04T18:37:36.325093+00:00"
   },
   "buyback_news": [],
   "agent_status": {
@@ -380,5 +382,5 @@
     "news": "ok"
   },
   "method": "9 uzman ajan -> normalize alt skorlar -> haber kısa özeti + piyasa etkisi -> veri kalitesi cezası -> mekanizma + on-chain + çapraz-borsa türev + çapraz-varlık yorum katmanı.",
-  "generated_at": "2026-12-04T08:42:12.393021+00:00"
+  "generated_at": "2026-12-04T18:33:56.419855+00:00"
 }
