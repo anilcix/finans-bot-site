@@ -8799,15 +8799,23 @@
       "hy_200dma": 2.9551999999999996,
       "hy_6m_change": 0.8399999999999999,
       "phase": "Contraction (Kriz)"
+    },
+    {
+      "date": "2026-12-08",
+      "sp500": 7237.330078125,
+      "hy": 3.55,
+      "hy_200dma": 2.9551999999999996,
+      "hy_6m_change": 0.8399999999999999,
+      "phase": "Contraction (Kriz)"
     }
   ],
   "signal_timing": {
     "available": true,
     "phase": "Contraction (Kriz)",
     "signal_start": "2026-10-05",
-    "last_observation": "2026-12-07",
-    "age_weeks": 9,
-    "age_days_approx": 63,
+    "last_observation": "2026-12-08",
+    "age_weeks": 10,
+    "age_days_approx": 70,
     "episode_count": 5,
     "from_start": {
       "1m": {
@@ -8838,26 +8846,26 @@
     "from_current_stage": {
       "1m": {
         "n": 1,
-        "mean": 4.7311560036549904,
-        "median": 4.7311560036549904,
+        "mean": 5.512047975902079,
+        "median": 5.512047975902079,
         "positive_pct": 100.0
       },
       "3m": {
         "n": 1,
-        "mean": 10.160998003812649,
-        "median": 10.160998003812649,
+        "mean": 11.671225062460433,
+        "median": 11.671225062460433,
         "positive_pct": 100.0
       },
       "6m": {
         "n": 1,
-        "mean": 14.228612672256435,
-        "median": 14.228612672256435,
+        "mean": 14.522175174617601,
+        "median": 14.522175174617601,
         "positive_pct": 100.0
       },
       "12m": {
         "n": 1,
-        "mean": 24.334900356062317,
-        "median": 24.334900356062317,
+        "mean": 25.683333911519224,
+        "median": 25.683333911519224,
         "positive_pct": 100.0
       }
     },
@@ -9068,7 +9076,7 @@
     },
     "current_phase": "Contraction (Kriz)",
     "data_start": "2024-09-16",
-    "data_end": "2026-12-07",
+    "data_end": "2026-12-08",
     "episode_count": 22,
     "method": "Mevcut ortak HY OAS/S&P 500 verisi (en fazla 30 yıl); her evrenin ilk haftasından sonraki hafta giriş. Aynı fazda ileri getiri pencereleri örtüşen olaylar elenir. %95 bootstrap yalnız N>=10 iken gösterilir. Bu bir tahmin değildir; gerçek zamanlı yayın gecikmesi ve bağımsız eğitim/test doğrulaması henüz modellenmedi."
   },
@@ -22265,6 +22273,10 @@
       {
         "date": "2026-12-07",
         "value": 7222.5400390625
+      },
+      {
+        "date": "2026-12-08",
+        "value": 7235.89013671875
       }
     ]
   },
@@ -22272,5 +22284,5 @@
   "unavailable": [
     "CDS spreadleri (Bloomberg/Markit ücretli)"
   ],
-  "generated_at": "2026-12-08T03:53:52.837281+00:00"
+  "generated_at": "2026-12-08T15:01:38.487582+00:00"
 }

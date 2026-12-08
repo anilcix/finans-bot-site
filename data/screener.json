@@ -1,5 +1,56 @@
 {
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "DCR",
+      "name": "Decred",
+      "coingecko_id": "decred",
+      "exchange": "ana piyasa",
+      "exchange_symbol": "DCRUSDT",
+      "price": 9.5,
+      "change_24h": -0.21332,
+      "volume_zscore_15m": 3.2658936039870397,
+      "pine_z_delta_15m": 3.5477026895622417,
+      "pine_raw_delta_15m_base": 224.346,
+      "pine_delta_mean_20": 25.15855,
+      "pine_delta_stdev_20": 56.14547424902118,
+      "zscore_length": 20,
+      "zscore_volume_type": "base_asset_volume",
+      "base_volume_15m": 267.942,
+      "base_volume_mean_20": 62.94165,
+      "base_volume_stdev_20": 62.770063834820974,
+      "volume_15m_usd": 2538.03458,
+      "buyer_share_pct": 94.23591935457397,
+      "taker_buy_15m_usd": 2391.74022,
+      "taker_sell_15m_usd": 146.29435999999987,
+      "spot_delta_15m_usd": 2245.4458600000003,
+      "price_change_15m_pct": -0.21052631578947212,
+      "price_candle_green": false,
+      "cvd_last3": [
+        {
+          "ts": 1796739300000,
+          "delta_usd": 85.47376999999997,
+          "green": true
+        },
+        {
+          "ts": 1796740200000,
+          "delta_usd": -128.04390999999998,
+          "green": false
+        },
+        {
+          "ts": 1796741100000,
+          "delta_usd": 2245.4458600000003,
+          "green": true
+        }
+      ],
+      "cvd_green_count_3": 2,
+      "cvd_green_streak": 1,
+      "cvd_45m_delta_usd": 2202.8757200000005,
+      "cvd_note": "✅ Pine Z-Delta + true Spot CVD aynı yönde",
+      "signal_score": 11.587188229006678,
+      "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
+      "signal_time_utc": "2026-12-08T14:45:00+00:00"
+    }
+  ],
   "window": "15m",
   "rule": "Top 200 → Vol Z >= 2.0 + Pine Z-Delta >= 1.0 + taker alıcı payı >= %65 + true Spot CVD > 0",
   "scan_meta": {
@@ -8,7 +59,7 @@
     "binance_spot_matched": 97,
     "scanned": 97,
     "failed": 0,
-    "signal_count_before_cap": 0,
+    "signal_count_before_cap": 1,
     "max_results": 10,
     "universe_mode": "coingecko_market_cap_top200",
     "coingecko_cache_hours": 6,
@@ -18,5 +69,5 @@
   "zscore_formula": "z = (X_current - mean(X_last20_including_current)) / population_stdev(X_last20_including_current)",
   "pine_delta_formula": "raw_delta_15m = sum(1m volume * (+1 if close>=open else -1)); z_delta = zscore(raw_delta_15m, 20)",
   "cvd_rule": "True Spot CVD = taker-buy quote - taker-sell quote; Pine Z-Delta ile karıştırılmaz, ek teyit olarak kullanılır.",
-  "generated_at": "2026-12-08T03:53:52.837281+00:00"
+  "generated_at": "2026-12-08T15:01:38.487582+00:00"
 }

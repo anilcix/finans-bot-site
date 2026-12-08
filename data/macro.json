@@ -139,23 +139,9 @@
       "combined_score": 83.1613924050633,
       "signal_label": "Güçlü Risk-On",
       "signal_emoji": "🟢"
-    },
-    {
-      "label": "Eğri Seviyesi (10Y-2Y)",
-      "value": 0.21999999999999975,
-      "percentile": 54.657794676806084,
-      "weight": 1.5,
-      "invert": false,
-      "level_score": 54.657794676806084,
-      "momentum_score": 14.31939501343096,
-      "change_1m": -0.1200000000000001,
-      "change_3m": -0.1800000000000006,
-      "combined_score": 40.539354794624785,
-      "signal_label": "Nötr / Karışık",
-      "signal_emoji": "🟡"
     }
   ],
-  "composite_score": 33.898277654672974,
+  "composite_score": 32.62928202283504,
   "score_method": {
     "level_weight": 0.65,
     "momentum_weight": 0.35
@@ -202,11 +188,7 @@
       "value": 962.7,
       "change": 5.525000000000091
     },
-    "fed_assets": {
-      "date": "2026-12-02",
-      "value": 6737.773,
-      "change": -10.372000000000298
-    },
+    "fed_assets": null,
     "rrp": {
       "date": "2026-12-07",
       "value": 0.686,
@@ -1036,8 +1018,8 @@
         "value": 7297.06982421875
       },
       {
-        "date": "2026-12-07",
-        "value": 7222.5400390625
+        "date": "2026-12-08",
+        "value": 7238.2001953125
       }
     ]
   },
@@ -9674,9 +9656,9 @@
         "raw": 728.0800170898438
       },
       {
-        "date": "2026-12-07",
-        "value": 160.28539236260832,
-        "raw": 721.1400146484375
+        "date": "2026-12-08",
+        "value": 160.6098930239887,
+        "raw": 722.5999755859375
       }
     ],
     "QQQ": [
@@ -9981,9 +9963,9 @@
         "raw": 654.4099731445312
       },
       {
-        "date": "2026-12-07",
-        "value": 177.430104614648,
-        "raw": 644.1599731445312
+        "date": "2026-12-08",
+        "value": 178.33131676061927,
+        "raw": 647.4318237304688
       }
     ],
     "BTC": [
@@ -10289,8 +10271,8 @@
       },
       {
         "date": "2026-12-08",
-        "value": 122.14631413119388,
-        "raw": 47005.71875
+        "value": 121.36106735094927,
+        "raw": 46703.53125
       }
     ]
   },
@@ -10536,10 +10518,10 @@
       "value": 32.65582423942295
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "value": 32.62928202283504
     }
   ],
   "backtest_note": "Geçmiş skor bugünkü revize edilmiş makro veri sağlayıcısı serileriyle yaklaşık hesaplanır; gerçek vintage/point-in-time backtest değildir.",
-  "generated_at": "2026-12-08T03:53:52.837281+00:00"
+  "generated_at": "2026-12-08T15:01:38.487582+00:00"
 }
