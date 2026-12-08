@@ -1,19 +1,19 @@
 {
   "hy_oas": {
-    "date": "2026-12-03",
-    "value": 3.48
+    "date": "2026-12-04",
+    "value": 3.55
   },
   "bb_oas": {
-    "date": "2026-12-03",
-    "value": 2.04
+    "date": "2026-12-04",
+    "value": 2.1
   },
   "ig_oas": {
-    "date": "2026-12-03",
-    "value": 0.93
+    "date": "2026-12-04",
+    "value": 0.94
   },
   "ccc_oas": {
-    "date": "2026-12-03",
-    "value": 13.5
+    "date": "2026-12-04",
+    "value": 13.58
   },
   "sloos_credit_card": {
     "date": "2026-10-01",
@@ -45,24 +45,20 @@
   },
   "spread_trends": {
     "hy": {
-      "change_1m": 0.16000000000000014,
-      "change_3m": 0.7999999999999998
+      "change_1m": 0.06999999999999984,
+      "change_3m": 0.8799999999999999
     },
     "ig": {
-      "change_1m": 0.020000000000000018,
-      "change_3m": 0.12
+      "change_1m": 0.009999999999999898,
+      "change_3m": 0.1299999999999999
     },
     "ccc": {
-      "change_1m": 0.5299999999999994,
-      "change_3m": 2.9499999999999993
+      "change_1m": 0.3800000000000008,
+      "change_3m": 3.0199999999999996
     }
   },
   "history": {
     "hy": [
-      {
-        "date": "2024-12-16",
-        "value": 2.69
-      },
       {
         "date": "2024-12-17",
         "value": 2.75
@@ -2118,13 +2114,13 @@
       {
         "date": "2026-12-03",
         "value": 3.48
+      },
+      {
+        "date": "2026-12-04",
+        "value": 3.55
       }
     ],
     "ig": [
-      {
-        "date": "2024-12-16",
-        "value": 0.78
-      },
       {
         "date": "2024-12-17",
         "value": 0.79
@@ -4176,13 +4172,13 @@
       {
         "date": "2026-12-03",
         "value": 0.93
+      },
+      {
+        "date": "2026-12-04",
+        "value": 0.94
       }
     ],
     "ccc": [
-      {
-        "date": "2024-12-16",
-        "value": 7.16
-      },
       {
         "date": "2024-12-17",
         "value": 7.2
@@ -6238,6 +6234,10 @@
       {
         "date": "2026-12-03",
         "value": 13.5
+      },
+      {
+        "date": "2026-12-04",
+        "value": 13.58
       }
     ],
     "sloos_business": [
@@ -7857,21 +7857,13 @@
     "phase": "Contraction (Kriz)",
     "emoji": "🔴",
     "desc": "Spreadler yüksek ve yükselmeye devam ediyor - risk-off evre",
-    "hy_now": 3.48,
-    "hy_200dma": 2.9526,
-    "hy_6m_change": 0.7000000000000002,
-    "level_axis": 1.1786222312538102,
-    "direction_axis": 0.7000000000000002
+    "hy_now": 3.55,
+    "hy_200dma": 2.9551999999999996,
+    "hy_6m_change": 0.8399999999999999,
+    "level_axis": 1.2012723335138062,
+    "direction_axis": 0.8399999999999999
   },
   "phase_history": [
-    {
-      "date": "2024-09-09",
-      "sp500": 5626.02001953125,
-      "hy": 3.36,
-      "hy_200dma": 3.2935000000000003,
-      "hy_6m_change": 0.21999999999999975,
-      "phase": "Contraction (Kriz)"
-    },
     {
       "date": "2024-09-16",
       "sp500": 5702.5498046875,
@@ -8801,11 +8793,11 @@
       "phase": "Contraction (Kriz)"
     },
     {
-      "date": "2026-12-04",
-      "sp500": 7297.06982421875,
-      "hy": 3.48,
-      "hy_200dma": 2.9526,
-      "hy_6m_change": 0.7000000000000002,
+      "date": "2026-12-07",
+      "sp500": 7222.5400390625,
+      "hy": 3.55,
+      "hy_200dma": 2.9551999999999996,
+      "hy_6m_change": 0.8399999999999999,
       "phase": "Contraction (Kriz)"
     }
   ],
@@ -8813,33 +8805,33 @@
     "available": true,
     "phase": "Contraction (Kriz)",
     "signal_start": "2026-10-05",
-    "last_observation": "2026-12-04",
+    "last_observation": "2026-12-07",
     "age_weeks": 9,
     "age_days_approx": 63,
     "episode_count": 5,
     "from_start": {
       "1m": {
         "n": 5,
-        "mean": -0.26346848200755846,
+        "mean": -0.5882500134074166,
         "median": -0.9985769611186246,
         "positive_pct": 40.0
       },
       "3m": {
         "n": 4,
-        "mean": 10.379947190157296,
+        "mean": 10.392771773617303,
         "median": 10.401545646077658,
         "positive_pct": 100.0
       },
       "6m": {
         "n": 4,
-        "mean": 13.177153031336813,
+        "mean": 12.645530241034466,
         "median": 15.575229235783928,
         "positive_pct": 75.0
       },
       "12m": {
         "n": 3,
-        "mean": 19.361768470633823,
-        "median": 16.866315797946065,
+        "mean": 18.999936577325585,
+        "median": 15.780820118021355,
         "positive_pct": 100.0
       }
     },
@@ -9025,49 +9017,49 @@
       },
       "Contraction (Kriz)": {
         "1m": {
-          "mean": -1.711632802996585,
+          "mean": -2.117609717246408,
           "median": -1.1375206507909352,
           "positive_pct": 25.0,
           "n": 4,
           "episode_count": 5,
           "worst": -7.414430748101964,
-          "best": 2.842940837697494,
+          "best": 1.2190331806982035,
           "ci95": null,
           "reliable": false,
           "train_test": "Ayrı bir eğitim/test ayrımı yapılmadı; kurallar sabittir."
         },
         "3m": {
-          "mean": 8.268856232555873,
+          "mean": 8.285955677169216,
           "median": 10.193231859349838,
           "positive_pct": 100.0,
           "n": 3,
           "episode_count": 5,
-          "worst": 4.003477405512301,
+          "worst": 4.054775739352334,
           "best": 10.609859432805479,
           "ci95": null,
           "reliable": false,
           "train_test": "Ayrı bir eğitim/test ayrımı yapılmadı; kurallar sabittir."
         },
         "6m": {
-          "mean": 10.178959250851186,
+          "mean": 10.51314866116872,
           "median": 12.107783490936153,
           "positive_pct": 66.66666666666667,
           "n": 3,
           "episode_count": 5,
-          "worst": -0.613580719014295,
-          "best": 19.042674980631702,
+          "worst": -2.7400718802236823,
+          "best": 22.171734372793694,
           "ci95": null,
           "reliable": false,
           "train_test": "Ayrı bir eğitim/test ayrımı yapılmadı; kurallar sabittir."
         },
         "12m": {
-          "mean": 16.866315797946065,
-          "median": 16.866315797946065,
+          "mean": 15.780820118021355,
+          "median": 15.780820118021355,
           "positive_pct": 100.0,
           "n": 1,
           "episode_count": 5,
-          "worst": 16.866315797946065,
-          "best": 16.866315797946065,
+          "worst": 15.780820118021355,
+          "best": 15.780820118021355,
           "ci95": null,
           "reliable": false,
           "train_test": "Ayrı bir eğitim/test ayrımı yapılmadı; kurallar sabittir."
@@ -9075,15 +9067,15 @@
       }
     },
     "current_phase": "Contraction (Kriz)",
-    "data_start": "2024-09-09",
-    "data_end": "2026-12-04",
+    "data_start": "2024-09-16",
+    "data_end": "2026-12-07",
     "episode_count": 22,
     "method": "Mevcut ortak HY OAS/S&P 500 verisi (en fazla 30 yıl); her evrenin ilk haftasından sonraki hafta giriş. Aynı fazda ileri getiri pencereleri örtüşen olaylar elenir. %95 bootstrap yalnız N>=10 iken gösterilir. Bu bir tahmin değildir; gerçek zamanlı yayın gecikmesi ve bağımsız eğitim/test doğrulaması henüz modellenmedi."
   },
   "phase_contrasts": [
     {
       "contrast": "Recovery (Toparlanma) − Contraction (Kriz)",
-      "difference_pp": -2.0641802545751347,
+      "difference_pp": -0.9786845746504245,
       "note": "Pozitif fark ilk faz lehine; örneklem ve bootstrap CI ile birlikte okunmalı."
     },
     {
@@ -9094,18 +9086,6 @@
   ],
   "spread_market_history": {
     "hy": [
-      {
-        "date": "2023-12-05",
-        "value": 3.8
-      },
-      {
-        "date": "2023-12-06",
-        "value": 3.79
-      },
-      {
-        "date": "2023-12-07",
-        "value": 3.77
-      },
       {
         "date": "2023-12-08",
         "value": 3.75
@@ -12237,21 +12217,13 @@
       {
         "date": "2026-12-03",
         "value": 3.48
+      },
+      {
+        "date": "2026-12-04",
+        "value": 3.55
       }
     ],
     "bb": [
-      {
-        "date": "2023-12-05",
-        "value": 2.34
-      },
-      {
-        "date": "2023-12-06",
-        "value": 2.34
-      },
-      {
-        "date": "2023-12-07",
-        "value": 2.32
-      },
       {
         "date": "2023-12-08",
         "value": 2.31
@@ -15383,21 +15355,13 @@
       {
         "date": "2026-12-03",
         "value": 2.04
+      },
+      {
+        "date": "2026-12-04",
+        "value": 2.1
       }
     ],
     "ig": [
-      {
-        "date": "2023-12-05",
-        "value": 1.11
-      },
-      {
-        "date": "2023-12-06",
-        "value": 1.12
-      },
-      {
-        "date": "2023-12-07",
-        "value": 1.11
-      },
       {
         "date": "2023-12-08",
         "value": 1.1
@@ -18525,21 +18489,13 @@
       {
         "date": "2026-12-03",
         "value": 0.93
+      },
+      {
+        "date": "2026-12-04",
+        "value": 0.94
       }
     ],
     "ccc": [
-      {
-        "date": "2023-12-05",
-        "value": 9.65
-      },
-      {
-        "date": "2023-12-06",
-        "value": 9.61
-      },
-      {
-        "date": "2023-12-07",
-        "value": 9.6
-      },
       {
         "date": "2023-12-08",
         "value": 9.55
@@ -21671,6 +21627,10 @@
       {
         "date": "2026-12-03",
         "value": 13.5
+      },
+      {
+        "date": "2026-12-04",
+        "value": 13.58
       }
     ],
     "sp500": [
@@ -22303,8 +22263,8 @@
         "value": 7297.06982421875
       },
       {
-        "date": "2026-12-04",
-        "value": 7297.06982421875
+        "date": "2026-12-07",
+        "value": 7222.5400390625
       }
     ]
   },
@@ -22312,5 +22272,5 @@
   "unavailable": [
     "CDS spreadleri (Bloomberg/Markit ücretli)"
   ],
-  "generated_at": "2026-12-07T14:28:37.767741+00:00"
+  "generated_at": "2026-12-08T03:53:52.837281+00:00"
 }
