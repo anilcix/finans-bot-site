@@ -1,14 +1,65 @@
 {
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "POL",
+      "name": "POL (ex-MATIC)",
+      "coingecko_id": "polygon-ecosystem-token",
+      "exchange": "ana piyasa",
+      "exchange_symbol": "POLUSDT",
+      "price": 0.062223,
+      "change_24h": 0.46719,
+      "volume_zscore_15m": 3.1341233374582327,
+      "pine_z_delta_15m": 3.2333305207780483,
+      "pine_raw_delta_15m_base": 541262.7000000001,
+      "pine_delta_mean_20": 1763.4450000000052,
+      "pine_delta_stdev_20": 166855.58483213105,
+      "zscore_length": 20,
+      "zscore_volume_type": "base_asset_volume",
+      "base_volume_15m": 844637.5,
+      "base_volume_mean_20": 329142.305,
+      "base_volume_stdev_20": 164478.27334646808,
+      "volume_15m_usd": 52410.963351,
+      "buyer_share_pct": 70.07275510668376,
+      "taker_buy_15m_usd": 36725.805998,
+      "taker_sell_15m_usd": 15685.157352999995,
+      "spot_delta_15m_usd": 21040.64864500001,
+      "price_change_15m_pct": 0.581865201228382,
+      "price_candle_green": true,
+      "cvd_last3": [
+        {
+          "ts": 1796926500000,
+          "delta_usd": -2169.6725879999995,
+          "green": false
+        },
+        {
+          "ts": 1796927400000,
+          "delta_usd": -3300.8790550000012,
+          "green": false
+        },
+        {
+          "ts": 1796928300000,
+          "delta_usd": 21040.64864500001,
+          "green": true
+        }
+      ],
+      "cvd_green_count_3": 1,
+      "cvd_green_streak": 1,
+      "cvd_45m_delta_usd": 15570.097002000008,
+      "cvd_note": "✅ Pine Z-Delta + true Spot CVD aynı yönde",
+      "signal_score": 8.724729368904656,
+      "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
+      "signal_time_utc": "2026-12-10T18:45:00+00:00"
+    }
+  ],
   "window": "15m",
   "rule": "Top 200 → Vol Z >= 2.0 + Pine Z-Delta >= 1.0 + taker alıcı payı >= %65 + true Spot CVD > 0",
   "scan_meta": {
     "top200_received": 200,
     "non_stable_universe": 189,
-    "binance_spot_matched": 97,
-    "scanned": 97,
+    "binance_spot_matched": 98,
+    "scanned": 98,
     "failed": 0,
-    "signal_count_before_cap": 0,
+    "signal_count_before_cap": 1,
     "max_results": 10,
     "universe_mode": "coingecko_market_cap_top200",
     "coingecko_cache_hours": 6,
@@ -18,5 +69,5 @@
   "zscore_formula": "z = (X_current - mean(X_last20_including_current)) / population_stdev(X_last20_including_current)",
   "pine_delta_formula": "raw_delta_15m = sum(1m volume * (+1 if close>=open else -1)); z_delta = zscore(raw_delta_15m, 20)",
   "cvd_rule": "True Spot CVD = taker-buy quote - taker-sell quote; Pine Z-Delta ile karıştırılmaz, ek teyit olarak kullanılır.",
-  "generated_at": "2026-12-10T00:28:22.654629+00:00"
+  "generated_at": "2026-12-10T19:04:16.533375+00:00"
 }
