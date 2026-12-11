@@ -86,29 +86,29 @@
     },
     {
       "label": "Reel Faiz (Cleveland Fed 1Y)",
-      "value": 1.11048678,
-      "percentile": 71.66666666666667,
+      "value": 1.03209741,
+      "percentile": 70.83333333333334,
       "weight": 0.5,
       "invert": true,
-      "level_score": 28.33333333333333,
-      "momentum_score": 77.13133132072807,
-      "change_1m": -0.37757985000000005,
-      "change_3m": -1.05641,
-      "combined_score": 45.412632628921486,
+      "level_score": 29.166666666666657,
+      "momentum_score": 63.923167911304134,
+      "change_1m": -0.09602723999999996,
+      "change_3m": -0.7981843900000001,
+      "combined_score": 41.33144210228977,
       "signal_label": "Nötr / Karışık",
       "signal_emoji": "🟡"
     },
     {
       "label": "Reel Faiz (10Y TIPS)",
-      "value": 2.88,
-      "percentile": 98.57414448669202,
+      "value": 2.81,
+      "percentile": 97.52851711026615,
       "weight": 0.35,
       "invert": true,
-      "level_score": 1.4258555133079795,
-      "momentum_score": 12.889211000932661,
-      "change_1m": 0.2799999999999998,
-      "change_3m": 0.44999999999999973,
-      "combined_score": 5.438029933976617,
+      "level_score": 2.471482889733849,
+      "momentum_score": 19.886942595514775,
+      "change_1m": 0.18000000000000016,
+      "change_3m": 0.3799999999999999,
+      "combined_score": 8.566893786757174,
       "signal_label": "Risk-Off",
       "signal_emoji": "🔴"
     },
@@ -142,20 +142,20 @@
     },
     {
       "label": "Eğri Seviyesi (10Y-2Y)",
-      "value": 0.17999999999999972,
-      "percentile": 52.851711026615966,
+      "value": 0.13999999999999968,
+      "percentile": 51.235741444866925,
       "weight": 1.5,
       "invert": false,
-      "level_score": 52.851711026615966,
-      "momentum_score": 7.833403127908448,
-      "change_1m": -0.20000000000000018,
-      "change_3m": -0.23000000000000043,
-      "combined_score": 37.095303262068335,
+      "level_score": 51.235741444866925,
+      "momentum_score": 6.130971236462386,
+      "change_1m": -0.21000000000000085,
+      "change_3m": -0.27000000000000046,
+      "combined_score": 35.44907187192534,
       "signal_label": "Kırılgan / Savunmacı",
       "signal_emoji": "🟠"
     }
   ],
-  "composite_score": 29.9794047585311,
+  "composite_score": 29.61418122911322,
   "score_method": {
     "level_weight": 0.65,
     "momentum_weight": 0.35
@@ -171,7 +171,7 @@
     "regime": "Normal - Düzleşiyor",
     "emoji": "🟡",
     "desc": "Büyüme beklentisi yavaşlıyor olabilir",
-    "spread": 0.17999999999999972
+    "spread": 0.13999999999999968
   },
   "early_warnings": [
     {
@@ -198,14 +198,14 @@
   ],
   "liquidity_plumbing": {
     "tga": {
-      "date": "2026-12-02",
-      "value": 962.7,
-      "change": 5.525000000000091
+      "date": "2026-12-09",
+      "value": 867.519,
+      "change": -46.851
     },
     "fed_assets": {
-      "date": "2026-12-02",
-      "value": 6737.773,
-      "change": -10.372000000000298
+      "date": "2026-12-09",
+      "value": 6743.107,
+      "change": -15.760000000000218
     },
     "rrp": {
       "date": "2026-12-10",
@@ -213,56 +213,57 @@
       "change": 2.393
     },
     "ust10": {
-      "date": "2026-12-08",
-      "value": 5.01,
-      "change": 0.16999999999999993
+      "date": "2026-12-09",
+      "value": 4.92,
+      "change": 0.05999999999999961
     },
     "ust30": {
-      "date": "2026-12-08",
-      "value": 5.38,
-      "change": 0.1299999999999999
+      "date": "2026-12-09",
+      "value": 5.31,
+      "change": 0.04999999999999982
     },
     "net_liquidity_proxy": {
-      "value": 5774.197,
-      "change": -70.14800000000014,
-      "change_3w": -70.14800000000014,
+      "value": 5875.307,
+      "change": 50.79899999999998,
+      "change_3w": 50.79899999999998,
       "unit": "$bn",
       "window_days": 21,
       "formula": "Fed assets - TGA - ON RRP",
       "calibration": "common_anchor_21d",
-      "anchor_date": "2026-12-02",
-      "prior_anchor_date": "2026-11-11",
+      "anchor_date": "2026-12-09",
+      "prior_anchor_date": "2026-11-18",
       "current_components": {
-        "fed_assets": 6737.773,
-        "tga": 962.7,
-        "rrp": 0.876
+        "fed_assets": 6743.107,
+        "tga": 867.519,
+        "rrp": 0.281
       },
       "current_dates": {
-        "fed_assets": "2026-12-02",
-        "tga": "2026-12-02",
-        "rrp": "2026-12-02"
+        "fed_assets": "2026-12-09",
+        "tga": "2026-12-09",
+        "rrp": "2026-12-09"
       },
       "prior_components": {
-        "fed_assets": 6758.867,
-        "tga": 914.37,
-        "rrp": 0.152
+        "fed_assets": 6741.452,
+        "tga": 916.613,
+        "rrp": 0.331
       },
       "prior_dates": {
-        "fed_assets": "2026-11-11",
-        "tga": "2026-11-11",
-        "rrp": "2026-11-10"
+        "fed_assets": "2026-11-18",
+        "tga": "2026-11-18",
+        "rrp": "2026-11-18"
       },
       "note": "Fed assets - TGA - ON RRP. Tüm bileşenler ortak son tarihe ve tam 21 gün önceki ortak anchor'a hizalanır; WinCAlgo tipi 3-hafta delta yaklaşımına yakın kalibrasyondur. Mekanik proxy, nedensellik değildir."
     }
   },
   "macro_reading": {
-    "headline": "Makro tesisatta yapısal baskı baskın",
-    "short_term_support": [],
+    "headline": "Kısa vadeli rahatlama var, fakat alttaki kırılganlık sürüyor",
+    "short_term_support": [
+      "Net likidite 3 haftada yaklaşık $+51B arttı; kısa vadede risk varlıkları için likidite rüzgârı destekleyici."
+    ],
     "structural_risks": [
       "Enflasyon seviyesi hâlâ makro rahatlama alanını sınırlıyor.",
       "10 yıllık reel faiz yüksek; uzun duration teknoloji/hisse değerlemeleri için yapısal baskı oluşturabilir.",
-      "ON RRP tamponu neredeyse tükenmiş; yeni Hazine arzını absorbe edecek eski likidite yastığı çok daha küçük.",
-      "Net likidite 3 haftada yaklaşık $-70B düştü; kısa vadede risk varlıkları için likidite rüzgârı olumsuz."
+      "ON RRP tamponu neredeyse tükenmiş; yeni Hazine arzını absorbe edecek eski likidite yastığı çok daha küçük."
     ],
     "confirmations": [
       "Kredi döngüsü modeli: Contraction (Kriz)."
@@ -1031,11 +1032,11 @@
       },
       {
         "date": "2026-12-01",
-        "value": 7258.06982421875
+        "value": 7046.56982421875
       },
       {
         "date": "2026-12-10",
-        "value": 7067.56005859375
+        "value": 7046.56982421875
       }
     ]
   },
@@ -7288,10 +7289,6 @@
     ],
     "yield_curve": [
       {
-        "date": "2024-11-06",
-        "value": 0.15000000000000036
-      },
-      {
         "date": "2024-11-07",
         "value": 0.09999999999999964
       },
@@ -9366,6 +9363,10 @@
       {
         "date": "2026-12-08",
         "value": 0.17999999999999972
+      },
+      {
+        "date": "2026-12-09",
+        "value": 0.13999999999999968
       }
     ]
   },
@@ -9668,13 +9669,13 @@
       },
       {
         "date": "2026-12-01",
-        "value": 161.0877717989797,
-        "raw": 724.75
+        "value": 156.3646049818313,
+        "raw": 703.5
       },
       {
         "date": "2026-12-10",
-        "value": 156.85359437729346,
-        "raw": 705.7000122070312
+        "value": 156.3646049818313,
+        "raw": 703.5
       }
     ],
     "QQQ": [
@@ -9975,13 +9976,13 @@
       },
       {
         "date": "2026-12-01",
-        "value": 180.05509555730285,
-        "raw": 653.6900024414062
+        "value": 174.2459707633102,
+        "raw": 632.5999755859375
       },
       {
         "date": "2026-12-10",
-        "value": 174.78309024343622,
-        "raw": 634.5499877929688
+        "value": 174.2459707633102,
+        "raw": 632.5999755859375
       }
     ],
     "BTC": [
@@ -10286,258 +10287,258 @@
         "raw": 50420.12890625
       },
       {
-        "date": "2026-12-10",
-        "value": 123.09306636025529,
-        "raw": 47370.05859375
+        "date": "2026-12-11",
+        "value": 121.60761413281796,
+        "raw": 46798.41015625
       }
     ]
   },
   "score_history": [
     {
       "date": "2022-01-01",
-      "value": 45.109921906541416
+      "value": 45.11478765736801
     },
     {
       "date": "2022-02-01",
-      "value": 46.820340733020274
+      "value": 46.83040007151858
     },
     {
       "date": "2022-03-01",
-      "value": 38.87352848527883
+      "value": 38.883604197218496
     },
     {
       "date": "2022-04-01",
-      "value": 42.676510393893615
+      "value": 42.690073816993355
     },
     {
       "date": "2022-05-01",
-      "value": 39.271608933957864
+      "value": 39.2815721009782
     },
     {
       "date": "2022-06-01",
-      "value": 38.434632678315296
+      "value": 38.45007027637673
     },
     {
       "date": "2022-07-01",
-      "value": 42.89103026824124
+      "value": 42.882286659272786
     },
     {
       "date": "2022-08-01",
-      "value": 41.28887778364245
+      "value": 41.285023768587436
     },
     {
       "date": "2022-09-01",
-      "value": 44.374812055459884
+      "value": 44.38224603404764
     },
     {
       "date": "2022-10-01",
-      "value": 32.46394334473679
+      "value": 32.43985999335568
     },
     {
       "date": "2022-11-01",
-      "value": 35.9036087963346
+      "value": 35.89521695337048
     },
     {
       "date": "2022-12-01",
-      "value": 38.28298569498982
+      "value": 38.34031492932802
     },
     {
       "date": "2023-01-01",
-      "value": 27.729336657579857
+      "value": 27.201876228026247
     },
     {
       "date": "2023-02-01",
-      "value": 31.92696151823421
+      "value": 31.93593067586054
     },
     {
       "date": "2023-03-01",
-      "value": 28.632407228557263
+      "value": 28.577805811800335
     },
     {
       "date": "2023-04-01",
-      "value": 39.16883410824453
+      "value": 39.174530217731686
     },
     {
       "date": "2023-05-01",
-      "value": 35.055995398225605
+      "value": 35.035549683714756
     },
     {
       "date": "2023-06-01",
-      "value": 33.78546203186241
+      "value": 33.78173789129751
     },
     {
       "date": "2023-07-01",
-      "value": 37.83662557086344
+      "value": 37.83563359375708
     },
     {
       "date": "2023-08-01",
-      "value": 33.55970748627169
+      "value": 33.55890689639217
     },
     {
       "date": "2023-09-01",
-      "value": 36.72719524551844
+      "value": 36.70381022787013
     },
     {
       "date": "2023-10-01",
-      "value": 33.40705368662718
+      "value": 33.37750959668272
     },
     {
       "date": "2023-11-01",
-      "value": 37.652955444491845
+      "value": 37.62926311549217
     },
     {
       "date": "2023-12-01",
-      "value": 37.07600063737473
+      "value": 37.04888345344317
     },
     {
       "date": "2024-01-01",
-      "value": 46.252742469510466
+      "value": 46.24108581337722
     },
     {
       "date": "2024-02-01",
-      "value": 39.35617428566478
+      "value": 39.346124313650556
     },
     {
       "date": "2024-03-01",
-      "value": 46.890373822983705
+      "value": 46.87268667952892
     },
     {
       "date": "2024-04-01",
-      "value": 53.25710229336283
+      "value": 53.24605578406689
     },
     {
       "date": "2024-05-01",
-      "value": 44.75298518975712
+      "value": 44.74116623487388
     },
     {
       "date": "2024-06-01",
-      "value": 42.57601569600506
+      "value": 42.56236391278429
     },
     {
       "date": "2024-07-01",
-      "value": 38.75810387532996
+      "value": 38.7423282546452
     },
     {
       "date": "2024-08-01",
-      "value": 34.30445771959344
+      "value": 34.292738362783645
     },
     {
       "date": "2024-09-01",
-      "value": 51.74583210181049
+      "value": 51.73488434480382
     },
     {
       "date": "2024-10-01",
-      "value": 55.47650399149294
+      "value": 55.46898654262977
     },
     {
       "date": "2024-11-01",
-      "value": 56.00679788417649
+      "value": 55.994972996542664
     },
     {
       "date": "2024-12-01",
-      "value": 54.7908930619011
+      "value": 54.7834484365135
     },
     {
       "date": "2025-01-01",
-      "value": 43.314068671977616
+      "value": 43.303243731171946
     },
     {
       "date": "2025-02-01",
-      "value": 48.83943101859943
+      "value": 48.83129093170857
     },
     {
       "date": "2025-03-01",
-      "value": 41.61186349853965
+      "value": 41.598453604641726
     },
     {
       "date": "2025-04-01",
-      "value": 38.66945570932951
+      "value": 38.66082267552911
     },
     {
       "date": "2025-05-01",
-      "value": 35.38935771145191
+      "value": 35.37875931858882
     },
     {
       "date": "2025-06-01",
-      "value": 44.837308484380785
+      "value": 44.825707025192884
     },
     {
       "date": "2025-07-01",
-      "value": 54.89099133397744
+      "value": 54.88472571950647
     },
     {
       "date": "2025-08-01",
-      "value": 45.29177170278294
+      "value": 45.28066899406626
     },
     {
       "date": "2025-09-01",
-      "value": 54.93139656955902
+      "value": 54.92627144905287
     },
     {
       "date": "2025-10-01",
-      "value": 54.75546990848195
+      "value": 54.748566546137035
     },
     {
       "date": "2025-11-01",
-      "value": 51.2039457998353
+      "value": 51.196986691875004
     },
     {
       "date": "2025-12-01",
-      "value": 53.88713738404662
+      "value": 53.885950168433816
     },
     {
       "date": "2026-01-01",
-      "value": 55.27098435232036
+      "value": 55.261069316329035
     },
     {
       "date": "2026-02-01",
-      "value": 51.309514127706414
+      "value": 51.30135827965459
     },
     {
       "date": "2026-03-01",
-      "value": 37.6666805499027
+      "value": 37.65176188313185
     },
     {
       "date": "2026-04-01",
-      "value": 34.341846470974005
+      "value": 34.3295666062015
     },
     {
       "date": "2026-05-01",
-      "value": 51.377116084329025
+      "value": 51.37363862700601
     },
     {
       "date": "2026-06-01",
-      "value": 53.263428690650684
+      "value": 53.248869031379094
     },
     {
       "date": "2026-07-01",
-      "value": 54.08100094860702
+      "value": 54.065676311088254
     },
     {
       "date": "2026-08-01",
-      "value": 46.338575672999035
+      "value": 46.32511816015065
     },
     {
       "date": "2026-09-01",
-      "value": 49.50519101719414
+      "value": 49.49513782764528
     },
     {
       "date": "2026-10-01",
-      "value": 30.009584024439814
+      "value": 30.001897859336665
     },
     {
       "date": "2026-11-01",
-      "value": 30.66165666248853
+      "value": 30.583909168952932
     },
     {
       "date": "2026-12-01",
-      "value": 30.32202378323387
+      "value": 30.061544702789977
     },
     {
       "date": "2026-12-10",
-      "value": 28.619678929829714
+      "value": 28.499233972524916
     }
   ],
   "backtest_note": "Geçmiş skor bugünkü revize edilmiş makro veri sağlayıcısı serileriyle yaklaşık hesaplanır; gerçek vintage/point-in-time backtest değildir.",
-  "generated_at": "2026-12-10T19:04:16.533375+00:00"
+  "generated_at": "2026-12-11T09:55:41.960002+00:00"
 }
