@@ -1,15 +1,15 @@
 {
-  "market_score": 39.0,
+  "market_score": 39.1,
   "stance": "Temkinli Risk-Off",
-  "confidence": 75.0,
+  "confidence": 72.0,
   "component_scores": {
     "macro": 29.1,
     "credit": 5,
     "options": 60,
-    "crypto": 48.7,
-    "crypto_derivatives": 41,
+    "crypto": 47.1,
+    "crypto_derivatives": 39,
     "equities": 47.5,
-    "news": 50
+    "news": 47
   },
   "plain_summary": [
     "Ana görüş: aşağı yönlü risk belirginleşmiş durumda. Yeni risk eklemek yerine pozisyon boyutunu küçültmek ve savunmayı artırmak daha uygun.",
@@ -17,26 +17,41 @@
     "Görüşü güçlendirecek teyit: CCC ve IG spreadleri yeniden daralmaya başlar, HY düşük kalırsa risk artırma teyidi. Görüşü bozacak sinyal: HY OAS %4.0 üzerine çıkar veya kredi döngüsü Late Cycle/Contraction'a dönerse riski azalt."
   ],
   "news_analysis": {
-    "score": 50,
+    "score": 47,
     "tone": "Karışık / Nötr",
-    "summary": "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 0 risk artırıcı, 6 nötr/karışık benzersiz başlık. Haber skoru 50/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
+    "summary": "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 1 risk artırıcı, 4 nötr/karışık benzersiz başlık. Haber skoru 47/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
     "positive_count": 0,
-    "negative_count": 0,
-    "neutral_count": 6,
-    "headline_count": 6,
-    "unique_story_count": 6,
+    "negative_count": 1,
+    "neutral_count": 4,
+    "headline_count": 5,
+    "unique_story_count": 5,
     "article_context_count": 0,
     "topic_summaries": [
       {
         "topic": "Makro / Fed / Hazine",
-        "tone": "karışık",
-        "count": 6,
+        "tone": "risk artırıcı",
+        "count": 5,
         "digest": "Federal Rezerv Kurulu Cuma günü aşağıda listelenen yaptırım eylemlerinin yerine getirildiğini duyurdu: Kurtis S.'ye karşı rıza yasağı kararı. Para Politikası Stratejisi, Araçlar ve İletişimin İncelenmesi Federal Rezerv Kurulu Cuma günü aşağıda listelenen yaptırım eylemlerinin yerine getirildiğini… | Çalışma İstatistikleri Bürosu, çalışma ekonomisi ve istatistiklerinin geniş alanında Federal Hükümetin başlıca bilgi toplama kurumudur. Kasım ayında, Tüm Kentsel Tüketiciler için Tüketici Fiyat Endeksi mevsimsellikten arındırılmış olarak (SA) yüzde 0,1 düştü ve mevsimsellikten arındırılmamış (NSA)…",
         "interpretation": "Enflasyon-büyüme dengesi ve Fed faiz patikası üzerinden geniş piyasayı etkiler.",
         "data_confirmation": "Makro skor 29/100; 30Y değişim +0.04 puan."
       }
     ],
     "important_news": [
+      {
+        "title": "Treasury yields sink to two-week low as AI stock selloff drags into Friday",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0FxcnZ3QnJidHRZcnh1RHI2Q1hObVI2dUVxRV9mNHBqbDkxOUM2Skw5dWItQ0lOSHI1dTI3X01kMlg3eHJ3d2RIQldFUFJjLU8tLUpXWXBXQVNlQnh5dHFaanVZWTc0c2tYWG1zVl9kV3pqV3MyZkk4VGZGUjBOWGlFZVRjZWR4LVhRMVI4NDBMUlMzNHNNblRoeUlSaThOZ3Q0?oc=5",
+        "published_at": "2026-12-11T12:39:32+00:00",
+        "topic": "Makro / Fed / Hazine",
+        "theme": "equities",
+        "impact_score": -1,
+        "impact": "Risk artırıcı",
+        "brief_summary": "Treasury yields sink to two-week low as AI stock selloff drags into Friday",
+        "summary_mode": "headline_only",
+        "read_mode": "trusted_google_headline",
+        "market_effect": "Bu haber şu aşamada risk artırıcı. Kazanç beklentisi ve risk iştahını etkiler; endeks genişliği ve VIX aynı yönde teyit verirse piyasa etkisi daha güvenilir olur. Veri teyidi: Hisse skoru 48/100; VIX 23.2.",
+        "interpretation": "Kazanç beklentisi, teknoloji genişliği ve volatilite üzerinden hisse risk iştahını etkiler.",
+        "data_confirmation": "Hisse skoru 48/100; VIX 23.2."
+      },
       {
         "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
         "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
@@ -96,44 +111,13 @@
         "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Büyüme-enflasyon dengesi üzerinden Fed faiz patikasını etkiler; düşük enflasyon/sağlam büyüme risk varlıkları için olumlu, tersi olumsuzdur. Veri teyidi: Makro skor 29/100; 30Y değişim +0.04 puan.",
         "interpretation": "Enflasyon-büyüme dengesi ve Fed faiz patikası üzerinden geniş piyasayı etkiler.",
         "data_confirmation": "Makro skor 29/100; 30Y değişim +0.04 puan."
-      },
-      {
-        "title": "Federal Reserve issues FOMC statement",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-        "published_at": "2026-12-09T19:00:00+00:00",
-        "topic": "Makro / Fed / Hazine",
-        "theme": "macro",
-        "impact_score": 0,
-        "impact": "Nötr / karışık",
-        "brief_summary": "Federal Açık Piyasa Komitesi, aşağıdaki açıklamanın yayınlanmasını 12-0 oyla onayladı: Komite, federal Resmi web sitelerinin, Amerika Birleşik Devletleri'ndeki resmi bir hükümet kuruluşuna ait olan .govA .gov web sitesini kullanma hedef aralığını yükseltmeye karar verdi. Para Politikası Stratejisi…",
-        "summary_mode": "article_context",
-        "read_mode": "publisher_article",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Büyüme-enflasyon dengesi üzerinden Fed faiz patikasını etkiler; düşük enflasyon/sağlam büyüme risk varlıkları için olumlu, tersi olumsuzdur. Veri teyidi: Makro skor 29/100; 30Y değişim +0.04 puan.",
-        "interpretation": "Enflasyon-büyüme dengesi ve Fed faiz patikası üzerinden geniş piyasayı etkiler.",
-        "data_confirmation": "Makro skor 29/100; 30Y değişim +0.04 puan."
-      },
-      {
-        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-        "published_at": "2026-12-09T19:00:00+00:00",
-        "topic": "Makro / Fed / Hazine",
-        "theme": "macro",
-        "impact_score": 0,
-        "impact": "Nötr / karışık",
-        "brief_summary": "Çarşamba günü yayınlanan ekteki tablolar ve grafikler, Federal Açık Piyasa Komitesi katılımcılarının, Amerika Birleşik Devletleri'ndeki resmi bir hükümet kuruluşuna ait olan .govA .gov web sitesini kullanan Resmi web siteleri ile birlikte yaptığı ekonomik tahminleri özetlemektedir. Para Politikası…",
-        "summary_mode": "article_context",
-        "read_mode": "publisher_article",
-        "market_effect": "Bu haber şu aşamada tek başına yön vermeyen. Büyüme-enflasyon dengesi üzerinden Fed faiz patikasını etkiler; düşük enflasyon/sağlam büyüme risk varlıkları için olumlu, tersi olumsuzdur. Veri teyidi: Makro skor 29/100; 30Y değişim +0.04 puan.",
-        "interpretation": "Enflasyon-büyüme dengesi ve Fed faiz patikası üzerinden geniş piyasayı etkiler.",
-        "data_confirmation": "Makro skor 29/100; 30Y değişim +0.04 puan."
       }
     ],
     "principle": "Her haberde önce 'ne oldu?' kısa özeti, sonra piyasa etkisi ve mevcut veri teyidi gösterilir. Haber tek başına pozisyon sinyali değildir."
   },
   "supportive_factors": [
     "Net likidite 3 haftada yaklaşık $+51B arttı; kısa vadede risk varlıkları için likidite rüzgârı destekleyici.",
-    "Stablecoin piyasa değeri 7 günde %+1.32; kripto içi dolar likiditesi genişliyor.",
-    "vadeli piyasa ve vadeli piyasa funding pozitif ama aşırı değil; perp talebi şimdilik kontrollü."
+    "Stablecoin piyasa değeri 7 günde %+1.19; kripto içi dolar likiditesi genişliyor."
   ],
   "risk_factors": [
     "Enflasyon seviyesi hâlâ makro rahatlama alanını sınırlıyor.",
@@ -141,12 +125,12 @@
     "ON RRP tamponu neredeyse tükenmiş; yeni Hazine arzını absorbe edecek eski likidite yastığı çok daha küçük.",
     "Kredi döngüsü Contraction (Kriz); kredi rejimi risk iştahını sınırlıyor.",
     "CCC spreadi %13.81 ve son 3 ayda +3.00 puan genişledi; düşük kaliteli kredide gizli stres var.",
-    "BTC ve ETH aktif adresleri aynı anda geriliyor: 7g BTC %-29.9, ETH %-5.7."
+    "BTC ve ETH aktif adresleri aynı anda geriliyor: 7g BTC %-20.2, ETH %-34.3."
   ],
   "cross_asset_read": [
-    "Kriptoda spot momentum: BTC 24s %+2.3, ETH %+2.1.",
+    "Kriptoda spot momentum: BTC 24s %-0.3, ETH %+0.6.",
     "Teknoloji içinde genişlik zayıf; bazı yüksek beta hisselerde sert satış varken endeks resmi daha sakin.",
-    "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 0 risk artırıcı, 6 nötr/karışık benzersiz başlık. Haber skoru 50/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
+    "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 1 risk artırıcı, 4 nötr/karışık benzersiz başlık. Haber skoru 47/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
     "Resmi Treasury tentative buyback takviminde 18 operasyon kaydı otomatik izlendi; operasyon duyurusu takvimi supersede edebilir."
   ],
   "investment_view": {
@@ -173,15 +157,16 @@
       "Kriptoda OI 24s çok hızlı artarken CVD ters yönde ve funding çapraz-borsada yükseliyorsa kaldıraçlı riski azalt.",
       "Olumsuz haber akışı uzun vadeli faiz, kredi spreadi ve volatilite tarafından aynı anda teyit edilirse riski azalt."
     ],
-    "confidence": 75.0,
+    "confidence": 72.0,
     "disclaimer": "Bu, ajanın genel piyasa koşullarına göre ürettiği model yatırım görüşüdür; kişisel risk toleransı, nakit ihtiyacı, mali durum veya vergi durumuna göre özelleştirilmiş tavsiye değildir."
   },
   "data_quality": {
-    "score": 77,
+    "score": 73,
     "issues": [
       "Gizli Baskı ajanında veri kapsamı dar; özel akışların bir bölümü henüz yok.",
       "Opsiyon ajanında SPX dealer GEX/wall gibi ücretli metrikler eksik.",
       "ana piyasa doğrudan erişilemiyor; alternatif türev kaynakları çalıştığı için ek kalite cezası uygulanmadı.",
+      "Haber kapsamı düşük; Harmanlayıcının haber yorumuna düşük ağırlık verildi.",
       "Treasury buyback sonuç tablosunun bazı alanları otomatik çekilemeyebilir; tentative schedule ve haber teyidi ayrı tutuluyor."
     ]
   },
@@ -341,7 +326,7 @@
     "note": "Tentative schedule planlamadır; preliminary/final announcement ve sonuçlar operasyon günü önceliklidir. Treasury buyback, Fed QE ile aynı mekanizma değildir.",
     "schedule_count": 18,
     "result_count": 0,
-    "generated_at": "2026-12-13T08:22:16.299505+00:00"
+    "generated_at": "2026-12-14T01:32:41.782866+00:00"
   },
   "buyback_news": [],
   "agent_status": {
@@ -356,5 +341,5 @@
     "news": "ok"
   },
   "method": "9 uzman ajan -> normalize alt skorlar -> haber kısa özeti + piyasa etkisi -> veri kalitesi cezası -> mekanizma + on-chain + çapraz-borsa türev + çapraz-varlık yorum katmanı.",
-  "generated_at": "2026-12-13T08:18:22.285940+00:00"
+  "generated_at": "2026-12-14T01:29:13.253701+00:00"
 }
