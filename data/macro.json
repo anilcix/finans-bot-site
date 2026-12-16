@@ -2,15 +2,15 @@
   "barometer": [
     {
       "label": "HY Kredi Spreadi",
-      "value": 3.85,
-      "percentile": 98.08673469387756,
+      "value": 3.91,
+      "percentile": 98.08917197452229,
       "weight": 2.0,
       "invert": true,
-      "level_score": 1.9132653061224403,
-      "momentum_score": 2.4818995024748958,
-      "change_1m": 0.6200000000000001,
-      "change_3m": 1.15,
-      "combined_score": 2.1122872748457997,
+      "level_score": 1.9108280254777128,
+      "momentum_score": 3.0637699235689198,
+      "change_1m": 0.5700000000000003,
+      "change_3m": 1.21,
+      "combined_score": 2.3143576898096354,
       "signal_label": "Risk-Off",
       "signal_emoji": "🔴"
     },
@@ -58,15 +58,15 @@
     },
     {
       "label": "IG Kredi Spreadi",
-      "value": 1.01,
-      "percentile": 92.33716475095785,
+      "value": 1.03,
+      "percentile": 93.62244897959184,
       "weight": 0.5,
       "invert": true,
-      "level_score": 7.662835249042146,
-      "momentum_score": 3.6854768153980757,
-      "change_1m": 0.12,
-      "change_3m": 0.22999999999999998,
-      "combined_score": 6.270759797266721,
+      "level_score": 6.377551020408163,
+      "momentum_score": 2.4857168305996993,
+      "change_1m": 0.13,
+      "change_3m": 0.25,
+      "combined_score": 5.0154090539752,
       "signal_label": "Risk-Off",
       "signal_emoji": "🔴"
     },
@@ -114,15 +114,15 @@
     },
     {
       "label": "GDPNow Anlık Tahmin",
-      "value": 1.508,
-      "percentile": 31.666666666666664,
+      "value": 1.6601,
+      "percentile": 33.33333333333333,
       "weight": 0.65,
       "invert": false,
-      "level_score": 31.666666666666664,
-      "momentum_score": 25.423728813559322,
+      "level_score": 33.33333333333333,
+      "momentum_score": 27.11864406779661,
       "change_1m": null,
-      "change_3m": -1.7641,
-      "combined_score": 29.481638418079093,
+      "change_3m": -1.612,
+      "combined_score": 31.158192090395477,
       "signal_label": "Kırılgan / Savunmacı",
       "signal_emoji": "🟠"
     },
@@ -155,7 +155,7 @@
       "signal_emoji": "🟠"
     }
   ],
-  "composite_score": 29.459032527869546,
+  "composite_score": 29.551676949825435,
   "score_method": {
     "level_weight": 0.65,
     "momentum_weight": 0.35
@@ -176,7 +176,7 @@
   "early_warnings": [
     {
       "name": "HY Kredi Spreadi",
-      "value": "385 bps",
+      "value": "391 bps",
       "warn": "400+ bps",
       "crisis": "600+ bps",
       "status": "🟢 Güvenli"
@@ -208,9 +208,9 @@
       "change": -15.760000000000218
     },
     "rrp": {
-      "date": "2026-12-15",
-      "value": 0.332,
-      "change": 0.007000000000000006
+      "date": "2026-12-16",
+      "value": 9.871,
+      "change": 9.689
     },
     "ust10": {
       "date": "2026-12-14",
@@ -1036,17 +1036,13 @@
         "value": 6984.580078125
       },
       {
-        "date": "2026-12-15",
-        "value": 6893.4599609375
+        "date": "2026-12-16",
+        "value": 6972.06005859375
       }
     ]
   },
   "credit_history": {
     "hy": [
-      {
-        "date": "2024-12-18",
-        "value": 2.73
-      },
       {
         "date": "2024-12-19",
         "value": 2.91
@@ -3122,13 +3118,13 @@
       {
         "date": "2026-12-14",
         "value": 3.85
+      },
+      {
+        "date": "2026-12-15",
+        "value": 3.91
       }
     ],
     "ig": [
-      {
-        "date": "2024-12-17",
-        "value": 0.79
-      },
       {
         "date": "2024-12-18",
         "value": 0.79
@@ -5204,13 +5200,13 @@
       {
         "date": "2026-12-14",
         "value": 1.01
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1.03
       }
     ],
     "ccc": [
-      {
-        "date": "2024-12-18",
-        "value": 7.16
-      },
       {
         "date": "2024-12-19",
         "value": 7.36
@@ -7286,6 +7282,10 @@
       {
         "date": "2026-12-14",
         "value": 13.74
+      },
+      {
+        "date": "2026-12-15",
+        "value": 13.7
       }
     ],
     "yield_curve": [
@@ -9674,9 +9674,9 @@
         "raw": 697.4299926757812
       },
       {
-        "date": "2026-12-15",
-        "value": 153.046165170701,
-        "raw": 688.5700073242188
+        "date": "2026-12-16",
+        "value": 154.77984251272042,
+        "raw": 696.3699951171875
       }
     ],
     "QQQ": [
@@ -9981,9 +9981,9 @@
         "raw": 631.7999877929688
       },
       {
-        "date": "2026-12-15",
-        "value": 172.57403948851174,
-        "raw": 626.530029296875
+        "date": "2026-12-16",
+        "value": 175.8958954213292,
+        "raw": 638.5900268554688
       }
     ],
     "BTC": [
@@ -10284,13 +10284,13 @@
       },
       {
         "date": "2026-12-01",
-        "value": 118.74462020690888,
-        "raw": 45696.640625
+        "value": 114.94491294885745,
+        "raw": 44234.39453125
       },
       {
         "date": "2026-12-16",
-        "value": 114.85665389050395,
-        "raw": 44200.4296875
+        "value": 113.17178389878681,
+        "raw": 43552.0390625
       }
     ]
   },
@@ -10525,21 +10525,21 @@
     },
     {
       "date": "2026-10-01",
-      "value": 29.90057926809783
+      "value": 30.039402183639947
     },
     {
       "date": "2026-11-01",
-      "value": 30.46978695697449
+      "value": 30.608609872516613
     },
     {
       "date": "2026-12-01",
-      "value": 29.997043038996065
+      "value": 30.135865954538186
     },
     {
-      "date": "2026-12-15",
-      "value": 27.57619872977061
+      "date": "2026-12-16",
+      "value": 27.68654590751425
     }
   ],
   "backtest_note": "Geçmiş skor bugünkü revize edilmiş makro veri sağlayıcısı serileriyle yaklaşık hesaplanır; gerçek vintage/point-in-time backtest değildir.",
-  "generated_at": "2026-12-16T09:02:57.863575+00:00"
+  "generated_at": "2026-12-16T19:43:57.012964+00:00"
 }
