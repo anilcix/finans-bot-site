@@ -1,5 +1,106 @@
 {
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "NIGHT",
+      "name": "Midnight",
+      "coingecko_id": "midnight-3",
+      "exchange": "ana piyasa",
+      "exchange_symbol": "NIGHTUSDT",
+      "price": 0.03334279,
+      "change_24h": -3.70795,
+      "volume_zscore_15m": 3.9539721649216677,
+      "pine_z_delta_15m": 4.026759211641737,
+      "pine_raw_delta_15m_base": 1382425.0,
+      "pine_delta_mean_20": 115566.85,
+      "pine_delta_stdev_20": 314609.8595459581,
+      "zscore_length": 20,
+      "zscore_volume_type": "base_asset_volume",
+      "base_volume_15m": 1750721.0,
+      "base_volume_mean_20": 311953.05,
+      "base_volume_stdev_20": 363879.1296419011,
+      "volume_15m_usd": 58257.97711,
+      "buyer_share_pct": 74.78202387243857,
+      "taker_buy_15m_usd": 43566.49435,
+      "taker_sell_15m_usd": 14691.482759999999,
+      "spot_delta_15m_usd": 28875.011590000002,
+      "price_change_15m_pct": 1.0331206320267405,
+      "price_candle_green": true,
+      "cvd_last3": [
+        {
+          "ts": 1797467400000,
+          "delta_usd": 208.1600499999986,
+          "green": true
+        },
+        {
+          "ts": 1797468300000,
+          "delta_usd": 4069.8016300000018,
+          "green": true
+        },
+        {
+          "ts": 1797469200000,
+          "delta_usd": 28875.011590000002,
+          "green": true
+        }
+      ],
+      "cvd_green_count_3": 3,
+      "cvd_green_streak": 3,
+      "cvd_45m_delta_usd": 33152.97327,
+      "cvd_note": "✅ Pine Z-Delta + true Spot CVD teyitli · son 3×15dk CVD yeşil",
+      "signal_score": 11.508933763807264,
+      "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
+      "signal_time_utc": "2026-12-17T01:00:00+00:00"
+    },
+    {
+      "symbol": "JUP",
+      "name": "Jupiter",
+      "coingecko_id": "jupiter-exchange-solana",
+      "exchange": "ana piyasa",
+      "exchange_symbol": "JUPUSDT",
+      "price": 0.183816,
+      "change_24h": 1.20131,
+      "volume_zscore_15m": 2.6958055717577483,
+      "pine_z_delta_15m": 2.0983916190861476,
+      "pine_raw_delta_15m_base": 98492.59999999999,
+      "pine_delta_mean_20": 21308.7,
+      "pine_delta_stdev_20": 36782.40958359036,
+      "zscore_length": 20,
+      "zscore_volume_type": "base_asset_volume",
+      "base_volume_15m": 164105.6,
+      "base_volume_mean_20": 54640.04,
+      "base_volume_stdev_20": 40605.88090877232,
+      "volume_15m_usd": 30118.07503,
+      "buyer_share_pct": 79.71036434462326,
+      "taker_buy_15m_usd": 24007.22734,
+      "taker_sell_15m_usd": 6110.847689999999,
+      "spot_delta_15m_usd": 17896.379650000003,
+      "price_change_15m_pct": 0.8781558726673966,
+      "price_candle_green": true,
+      "cvd_last3": [
+        {
+          "ts": 1797467400000,
+          "delta_usd": 18897.237119999998,
+          "green": true
+        },
+        {
+          "ts": 1797468300000,
+          "delta_usd": -1136.7812299999996,
+          "green": false
+        },
+        {
+          "ts": 1797469200000,
+          "delta_usd": 17896.379650000003,
+          "green": true
+        }
+      ],
+      "cvd_green_count_3": 2,
+      "cvd_green_streak": 1,
+      "cvd_45m_delta_usd": 35656.83554,
+      "cvd_note": "✅ Pine Z-Delta + true Spot CVD aynı yönde",
+      "signal_score": 8.115233625306221,
+      "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
+      "signal_time_utc": "2026-12-17T01:00:00+00:00"
+    }
+  ],
   "window": "15m",
   "rule": "Top 200 → Vol Z >= 2.0 + Pine Z-Delta >= 1.0 + taker alıcı payı >= %65 + true Spot CVD > 0",
   "scan_meta": {
@@ -8,7 +109,7 @@
     "binance_spot_matched": 96,
     "scanned": 96,
     "failed": 0,
-    "signal_count_before_cap": 0,
+    "signal_count_before_cap": 2,
     "max_results": 10,
     "universe_mode": "coingecko_market_cap_top200",
     "coingecko_cache_hours": 6,
@@ -18,5 +119,5 @@
   "zscore_formula": "z = (X_current - mean(X_last20_including_current)) / population_stdev(X_last20_including_current)",
   "pine_delta_formula": "raw_delta_15m = sum(1m volume * (+1 if close>=open else -1)); z_delta = zscore(raw_delta_15m, 20)",
   "cvd_rule": "True Spot CVD = taker-buy quote - taker-sell quote; Pine Z-Delta ile karıştırılmaz, ek teyit olarak kullanılır.",
-  "generated_at": "2026-12-16T19:43:57.012964+00:00"
+  "generated_at": "2026-12-17T01:13:03.968340+00:00"
 }
