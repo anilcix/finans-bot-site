@@ -1,165 +1,14 @@
 {
-  "movers": [
-    {
-      "symbol": "HBAR",
-      "name": "Hedera",
-      "coingecko_id": "hedera-hashgraph",
-      "exchange": "ana piyasa",
-      "exchange_symbol": "HBARUSDT",
-      "price": 0.04649497,
-      "change_24h": 1.82208,
-      "volume_zscore_15m": 3.5606413901720013,
-      "pine_z_delta_15m": 3.7675354764112354,
-      "pine_raw_delta_15m_base": 2821885.0,
-      "pine_delta_mean_20": 176919.65,
-      "pine_delta_stdev_20": 702041.2592158152,
-      "zscore_length": 20,
-      "zscore_volume_type": "base_asset_volume",
-      "base_volume_15m": 3334897.0,
-      "base_volume_mean_20": 969849.35,
-      "base_volume_stdev_20": 664219.557894246,
-      "volume_15m_usd": 155009.20802,
-      "buyer_share_pct": 81.8526577941289,
-      "taker_buy_15m_usd": 126879.15659,
-      "taker_sell_15m_usd": 28130.051429999992,
-      "spot_delta_15m_usd": 98749.10516,
-      "price_change_15m_pct": 0.21542438604049696,
-      "price_candle_green": true,
-      "cvd_last3": [
-        {
-          "ts": 1797585300000,
-          "delta_usd": -1828.9136000000017,
-          "green": false
-        },
-        {
-          "ts": 1797586200000,
-          "delta_usd": 16723.72283,
-          "green": true
-        },
-        {
-          "ts": 1797587100000,
-          "delta_usd": 98749.10516,
-          "green": true
-        }
-      ],
-      "cvd_green_count_3": 2,
-      "cvd_green_streak": 2,
-      "cvd_45m_delta_usd": 113643.91439,
-      "cvd_note": "✅ Pine Z-Delta + true Spot CVD teyitli · son 2×15dk CVD yeşil",
-      "signal_score": 11.213442645996125,
-      "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
-      "signal_time_utc": "2026-12-18T09:45:00+00:00"
-    },
-    {
-      "symbol": "DCR",
-      "name": "Decred",
-      "coingecko_id": "decred",
-      "exchange": "ana piyasa",
-      "exchange_symbol": "DCRUSDT",
-      "price": 7.7,
-      "change_24h": -11.67965,
-      "volume_zscore_15m": 2.9288375227970493,
-      "pine_z_delta_15m": 3.198748289241973,
-      "pine_raw_delta_15m_base": 1328.432,
-      "pine_delta_mean_20": 80.7566,
-      "pine_delta_stdev_20": 390.0511347504837,
-      "zscore_length": 20,
-      "zscore_volume_type": "base_asset_volume",
-      "base_volume_15m": 2027.25,
-      "base_volume_mean_20": 487.2599,
-      "base_volume_stdev_20": 525.8025028746915,
-      "volume_15m_usd": 16506.84348,
-      "buyer_share_pct": 82.22501943781683,
-      "taker_buy_15m_usd": 13572.75526,
-      "taker_sell_15m_usd": 2934.0882199999996,
-      "spot_delta_15m_usd": 10638.66704,
-      "price_change_15m_pct": 3.8798498122653458,
-      "price_candle_green": true,
-      "cvd_last3": [
-        {
-          "ts": 1797585300000,
-          "delta_usd": 44.68632000000025,
-          "green": true
-        },
-        {
-          "ts": 1797586200000,
-          "delta_usd": 364.72119999999995,
-          "green": true
-        },
-        {
-          "ts": 1797587100000,
-          "delta_usd": 10638.66704,
-          "green": true
-        }
-      ],
-      "cvd_green_count_3": 3,
-      "cvd_green_streak": 3,
-      "cvd_45m_delta_usd": 11048.074560000001,
-      "cvd_note": "✅ Pine Z-Delta + true Spot CVD teyitli · son 3×15dk CVD yeşil",
-      "signal_score": 10.400087755820707,
-      "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
-      "signal_time_utc": "2026-12-18T09:45:00+00:00"
-    },
-    {
-      "symbol": "SEI",
-      "name": "Sei",
-      "coingecko_id": "sei-network",
-      "exchange": "ana piyasa",
-      "exchange_symbol": "SEIUSDT",
-      "price": 0.0297425,
-      "change_24h": -0.60069,
-      "volume_zscore_15m": 2.1654525461591314,
-      "pine_z_delta_15m": 2.352515861647044,
-      "pine_raw_delta_15m_base": 359747.5,
-      "pine_delta_mean_20": 64198.875,
-      "pine_delta_stdev_20": 125630.87451112038,
-      "zscore_length": 20,
-      "zscore_volume_type": "base_asset_volume",
-      "base_volume_15m": 692535.7000000001,
-      "base_volume_mean_20": 251535.035,
-      "base_volume_stdev_20": 203652.88806822573,
-      "volume_15m_usd": 20658.011132,
-      "buyer_share_pct": 74.76638468392902,
-      "taker_buy_15m_usd": 15445.248071,
-      "taker_sell_15m_usd": 5212.763061,
-      "spot_delta_15m_usd": 10232.48501,
-      "price_change_15m_pct": -0.23403543965229145,
-      "price_candle_green": false,
-      "cvd_last3": [
-        {
-          "ts": 1797585300000,
-          "delta_usd": -6963.16624,
-          "green": false
-        },
-        {
-          "ts": 1797586200000,
-          "delta_usd": -1123.8822790000004,
-          "green": false
-        },
-        {
-          "ts": 1797587100000,
-          "delta_usd": 10232.48501,
-          "green": true
-        }
-      ],
-      "cvd_green_count_3": 1,
-      "cvd_green_streak": 1,
-      "cvd_45m_delta_usd": 2145.4364910000004,
-      "cvd_note": "✅ Pine Z-Delta + true Spot CVD aynı yönde",
-      "signal_score": 7.344606876199077,
-      "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
-      "signal_time_utc": "2026-12-18T09:45:00+00:00"
-    }
-  ],
+  "movers": [],
   "window": "15m",
   "rule": "Top 200 → Vol Z >= 2.0 + Pine Z-Delta >= 1.0 + taker alıcı payı >= %65 + true Spot CVD > 0",
   "scan_meta": {
     "top200_received": 200,
     "non_stable_universe": 189,
-    "binance_spot_matched": 97,
-    "scanned": 97,
+    "binance_spot_matched": 96,
+    "scanned": 96,
     "failed": 0,
-    "signal_count_before_cap": 3,
+    "signal_count_before_cap": 0,
     "max_results": 10,
     "universe_mode": "coingecko_market_cap_top200",
     "coingecko_cache_hours": 6,
@@ -169,5 +18,5 @@
   "zscore_formula": "z = (X_current - mean(X_last20_including_current)) / population_stdev(X_last20_including_current)",
   "pine_delta_formula": "raw_delta_15m = sum(1m volume * (+1 if close>=open else -1)); z_delta = zscore(raw_delta_15m, 20)",
   "cvd_rule": "True Spot CVD = taker-buy quote - taker-sell quote; Pine Z-Delta ile karıştırılmaz, ek teyit olarak kullanılır.",
-  "generated_at": "2026-12-18T10:12:29.931177+00:00"
+  "generated_at": "2026-12-18T19:22:41.053494+00:00"
 }
