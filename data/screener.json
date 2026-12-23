@@ -1,54 +1,204 @@
 {
   "movers": [
     {
-      "symbol": "LDO",
-      "name": "Lido DAO",
-      "coingecko_id": "lido-dao",
+      "symbol": "LUNC",
+      "name": "Terra Luna Classic",
+      "coingecko_id": "terra-luna",
       "exchange": "ana piyasa",
-      "exchange_symbol": "LDOUSDT",
-      "price": 0.199556,
-      "change_24h": -0.42459,
-      "volume_zscore_15m": 3.4234214109453425,
-      "pine_z_delta_15m": 3.7108099659594505,
-      "pine_raw_delta_15m_base": 116524.75,
-      "pine_delta_mean_20": 11550.102,
-      "pine_delta_stdev_20": 28288.877351028194,
+      "exchange_symbol": "LUNCUSDT",
+      "price": 3.65e-05,
+      "change_24h": 1.14028,
+      "volume_zscore_15m": 3.4096804995171834,
+      "pine_z_delta_15m": 3.7803919506337613,
+      "pine_raw_delta_15m_base": 674404361.0,
+      "pine_delta_mean_20": 58452449.9,
+      "pine_delta_stdev_20": 162933346.36815614,
       "zscore_length": 20,
       "zscore_volume_type": "base_asset_volume",
-      "base_volume_15m": 138304.77,
-      "base_volume_mean_20": 31616.471999999998,
-      "base_volume_stdev_20": 31164.231683221005,
-      "volume_15m_usd": 27594.371569,
-      "buyer_share_pct": 66.84685690295817,
-      "taker_buy_15m_usd": 18445.970076,
-      "taker_sell_15m_usd": 9148.401492999998,
-      "spot_delta_15m_usd": 9297.568583000004,
-      "price_change_15m_pct": 0.0,
+      "base_volume_15m": 724497859.0,
+      "base_volume_mean_20": 172801459.8,
+      "base_volume_stdev_20": 161802960.50557265,
+      "volume_15m_usd": 26371.59401592,
+      "buyer_share_pct": 80.56396378749126,
+      "taker_buy_15m_usd": 21246.00145317,
+      "taker_sell_15m_usd": 5125.59256275,
+      "spot_delta_15m_usd": 16120.40889042,
+      "price_change_15m_pct": 0.4966887417218624,
       "price_candle_green": true,
       "cvd_last3": [
         {
-          "ts": 1798020900000,
-          "delta_usd": -1022.5886569999999,
-          "green": false
+          "ts": 1798054200000,
+          "delta_usd": 372.2932766600002,
+          "green": true
         },
         {
-          "ts": 1798021800000,
-          "delta_usd": -152.22130700000002,
-          "green": false
+          "ts": 1798055100000,
+          "delta_usd": 240.18698873999983,
+          "green": true
         },
         {
-          "ts": 1798022700000,
-          "delta_usd": 9297.568583000004,
+          "ts": 1798056000000,
+          "delta_usd": 16120.40889042,
           "green": true
         }
       ],
-      "cvd_green_count_3": 1,
-      "cvd_green_streak": 1,
-      "cvd_45m_delta_usd": 8122.758619000004,
-      "cvd_note": "✅ Pine Z-Delta + true Spot CVD aynı yönde",
-      "signal_score": 9.16891706720061,
+      "cvd_green_count_3": 3,
+      "cvd_green_streak": 3,
+      "cvd_45m_delta_usd": 16732.88915582,
+      "cvd_note": "✅ Pine Z-Delta + true Spot CVD teyitli · son 3×15dk CVD yeşil",
+      "signal_score": 11.296468828900071,
       "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
-      "signal_time_utc": "2026-12-23T10:45:00+00:00"
+      "signal_time_utc": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "symbol": "VIRTUAL",
+      "name": "Virtuals Protocol",
+      "coingecko_id": "virtual-protocol",
+      "exchange": "ana piyasa",
+      "exchange_symbol": "VIRTUALUSDT",
+      "price": 0.306184,
+      "change_24h": 7.6596,
+      "volume_zscore_15m": 2.9682721189829926,
+      "pine_z_delta_15m": 3.488220311245178,
+      "pine_raw_delta_15m_base": 156582.4,
+      "pine_delta_mean_20": 17578.54,
+      "pine_delta_stdev_20": 39849.50708299163,
+      "zscore_length": 20,
+      "zscore_volume_type": "base_asset_volume",
+      "base_volume_15m": 186305.6,
+      "base_volume_mean_20": 56042.77,
+      "base_volume_stdev_20": 43885.070094123126,
+      "volume_15m_usd": 57159.67822,
+      "buyer_share_pct": 68.81547722960572,
+      "taker_buy_15m_usd": 39334.70535,
+      "taker_sell_15m_usd": 17824.972870000005,
+      "spot_delta_15m_usd": 21509.73247999999,
+      "price_change_15m_pct": -0.032669062397905346,
+      "price_candle_green": false,
+      "cvd_last3": [
+        {
+          "ts": 1798054200000,
+          "delta_usd": -151.00378,
+          "green": false
+        },
+        {
+          "ts": 1798055100000,
+          "delta_usd": 3109.6211300000004,
+          "green": true
+        },
+        {
+          "ts": 1798056000000,
+          "delta_usd": 21509.73247999999,
+          "green": true
+        }
+      ],
+      "cvd_green_count_3": 2,
+      "cvd_green_streak": 2,
+      "cvd_45m_delta_usd": 24468.349829999992,
+      "cvd_note": "✅ Pine Z-Delta + true Spot CVD teyitli · son 2×15dk CVD yeşil",
+      "signal_score": 9.038040153188742,
+      "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
+      "signal_time_utc": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "symbol": "JASMY",
+      "name": "JasmyCoin",
+      "coingecko_id": "jasmycoin",
+      "exchange": "ana piyasa",
+      "exchange_symbol": "JASMYUSDT",
+      "price": 0.00271923,
+      "change_24h": 5.84988,
+      "volume_zscore_15m": 3.0679790091414887,
+      "pine_z_delta_15m": 1.9390663659196645,
+      "pine_raw_delta_15m_base": 1290036.8,
+      "pine_delta_mean_20": 361781.64,
+      "pine_delta_stdev_20": 478712.4238317368,
+      "zscore_length": 20,
+      "zscore_volume_type": "base_asset_volume",
+      "base_volume_15m": 2138515.4,
+      "base_volume_mean_20": 507751.7,
+      "base_volume_stdev_20": 531543.3042862754,
+      "volume_15m_usd": 5818.172684,
+      "buyer_share_pct": 83.24349604333607,
+      "taker_buy_15m_usd": 4843.250348,
+      "taker_sell_15m_usd": 974.9223360000005,
+      "spot_delta_15m_usd": 3868.328011999999,
+      "price_change_15m_pct": 0.36900369003689537,
+      "price_candle_green": true,
+      "cvd_last3": [
+        {
+          "ts": 1798054200000,
+          "delta_usd": 865.106272,
+          "green": true
+        },
+        {
+          "ts": 1798055100000,
+          "delta_usd": -84.75508399999998,
+          "green": false
+        },
+        {
+          "ts": 1798056000000,
+          "delta_usd": 3868.328011999999,
+          "green": true
+        }
+      ],
+      "cvd_green_count_3": 2,
+      "cvd_green_streak": 1,
+      "cvd_45m_delta_usd": 4648.679199999999,
+      "cvd_note": "✅ Pine Z-Delta + true Spot CVD aynı yönde",
+      "signal_score": 8.68139497939476,
+      "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
+      "signal_time_utc": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "symbol": "CAKE",
+      "name": "PancakeSwap",
+      "coingecko_id": "pancakeswap-token",
+      "exchange": "ana piyasa",
+      "exchange_symbol": "CAKEUSDT",
+      "price": 1.45,
+      "change_24h": 2.57051,
+      "volume_zscore_15m": 2.190224967729948,
+      "pine_z_delta_15m": 2.2780474524044583,
+      "pine_raw_delta_15m_base": 6639.13,
+      "pine_delta_mean_20": 1647.749,
+      "pine_delta_stdev_20": 2191.078590014288,
+      "zscore_length": 20,
+      "zscore_volume_type": "base_asset_volume",
+      "base_volume_15m": 7058.389999999999,
+      "base_volume_mean_20": 2676.772,
+      "base_volume_stdev_20": 2000.533308019639,
+      "volume_15m_usd": 10260.36205,
+      "buyer_share_pct": 85.00883445920898,
+      "taker_buy_15m_usd": 8722.21419,
+      "taker_sell_15m_usd": 1538.1478599999991,
+      "spot_delta_15m_usd": 7184.0663300000015,
+      "price_change_15m_pct": -0.06882312456986117,
+      "price_candle_green": false,
+      "cvd_last3": [
+        {
+          "ts": 1798054200000,
+          "delta_usd": -865.8531499999999,
+          "green": false
+        },
+        {
+          "ts": 1798055100000,
+          "delta_usd": 328.7992999999997,
+          "green": true
+        },
+        {
+          "ts": 1798056000000,
+          "delta_usd": 7184.0663300000015,
+          "green": true
+        }
+      ],
+      "cvd_green_count_3": 2,
+      "cvd_green_streak": 2,
+      "cvd_45m_delta_usd": 6647.012480000001,
+      "cvd_note": "✅ Pine Z-Delta + true Spot CVD teyitli · son 2×15dk CVD yeşil",
+      "signal_score": 8.669155866055304,
+      "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
+      "signal_time_utc": "2026-12-23T20:00:00+00:00"
     }
   ],
   "window": "15m",
@@ -56,10 +206,10 @@
   "scan_meta": {
     "top200_received": 200,
     "non_stable_universe": 189,
-    "binance_spot_matched": 98,
-    "scanned": 98,
+    "binance_spot_matched": 97,
+    "scanned": 97,
     "failed": 0,
-    "signal_count_before_cap": 1,
+    "signal_count_before_cap": 4,
     "max_results": 10,
     "universe_mode": "coingecko_market_cap_top200",
     "coingecko_cache_hours": 6,
@@ -69,5 +219,5 @@
   "zscore_formula": "z = (X_current - mean(X_last20_including_current)) / population_stdev(X_last20_including_current)",
   "pine_delta_formula": "raw_delta_15m = sum(1m volume * (+1 if close>=open else -1)); z_delta = zscore(raw_delta_15m, 20)",
   "cvd_rule": "True Spot CVD = taker-buy quote - taker-sell quote; Pine Z-Delta ile karıştırılmaz, ek teyit olarak kullanılır.",
-  "generated_at": "2026-12-23T11:04:16.561791+00:00"
+  "generated_at": "2026-12-23T20:20:07.900919+00:00"
 }
