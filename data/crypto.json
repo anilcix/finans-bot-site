@@ -1,37 +1,37 @@
 {
   "btc": {
-    "price": 47119,
-    "change_24h": 0.20788276242042283
+    "price": 49784,
+    "change_24h": 6.345114456285106
   },
   "eth": {
-    "price": 1527.25,
-    "change_24h": 0.618972798426372
+    "price": 1582.24,
+    "change_24h": 5.118945860949807
   },
   "global": {
-    "total_usd": 1760609291106.3457,
-    "total2_usd": 814153605212.7996,
-    "total3_usd": 627583265715.914,
-    "btc_dominance": 53.75728111140461,
-    "eth_dominance": 10.59691894387579
+    "total_usd": 1834252089078.0386,
+    "total2_usd": 832535020986.0342,
+    "total3_usd": 639149308324.0541,
+    "btc_dominance": 54.61174470274168,
+    "eth_dominance": 10.543028071958355
   },
-  "usdt_market_cap_usd": 169773992783.46106,
-  "usdt_dominance": 9.642911328542242,
-  "stablecoin_supply_usd": 282288522827,
-  "stablecoin_market_cap_usd": 280139426946.6058,
-  "stablecoin_7d_change_pct": -0.3411132924701077,
+  "usdt_market_cap_usd": 169835049933.4843,
+  "usdt_dominance": 9.259089900715313,
+  "stablecoin_supply_usd": 282300305674,
+  "stablecoin_market_cap_usd": 280180369266.7875,
+  "stablecoin_7d_change_pct": -0.33665136902978343,
   "defi": {
     "ok": true,
-    "total_tvl_usd": 59822058133.62253,
+    "total_tvl_usd": 61142477263.59547,
     "chains": {
-      "Ethereum": 32732422329.151268,
-      "BSC": 3626766666.642633,
-      "Arbitrum": 1087653283.1358457,
-      "Base": 4067101967.493374,
-      "Solana": 4051099860.4003263,
-      "Bitcoin": 426031299.0588678
+      "Base": 4196225513.675352,
+      "Arbitrum": 1106519614.6621306,
+      "BSC": 3734645678.172638,
+      "Ethereum": 33522849349.559917,
+      "Solana": 4135911142.2728324,
+      "Bitcoin": 447824906.76234263
     },
-    "stablecoin_market_cap_usd": 280139426946.6058,
-    "stablecoin_7d_change_pct": -0.3411132924701077,
+    "stablecoin_market_cap_usd": 280180369266.7875,
+    "stablecoin_7d_change_pct": -0.33665136902978343,
     "errors": []
   },
   "network": {
@@ -67,18 +67,18 @@
       "unit": "US$m",
       "days": [
         {
+          "date": "2026-12-24",
+          "total_usd_m": 0.0,
+          "funds_usd_m": {}
+        },
+        {
           "date": "2026-12-23",
-          "total_usd_m": -38.9,
+          "total_usd_m": 19.8,
           "funds_usd_m": {}
         },
         {
           "date": "2026-12-22",
           "total_usd_m": -77.3,
-          "funds_usd_m": {}
-        },
-        {
-          "date": "2026-12-21",
-          "total_usd_m": -216.6,
           "funds_usd_m": {}
         }
       ],
@@ -90,18 +90,18 @@
       "unit": "US$m",
       "days": [
         {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "total_usd_m": 0.0,
+          "funds_usd_m": {}
+        },
+        {
+          "date": "2026-12-23",
+          "total_usd_m": -13.7,
           "funds_usd_m": {}
         },
         {
           "date": "2026-12-22",
           "total_usd_m": -32.5,
-          "funds_usd_m": {}
-        },
-        {
-          "date": "2026-12-21",
-          "total_usd_m": 26.6,
           "funds_usd_m": {}
         }
       ],
@@ -120,66 +120,66 @@
         "exchange_code": "A",
         "symbol": "BTCUSDT_PERP.A",
         "symbol_on_exchange": "BTCUSDT",
-        "open_interest_usd": 5462510791.9725,
-        "open_interest_24h_ago_usd": 5423761564.613701,
-        "open_interest_change_24h_pct": 0.7144345653321338,
+        "open_interest_usd": 5816476827.75,
+        "open_interest_24h_ago_usd": 5462841359.9232,
+        "open_interest_change_24h_pct": 6.473471304167111,
         "funding_pct": 0.01,
-        "long_short_ratio": 2.459,
-        "long_liquidations_24h_usd": 8026744.4109000005,
-        "short_liquidations_24h_usd": 6266013.787399999,
-        "total_liquidations_24h_usd": 14292758.1983
+        "long_short_ratio": 1.5189,
+        "long_liquidations_24h_usd": 8878120.670200001,
+        "short_liquidations_24h_usd": 37419560.051699996,
+        "total_liquidations_24h_usd": 46297680.7219
       },
       {
         "exchange": "vadeli piyasa",
         "exchange_code": "6",
         "symbol": "BTCUSDT.6",
         "symbol_on_exchange": "BTCUSDT",
-        "open_interest_usd": 3170499816.0976,
-        "open_interest_24h_ago_usd": 3081694994.4585,
-        "open_interest_change_24h_pct": 2.881687571248581,
-        "funding_pct": 0.00874,
-        "long_short_ratio": 2.315649867374005,
-        "long_liquidations_24h_usd": 5179837.815099999,
-        "short_liquidations_24h_usd": 2409971.4167,
-        "total_liquidations_24h_usd": 7589809.231799999
+        "open_interest_usd": 3579641846.253,
+        "open_interest_24h_ago_usd": 3181221093.8316,
+        "open_interest_change_24h_pct": 12.524145309923252,
+        "funding_pct": 0.01,
+        "long_short_ratio": 1.9859659599880561,
+        "long_liquidations_24h_usd": 3345814.5571999997,
+        "short_liquidations_24h_usd": 15995254.686,
+        "total_liquidations_24h_usd": 19341069.2432
       },
       {
         "exchange": "vadeli piyasa",
         "exchange_code": "3",
         "symbol": "BTCUSDT_PERP.3",
         "symbol_on_exchange": "BTC-USDT-SWAP",
-        "open_interest_usd": 1545799057.8218882,
-        "open_interest_24h_ago_usd": 1483761471.5574062,
-        "open_interest_change_24h_pct": 4.18110238429128,
-        "funding_pct": 0.007446681198839999,
+        "open_interest_usd": 1728450827.7302794,
+        "open_interest_24h_ago_usd": 1530095814.5182288,
+        "open_interest_change_24h_pct": 12.963568119719703,
+        "funding_pct": 0.01,
         "long_short_ratio": null,
-        "long_liquidations_24h_usd": 1453880.4278000002,
-        "short_liquidations_24h_usd": 1191178.6739700001,
-        "total_liquidations_24h_usd": 2645059.1017700005
+        "long_liquidations_24h_usd": 1620687.94629,
+        "short_liquidations_24h_usd": 3672320.03275,
+        "total_liquidations_24h_usd": 5293007.97904
       },
       {
         "exchange": "vadeli piyasa",
         "exchange_code": "H",
         "symbol": "BTC.H",
         "symbol_on_exchange": "BTC",
-        "open_interest_usd": 2300853899.6127954,
-        "open_interest_24h_ago_usd": 2191407212.71836,
-        "open_interest_change_24h_pct": 4.994356423545354,
+        "open_interest_usd": 2453372656.3528,
+        "open_interest_24h_ago_usd": 2250209791.5795197,
+        "open_interest_change_24h_pct": 9.028618821833101,
         "funding_pct": 0.00125,
         "long_short_ratio": null,
-        "long_liquidations_24h_usd": 13006130.837620001,
-        "short_liquidations_24h_usd": 3158778.2002799995,
-        "total_liquidations_24h_usd": 16164909.0379
+        "long_liquidations_24h_usd": 2147670.8238,
+        "short_liquidations_24h_usd": 15502006.046,
+        "total_liquidations_24h_usd": 17649676.8698
       },
       {
         "exchange": "vadeli piyasa",
         "exchange_code": "K",
         "symbol": "pf_xbtusd.K",
         "symbol_on_exchange": "pf_xbtusd",
-        "open_interest_usd": 107433883.134,
-        "open_interest_24h_ago_usd": 112017795.97150001,
-        "open_interest_change_24h_pct": -4.092129110151621,
-        "funding_pct": 0.00102268125,
+        "open_interest_usd": 115477807.588,
+        "open_interest_24h_ago_usd": 108621568.3728,
+        "open_interest_change_24h_pct": 6.312042182698674,
+        "funding_pct": 0.0008859495833333,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
         "short_liquidations_24h_usd": 0,
@@ -190,10 +190,10 @@
         "exchange_code": "2",
         "symbol": "BTC_USDC-PERPETUAL.2",
         "symbol_on_exchange": "BTC_USDC-PERPETUAL",
-        "open_interest_usd": 99555229.90079999,
-        "open_interest_24h_ago_usd": 106262211.62362,
-        "open_interest_change_24h_pct": -6.311727960807079,
-        "funding_pct": 0.001206,
+        "open_interest_usd": 106453817.04540001,
+        "open_interest_24h_ago_usd": 100015012.50538,
+        "open_interest_change_24h_pct": 6.437838059235013,
+        "funding_pct": 0.0,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
         "short_liquidations_24h_usd": 0,
@@ -207,7 +207,7 @@
         "open_interest_usd": null,
         "open_interest_24h_ago_usd": null,
         "open_interest_change_24h_pct": null,
-        "funding_pct": 0.01,
+        "funding_pct": 0.005302,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
         "short_liquidations_24h_usd": 0,
@@ -220,66 +220,66 @@
         "exchange_code": "A",
         "symbol": "BTCUSDT_PERP.A",
         "symbol_on_exchange": "BTCUSDT",
-        "open_interest_usd": 5462510791.9725,
-        "open_interest_24h_ago_usd": 5423761564.613701,
-        "open_interest_change_24h_pct": 0.7144345653321338,
+        "open_interest_usd": 5816476827.75,
+        "open_interest_24h_ago_usd": 5462841359.9232,
+        "open_interest_change_24h_pct": 6.473471304167111,
         "funding_pct": 0.01,
-        "long_short_ratio": 2.459,
-        "long_liquidations_24h_usd": 8026744.4109000005,
-        "short_liquidations_24h_usd": 6266013.787399999,
-        "total_liquidations_24h_usd": 14292758.1983
+        "long_short_ratio": 1.5189,
+        "long_liquidations_24h_usd": 8878120.670200001,
+        "short_liquidations_24h_usd": 37419560.051699996,
+        "total_liquidations_24h_usd": 46297680.7219
       },
       "Bybit": {
         "exchange": "vadeli piyasa",
         "exchange_code": "6",
         "symbol": "BTCUSDT.6",
         "symbol_on_exchange": "BTCUSDT",
-        "open_interest_usd": 3170499816.0976,
-        "open_interest_24h_ago_usd": 3081694994.4585,
-        "open_interest_change_24h_pct": 2.881687571248581,
-        "funding_pct": 0.00874,
-        "long_short_ratio": 2.315649867374005,
-        "long_liquidations_24h_usd": 5179837.815099999,
-        "short_liquidations_24h_usd": 2409971.4167,
-        "total_liquidations_24h_usd": 7589809.231799999
+        "open_interest_usd": 3579641846.253,
+        "open_interest_24h_ago_usd": 3181221093.8316,
+        "open_interest_change_24h_pct": 12.524145309923252,
+        "funding_pct": 0.01,
+        "long_short_ratio": 1.9859659599880561,
+        "long_liquidations_24h_usd": 3345814.5571999997,
+        "short_liquidations_24h_usd": 15995254.686,
+        "total_liquidations_24h_usd": 19341069.2432
       },
       "OKX": {
         "exchange": "vadeli piyasa",
         "exchange_code": "3",
         "symbol": "BTCUSDT_PERP.3",
         "symbol_on_exchange": "BTC-USDT-SWAP",
-        "open_interest_usd": 1545799057.8218882,
-        "open_interest_24h_ago_usd": 1483761471.5574062,
-        "open_interest_change_24h_pct": 4.18110238429128,
-        "funding_pct": 0.007446681198839999,
+        "open_interest_usd": 1728450827.7302794,
+        "open_interest_24h_ago_usd": 1530095814.5182288,
+        "open_interest_change_24h_pct": 12.963568119719703,
+        "funding_pct": 0.01,
         "long_short_ratio": null,
-        "long_liquidations_24h_usd": 1453880.4278000002,
-        "short_liquidations_24h_usd": 1191178.6739700001,
-        "total_liquidations_24h_usd": 2645059.1017700005
+        "long_liquidations_24h_usd": 1620687.94629,
+        "short_liquidations_24h_usd": 3672320.03275,
+        "total_liquidations_24h_usd": 5293007.97904
       },
       "Hyperliquid": {
         "exchange": "vadeli piyasa",
         "exchange_code": "H",
         "symbol": "BTC.H",
         "symbol_on_exchange": "BTC",
-        "open_interest_usd": 2300853899.6127954,
-        "open_interest_24h_ago_usd": 2191407212.71836,
-        "open_interest_change_24h_pct": 4.994356423545354,
+        "open_interest_usd": 2453372656.3528,
+        "open_interest_24h_ago_usd": 2250209791.5795197,
+        "open_interest_change_24h_pct": 9.028618821833101,
         "funding_pct": 0.00125,
         "long_short_ratio": null,
-        "long_liquidations_24h_usd": 13006130.837620001,
-        "short_liquidations_24h_usd": 3158778.2002799995,
-        "total_liquidations_24h_usd": 16164909.0379
+        "long_liquidations_24h_usd": 2147670.8238,
+        "short_liquidations_24h_usd": 15502006.046,
+        "total_liquidations_24h_usd": 17649676.8698
       },
       "Kraken": {
         "exchange": "vadeli piyasa",
         "exchange_code": "K",
         "symbol": "pf_xbtusd.K",
         "symbol_on_exchange": "pf_xbtusd",
-        "open_interest_usd": 107433883.134,
-        "open_interest_24h_ago_usd": 112017795.97150001,
-        "open_interest_change_24h_pct": -4.092129110151621,
-        "funding_pct": 0.00102268125,
+        "open_interest_usd": 115477807.588,
+        "open_interest_24h_ago_usd": 108621568.3728,
+        "open_interest_change_24h_pct": 6.312042182698674,
+        "funding_pct": 0.0008859495833333,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
         "short_liquidations_24h_usd": 0,
@@ -290,10 +290,10 @@
         "exchange_code": "2",
         "symbol": "BTC_USDC-PERPETUAL.2",
         "symbol_on_exchange": "BTC_USDC-PERPETUAL",
-        "open_interest_usd": 99555229.90079999,
-        "open_interest_24h_ago_usd": 106262211.62362,
-        "open_interest_change_24h_pct": -6.311727960807079,
-        "funding_pct": 0.001206,
+        "open_interest_usd": 106453817.04540001,
+        "open_interest_24h_ago_usd": 100015012.50538,
+        "open_interest_change_24h_pct": 6.437838059235013,
+        "funding_pct": 0.0,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
         "short_liquidations_24h_usd": 0,
@@ -307,7 +307,7 @@
         "open_interest_usd": null,
         "open_interest_24h_ago_usd": null,
         "open_interest_change_24h_pct": null,
-        "funding_pct": 0.01,
+        "funding_pct": 0.005302,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
         "short_liquidations_24h_usd": 0,
@@ -319,29 +319,29 @@
       "exchange_code": "A",
       "symbol": "BTCUSDT_PERP.A",
       "symbol_on_exchange": "BTCUSDT",
-      "open_interest_usd": 5462510791.9725,
-      "open_interest_24h_ago_usd": 5423761564.613701,
-      "open_interest_change_24h_pct": 0.7144345653321338,
+      "open_interest_usd": 5816476827.75,
+      "open_interest_24h_ago_usd": 5462841359.9232,
+      "open_interest_change_24h_pct": 6.473471304167111,
       "funding_pct": 0.01,
-      "long_short_ratio": 2.459,
-      "long_liquidations_24h_usd": 8026744.4109000005,
-      "short_liquidations_24h_usd": 6266013.787399999,
-      "total_liquidations_24h_usd": 14292758.1983
+      "long_short_ratio": 1.5189,
+      "long_liquidations_24h_usd": 8878120.670200001,
+      "short_liquidations_24h_usd": 37419560.051699996,
+      "total_liquidations_24h_usd": 46297680.7219
     },
     "binance_available": true,
-    "aggregate_oi_usd": 13256134588.159666,
-    "oi_change_24h_pct": 2.3207486610530514,
-    "oi_weighted_funding_pct": 0.007813196331942366,
+    "aggregate_oi_usd": 14395755162.827892,
+    "oi_change_24h_pct": 9.236671521726425,
+    "oi_weighted_funding_pct": 0.008759786141393673,
     "liquidations_24h": {
-      "long_usd": 27666593.49142,
-      "short_usd": 13025942.078349998,
-      "total_usd": 40692535.56977,
-      "dominant_side": "long"
+      "long_usd": 15992293.99749,
+      "short_usd": 72589140.81645,
+      "total_usd": 88581434.81394,
+      "dominant_side": "short"
     },
-    "long_short_ratio_avg": 2.387324933687003,
+    "long_short_ratio_avg": 1.752432979994028,
     "total_all_exchanges": {
-      "aggregate_oi_usd": 13256134588.159666,
-      "oi_weighted_funding_pct": 0.007813196331942366,
+      "aggregate_oi_usd": 14395755162.827892,
+      "oi_weighted_funding_pct": 0.008759786141393673,
       "exchange_count": 15,
       "market_count": 15,
       "markets": [
@@ -350,63 +350,63 @@
           "symbol": "BTCUSDT.S",
           "symbol_on_exchange": "BTCUSDT",
           "open_interest_usd": null,
-          "funding_pct": 0.01
+          "funding_pct": 0.005302
         },
         {
           "exchange": "ana piyasa",
           "symbol": "BTCUSDT_PERP.A",
           "symbol_on_exchange": "BTCUSDT",
-          "open_interest_usd": 5462510791.9725,
+          "open_interest_usd": 5816476827.75,
           "funding_pct": 0.01
         },
         {
           "exchange": "Bitfinex",
           "symbol": "BTCUSDT_PERP.F",
           "symbol_on_exchange": "BTCF0:USTF0",
-          "open_interest_usd": 462407705.01412225,
-          "funding_pct": 0.013924
+          "open_interest_usd": 488173355.3389108,
+          "funding_pct": 0.022042
         },
         {
           "exchange": "vadeli piyasa",
           "symbol": "BTCUSDT.6",
           "symbol_on_exchange": "BTCUSDT",
-          "open_interest_usd": 3170499816.0976,
-          "funding_pct": 0.00874
+          "open_interest_usd": 3579641846.253,
+          "funding_pct": 0.01
         },
         {
           "exchange": "opsiyon veri sağlayıcısı",
           "symbol": "BTC_USDC-PERPETUAL.2",
           "symbol_on_exchange": "BTC_USDC-PERPETUAL",
-          "open_interest_usd": 99555229.90079999,
-          "funding_pct": 0.001206
+          "open_interest_usd": 106453817.04540001,
+          "funding_pct": 0.0
         },
         {
           "exchange": "Gate.io",
           "symbol": "BTC_USDT.Y",
           "symbol_on_exchange": "BTC_USDT",
           "open_interest_usd": null,
-          "funding_pct": 0.00988
+          "funding_pct": -0.00257
         },
         {
           "exchange": "Huobi",
           "symbol": "BTCUSDT_PERP.4",
           "symbol_on_exchange": "BTC-USDT",
-          "open_interest_usd": 72299205.4752,
-          "funding_pct": -0.0009216908365841
+          "open_interest_usd": 77819914.8243,
+          "funding_pct": 0.01
         },
         {
           "exchange": "vadeli piyasa",
           "symbol": "BTC.H",
           "symbol_on_exchange": "BTC",
-          "open_interest_usd": 2300853899.6127954,
+          "open_interest_usd": 2453372656.3528,
           "funding_pct": 0.00125
         },
         {
           "exchange": "vadeli piyasa",
           "symbol": "pf_xbtusd.K",
           "symbol_on_exchange": "pf_xbtusd",
-          "open_interest_usd": 107433883.134,
-          "funding_pct": 0.00102268125
+          "open_interest_usd": 115477807.588,
+          "funding_pct": 0.0008859495833333
         },
         {
           "exchange": "Lighter",
@@ -419,43 +419,43 @@
           "exchange": "vadeli piyasa",
           "symbol": "BTCUSDT_PERP.3",
           "symbol_on_exchange": "BTC-USDT-SWAP",
-          "open_interest_usd": 1545799057.8218882,
-          "funding_pct": 0.007446681198839999
+          "open_interest_usd": 1728450827.7302794,
+          "funding_pct": 0.01
         },
         {
           "exchange": "Phemex",
           "symbol": "BTCUSD.7",
           "symbol_on_exchange": "BTCUSD",
           "open_interest_usd": null,
-          "funding_pct": 0.004285
+          "funding_pct": 0.008179
         },
         {
           "exchange": "Polymarket",
           "symbol": "6.O",
           "symbol_on_exchange": "6",
           "open_interest_usd": null,
-          "funding_pct": 0.006893
+          "funding_pct": 0.00729
         },
         {
           "exchange": "WOO X",
           "symbol": "PERP_BTC_USDT.W",
           "symbol_on_exchange": "PERP_BTC_USDT",
-          "open_interest_usd": 11354134.47966,
+          "open_interest_usd": 12250174.8332,
           "funding_pct": 0.01
         },
         {
           "exchange": "dYdX",
           "symbol": "BTC-USD.8",
           "symbol_on_exchange": "BTC-USD",
-          "open_interest_usd": 23420864.651100002,
-          "funding_pct": 0.0057625
+          "open_interest_usd": 17637935.112,
+          "funding_pct": 0.0015875
         }
       ],
       "definition": "Her desteklenen borsadan bir ana BTC perpetual kontratı; OI USD olarak toplanır, funding OI-ağırlıklı ortalamadır."
     },
     "core_exchanges": {
-      "aggregate_oi_usd": 10178809665.891987,
-      "oi_weighted_funding_pct": 0.009219776395657846,
+      "aggregate_oi_usd": 11124569501.73328,
+      "oi_weighted_funding_pct": 0.009999999999999998,
       "exchange_count": 3,
       "market_count": 3,
       "markets": [
@@ -463,22 +463,22 @@
           "exchange": "ana piyasa",
           "symbol": "BTCUSDT_PERP.A",
           "symbol_on_exchange": "BTCUSDT",
-          "open_interest_usd": 5462510791.9725,
+          "open_interest_usd": 5816476827.75,
           "funding_pct": 0.01
         },
         {
           "exchange": "vadeli piyasa",
           "symbol": "BTCUSDT.6",
           "symbol_on_exchange": "BTCUSDT",
-          "open_interest_usd": 3170499816.0976,
-          "funding_pct": 0.00874
+          "open_interest_usd": 3579641846.253,
+          "funding_pct": 0.01
         },
         {
           "exchange": "vadeli piyasa",
           "symbol": "BTCUSDT_PERP.3",
           "symbol_on_exchange": "BTC-USDT-SWAP",
-          "open_interest_usd": 1545799057.8218882,
-          "funding_pct": 0.007446681198839999
+          "open_interest_usd": 1728450827.7302794,
+          "funding_pct": 0.01
         }
       ],
       "exchanges": [
@@ -523,11 +523,11 @@
     "market_count": 7,
     "all_exchange_count": 15
   },
-  "funding_pct": 0.007813196331942366,
+  "funding_pct": 0.008759786141393673,
   "open_interest_btc": null,
-  "open_interest_usd": 13256134588.159666,
-  "core3_open_interest_usd": 10178809665.891987,
-  "core3_funding_pct": 0.009219776395657846,
+  "open_interest_usd": 14395755162.827892,
+  "core3_open_interest_usd": 11124569501.73328,
+  "core3_funding_pct": 0.009999999999999998,
   "core3_exchanges": [
     "ana piyasa",
     "vadeli piyasa",
@@ -542,29 +542,29 @@
     "ok_count": 5,
     "grade": "A"
   },
-  "stablecoin_top50_market_cap_usd": 282288522827,
+  "stablecoin_top50_market_cap_usd": 282300305674,
   "btc_liquidity": {
     "ok": true,
-    "fetched_at": "2026-12-24T04:14:46.393841+00:00",
+    "fetched_at": "2026-12-24T16:56:33.517036+00:00",
     "coins": {
       "USDT": {
         "id": "1",
-        "supply_usd": 169475209090.3903,
-        "price_usd": 0.99888,
-        "peg_deviation_pct": -0.112,
+        "supply_usd": 169499142040.5491,
+        "price_usd": 0.99902,
+        "peg_deviation_pct": -0.098,
         "peg_status": "normal",
         "changes": {
           "1d": {
-            "usd": -231420519.207489,
-            "pct": -0.13636504345166944
+            "usd": -231273137.03015137,
+            "pct": -0.1362591005201863
           },
           "7d": {
-            "usd": -2026509679.457611,
-            "pct": -1.1816264548212163
+            "usd": -2026613891.5482788,
+            "pct": -1.1815216207824553
           },
           "30d": {
-            "usd": -5188132759.57785,
-            "pct": -2.970361556481804
+            "usd": -5188680095.19812,
+            "pct": -2.970258620069166
           }
         },
         "history": [
@@ -2040,22 +2040,22 @@
       },
       "USDC": {
         "id": "2",
-        "supply_usd": 68664701111.856766,
-        "price_usd": 0.9998388615,
-        "peg_deviation_pct": -0.01611385,
+        "supply_usd": 68697724414.18698,
+        "price_usd": 0.9997543052000001,
+        "peg_deviation_pct": -0.02456948,
         "peg_status": "normal",
         "changes": {
           "1d": {
-            "usd": -307474308.7973633,
-            "pct": -0.4457947091303205
+            "usd": -268618034.5942993,
+            "pct": -0.3894914896984569
           },
           "7d": {
-            "usd": -524483815.14653015,
-            "pct": -0.7580430607758704
+            "usd": -485609188.46525574,
+            "pct": -0.7019164344613804
           },
           "30d": {
-            "usd": -692715484.9397888,
-            "pct": -0.9987619477911491
+            "usd": -653826630.918396,
+            "pct": -0.9427714608620019
           }
         },
         "history": [
@@ -3531,22 +3531,22 @@
       },
       "USDe": {
         "id": "146",
-        "supply_usd": 5004419451.321349,
-        "price_usd": 0.9997489649999999,
-        "peg_deviation_pct": -0.0251035,
+        "supply_usd": 5045901892.013967,
+        "price_usd": 0.9999341314999999,
+        "peg_deviation_pct": -0.00658685,
         "peg_status": "normal",
         "changes": {
           "1d": {
-            "usd": 27078915.429634094,
-            "pct": 0.544043857043075
+            "usd": 67639487.97474194,
+            "pct": 1.358696719559438
           },
           "7d": {
-            "usd": 300319288.45897865,
-            "pct": 6.3842026755705605
+            "usd": 340930468.67191505,
+            "pct": 7.24617511980008
           },
           "30d": {
-            "usd": 128254982.24733543,
-            "pct": 2.6302431564965367
+            "usd": 168834293.91479588,
+            "pct": 3.4617993398450952
           }
         },
         "history": [
@@ -5022,22 +5022,22 @@
       },
       "USDS": {
         "id": "209",
-        "supply_usd": 4500334025.8356495,
-        "price_usd": 0.9998488499999999,
-        "peg_deviation_pct": -0.015115,
+        "supply_usd": 4509221779.762486,
+        "price_usd": 0.9997842762499999,
+        "peg_deviation_pct": -0.02157238,
         "peg_status": "normal",
         "changes": {
           "1d": {
-            "usd": 8817984.918499947,
-            "pct": 0.19632535736640033
+            "usd": 17995816.72455597,
+            "pct": 0.4006882947475532
           },
           "7d": {
-            "usd": 105129852.77259827,
-            "pct": 2.3919219365714284
+            "usd": 114301464.42000008,
+            "pct": 2.600763067784828
           },
           "30d": {
-            "usd": 1329068241.4928517,
-            "pct": 41.90970835855951
+            "usd": 1338160806.9008856,
+            "pct": 42.1991509577728
           }
         },
         "history": [
@@ -6514,19 +6514,19 @@
     },
     "total": {
       "label": "USDT + USDC + USDe + USDS",
-      "supply_usd": 247644663679.40405,
+      "supply_usd": 247751990126.51254,
       "changes": {
         "1d": {
-          "usd": -502997927.65670776,
-          "pct": -0.20270105484742063
+          "usd": -414255866.9251404,
+          "pct": -0.16692675720939576
         },
         "7d": {
-          "usd": -2145544353.3725586,
-          "pct": -0.8589385349689227
+          "usd": -2056991146.9216309,
+          "pct": -0.8234256176202548
         },
         "30d": {
-          "usd": -4423525020.777466,
-          "pct": -1.7548922153120095
+          "usd": -4335511625.300842,
+          "pct": -1.7198439411602706
         }
       },
       "history": [
@@ -8285,27 +8285,27 @@
         },
         {
           "date": "2026-12-24",
-          "observed_at": "2026-12-24T04:14:46.393841+00:00",
-          "usdt_supply_usd": 169475209090.3903,
-          "usdt_dominance_pct": 9.642911328542242,
-          "total_crypto_market_cap_usd": 1760609291106.3457
+          "observed_at": "2026-12-24T16:56:33.517036+00:00",
+          "usdt_supply_usd": 169499142040.5491,
+          "usdt_dominance_pct": 9.259089900715313,
+          "total_crypto_market_cap_usd": 1834252089078.0386
         }
       ],
       "signals": {
         "1d": {
           "status": "normal",
-          "dominance_change_pp": -0.021653911655795,
-          "supply_change_usd": -231942418.66174316
+          "dominance_change_pp": -0.40547533948272374,
+          "supply_change_usd": -208009468.5029297
         },
         "7d": {
           "status": "normal",
-          "dominance_change_pp": -0.359975706595284,
-          "supply_change_usd": -1965238168.1411438
+          "dominance_change_pp": -0.7437971344222127,
+          "supply_change_usd": -1941305217.9823303
         },
         "30d": {
           "status": "warning",
-          "dominance_change_pp": 1.2214163181762352,
-          "supply_change_usd": -4717745124.548248
+          "dominance_change_pp": 0.8375948903493065,
+          "supply_change_usd": -4693812174.389435
         }
       }
     },
@@ -8320,7 +8320,7 @@
     "methodology": "Arz, $1 nominal değerle gösterilir; borsa net akışı veya BTC hareketinin kanıtlanmış nedeni değildir. Dominans günlük UTC gözlemleridir; geçmiş toplam piyasa değeri uydurulmaz. Peg uyarısı ≥%0,5, kritik ≥%1."
   },
   "coinalyze_all_exchange_count": 15,
-  "generated_at": "2026-12-24T04:14:24.079299+00:00",
+  "generated_at": "2026-12-24T16:56:12.802082+00:00",
   "sector_rotation": {
     "method": "ALPHA equal-weight representative basket; every constituent normalized to 100 at the common start date, then averaged.",
     "window_days": 31,
@@ -8464,10 +8464,10 @@
           },
           {
             "date": "2026-12-24",
-            "value": 88.45977728715563
+            "value": 91.13240105252511
           }
         ],
-        "return_pct": -11.540222712844368
+        "return_pct": -8.867598947474889
       },
       "L1": {
         "label": "L1",
@@ -8606,10 +8606,10 @@
           },
           {
             "date": "2026-12-24",
-            "value": 90.59564187833016
+            "value": 94.1612255693274
           }
         ],
-        "return_pct": -9.404358121669844
+        "return_pct": -5.838774430672601
       },
       "L2": {
         "label": "L2",
@@ -8743,10 +8743,10 @@
           },
           {
             "date": "2026-12-24",
-            "value": 102.78515896944748
+            "value": 113.66407678195942
           }
         ],
-        "return_pct": 2.7851589694474796
+        "return_pct": 13.664076781959423
       },
       "DEFI": {
         "label": "DEFI",
@@ -8884,10 +8884,10 @@
           },
           {
             "date": "2026-12-24",
-            "value": 88.2142006319089
+            "value": 91.53284063242054
           }
         ],
-        "return_pct": -11.785799368091105
+        "return_pct": -8.467159367579455
       },
       "MEME": {
         "label": "MEME",
@@ -9022,10 +9022,10 @@
           },
           {
             "date": "2026-12-24",
-            "value": 95.42317048405772
+            "value": 97.9828000775392
           }
         ],
-        "return_pct": -4.576829515942279
+        "return_pct": -2.0171999224608044
       },
       "AI": {
         "label": "AI",
@@ -9158,10 +9158,10 @@
           },
           {
             "date": "2026-12-24",
-            "value": 84.49138670353985
+            "value": 87.08416452775924
           }
         ],
-        "return_pct": -15.508613296460155
+        "return_pct": -12.915835472240758
       },
       "DEPIN": {
         "label": "DEPIN",
@@ -9294,10 +9294,10 @@
           },
           {
             "date": "2026-12-24",
-            "value": 84.32050107218535
+            "value": 87.25460067669972
           }
         ],
-        "return_pct": -15.679498927814649
+        "return_pct": -12.745399323300276
       }
     },
     "unsupported": [
@@ -9943,5 +9943,5 @@
     "method": "Exchange netflow = labeled-wallet inflow - labeled-wallet outflow. Positive = net coins moving to exchanges; negative = net coins leaving exchanges.",
     "note": null
   },
-  "crypto_intelligence_ext_generated_at": "2026-12-24T04:18:14.438340+00:00"
+  "crypto_intelligence_ext_generated_at": "2026-12-24T16:59:46.306460+00:00"
 }
