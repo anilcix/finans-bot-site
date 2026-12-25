@@ -1,54 +1,54 @@
 {
   "movers": [
     {
-      "symbol": "TIA",
-      "name": "Celestia",
-      "coingecko_id": "celestia",
+      "symbol": "WLFI",
+      "name": "World Liberty Financial",
+      "coingecko_id": "world-liberty-financial",
       "exchange": "ana piyasa",
-      "exchange_symbol": "TIAUSDT",
-      "price": 0.24707,
-      "change_24h": 0.51623,
-      "volume_zscore_15m": 3.71175518408076,
-      "pine_z_delta_15m": 3.5299204515028024,
-      "pine_raw_delta_15m_base": 253112.49,
-      "pine_delta_mean_20": 24968.2765,
-      "pine_delta_stdev_20": 64631.54528110443,
+      "exchange_symbol": "WLFIUSDT",
+      "price": 0.00665503,
+      "change_24h": -3.03465,
+      "volume_zscore_15m": 4.320785638654678,
+      "pine_z_delta_15m": 4.338669455735488,
+      "pine_raw_delta_15m_base": 13320573.9,
+      "pine_delta_mean_20": 920521.75,
+      "pine_delta_stdev_20": 2858031.079921933,
       "zscore_length": 20,
       "zscore_volume_type": "base_asset_volume",
-      "base_volume_15m": 310079.75,
-      "base_volume_mean_20": 63625.1155,
-      "base_volume_stdev_20": 66398.40783600496,
-      "volume_15m_usd": 76587.93799,
-      "buyer_share_pct": 71.83661121570299,
-      "taker_buy_15m_usd": 55018.179252,
-      "taker_sell_15m_usd": 21569.758738000004,
-      "spot_delta_15m_usd": 33448.420514,
-      "price_change_15m_pct": -0.20202020202020332,
-      "price_candle_green": false,
+      "base_volume_15m": 13320573.9,
+      "base_volume_mean_20": 1053140.97,
+      "base_volume_stdev_20": 2839167.215390855,
+      "volume_15m_usd": 89486.42,
+      "buyer_share_pct": 71.64242933173549,
+      "taker_buy_15m_usd": 64110.24521,
+      "taker_sell_15m_usd": 25376.174789999997,
+      "spot_delta_15m_usd": 38734.070420000004,
+      "price_change_15m_pct": 0.0,
+      "price_candle_green": true,
       "cvd_last3": [
         {
-          "ts": 1798194600000,
-          "delta_usd": -2605.681440999997,
+          "ts": 1798227000000,
+          "delta_usd": -297.77434999999997,
           "green": false
         },
         {
-          "ts": 1798195500000,
-          "delta_usd": -2058.6433330000013,
-          "green": false
+          "ts": 1798227900000,
+          "delta_usd": 18.471490000000017,
+          "green": true
         },
         {
-          "ts": 1798196400000,
-          "delta_usd": 33448.420514,
+          "ts": 1798228800000,
+          "delta_usd": 38734.070420000004,
           "green": true
         }
       ],
-      "cvd_green_count_3": 1,
-      "cvd_green_streak": 1,
-      "cvd_45m_delta_usd": 28784.09574,
-      "cvd_note": "✅ Pine Z-Delta + true Spot CVD aynı yönde",
-      "signal_score": 9.77533675715386,
+      "cvd_green_count_3": 2,
+      "cvd_green_streak": 2,
+      "cvd_45m_delta_usd": 38454.76756,
+      "cvd_note": "✅ Pine Z-Delta + true Spot CVD teyitli · son 2×15dk CVD yeşil",
+      "signal_score": 11.523698027563714,
       "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
-      "signal_time_utc": "2026-12-25T11:00:00+00:00"
+      "signal_time_utc": "2026-12-25T20:00:00+00:00"
     }
   ],
   "window": "15m",
@@ -56,8 +56,8 @@
   "scan_meta": {
     "top200_received": 200,
     "non_stable_universe": 189,
-    "binance_spot_matched": 99,
-    "scanned": 99,
+    "binance_spot_matched": 98,
+    "scanned": 98,
     "failed": 0,
     "signal_count_before_cap": 1,
     "max_results": 10,
@@ -69,5 +69,5 @@
   "zscore_formula": "z = (X_current - mean(X_last20_including_current)) / population_stdev(X_last20_including_current)",
   "pine_delta_formula": "raw_delta_15m = sum(1m volume * (+1 if close>=open else -1)); z_delta = zscore(raw_delta_15m, 20)",
   "cvd_rule": "True Spot CVD = taker-buy quote - taker-sell quote; Pine Z-Delta ile karıştırılmaz, ek teyit olarak kullanılır.",
-  "generated_at": "2026-12-25T11:17:08.940568+00:00"
+  "generated_at": "2026-12-25T20:20:30.776674+00:00"
 }
