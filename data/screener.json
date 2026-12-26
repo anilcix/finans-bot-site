@@ -1,54 +1,54 @@
 {
   "movers": [
     {
-      "symbol": "FLOKI",
-      "name": "FLOKI",
-      "coingecko_id": "floki",
+      "symbol": "U",
+      "name": "United Stables",
+      "coingecko_id": "united-stables",
       "exchange": "ana piyasa",
-      "exchange_symbol": "FLOKIUSDT",
-      "price": 1.522e-05,
-      "change_24h": -1.8959,
-      "volume_zscore_15m": 2.1176105817863653,
-      "pine_z_delta_15m": 1.4164897895901132,
-      "pine_raw_delta_15m_base": 373791519.0,
-      "pine_delta_mean_20": 122748519.8,
-      "pine_delta_stdev_20": 177228950.78025505,
+      "exchange_symbol": "UUSDT",
+      "price": 0.999852,
+      "change_24h": -0.0163,
+      "volume_zscore_15m": 2.2747964430665286,
+      "pine_z_delta_15m": 1.0287557334262087,
+      "pine_raw_delta_15m_base": 328408.0,
+      "pine_delta_mean_20": 91471.25,
+      "pine_delta_stdev_20": 230313.90475064135,
       "zscore_length": 20,
       "zscore_volume_type": "base_asset_volume",
-      "base_volume_15m": 554223897.0,
-      "base_volume_mean_20": 185992542.9,
-      "base_volume_stdev_20": 173890023.62718123,
-      "volume_15m_usd": 8451.009293860001,
-      "buyer_share_pct": 69.17714324344047,
-      "taker_buy_15m_usd": 5846.16680473,
-      "taker_sell_15m_usd": 2604.842489130001,
-      "spot_delta_15m_usd": 3241.324315599999,
-      "price_change_15m_pct": -0.19595035924233617,
+      "base_volume_15m": 815308.0,
+      "base_volume_mean_20": 171949.95,
+      "base_volume_stdev_20": 282820.05273963074,
+      "volume_15m_usd": 815957.79228,
+      "buyer_share_pct": 87.25552682333897,
+      "taker_buy_15m_usd": 711968.2703099999,
+      "taker_sell_15m_usd": 103989.52197000012,
+      "spot_delta_15m_usd": 607978.7483399998,
+      "price_change_15m_pct": -0.001998421247229043,
       "price_candle_green": false,
       "cvd_last3": [
         {
-          "ts": 1798309800000,
-          "delta_usd": 495.14193664000027,
+          "ts": 1798324200000,
+          "delta_usd": 4339.5533300000025,
           "green": true
         },
         {
-          "ts": 1798310700000,
-          "delta_usd": 5668.87569159,
+          "ts": 1798325100000,
+          "delta_usd": 5137.153259999999,
           "green": true
         },
         {
-          "ts": 1798311600000,
-          "delta_usd": 3241.324315599999,
+          "ts": 1798326000000,
+          "delta_usd": 607978.7483399998,
           "green": true
         }
       ],
       "cvd_green_count_3": 3,
       "cvd_green_streak": 3,
-      "cvd_45m_delta_usd": 9405.341943829999,
+      "cvd_45m_delta_usd": 617455.4549299998,
       "cvd_note": "✅ Pine Z-Delta + true Spot CVD teyitli · son 3×15dk CVD yeşil",
-      "signal_score": 6.501814695720525,
+      "signal_score": 8.079104858826636,
       "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
-      "signal_time_utc": "2026-12-26T19:00:00+00:00"
+      "signal_time_utc": "2026-12-26T23:00:00+00:00"
     }
   ],
   "window": "15m",
@@ -69,5 +69,5 @@
   "zscore_formula": "z = (X_current - mean(X_last20_including_current)) / population_stdev(X_last20_including_current)",
   "pine_delta_formula": "raw_delta_15m = sum(1m volume * (+1 if close>=open else -1)); z_delta = zscore(raw_delta_15m, 20)",
   "cvd_rule": "True Spot CVD = taker-buy quote - taker-sell quote; Pine Z-Delta ile karıştırılmaz, ek teyit olarak kullanılır.",
-  "generated_at": "2026-12-26T19:13:40.565791+00:00"
+  "generated_at": "2026-12-26T23:14:51.360616+00:00"
 }
