@@ -1,56 +1,5 @@
 {
-  "movers": [
-    {
-      "symbol": "WLFI",
-      "name": "World Liberty Financial",
-      "coingecko_id": "world-liberty-financial",
-      "exchange": "ana piyasa",
-      "exchange_symbol": "WLFIUSDT",
-      "price": 0.00665503,
-      "change_24h": -3.03465,
-      "volume_zscore_15m": 4.320785638654678,
-      "pine_z_delta_15m": 4.338669455735488,
-      "pine_raw_delta_15m_base": 13320573.9,
-      "pine_delta_mean_20": 920521.75,
-      "pine_delta_stdev_20": 2858031.079921933,
-      "zscore_length": 20,
-      "zscore_volume_type": "base_asset_volume",
-      "base_volume_15m": 13320573.9,
-      "base_volume_mean_20": 1053140.97,
-      "base_volume_stdev_20": 2839167.215390855,
-      "volume_15m_usd": 89486.42,
-      "buyer_share_pct": 71.64242933173549,
-      "taker_buy_15m_usd": 64110.24521,
-      "taker_sell_15m_usd": 25376.174789999997,
-      "spot_delta_15m_usd": 38734.070420000004,
-      "price_change_15m_pct": 0.0,
-      "price_candle_green": true,
-      "cvd_last3": [
-        {
-          "ts": 1798227000000,
-          "delta_usd": -297.77434999999997,
-          "green": false
-        },
-        {
-          "ts": 1798227900000,
-          "delta_usd": 18.471490000000017,
-          "green": true
-        },
-        {
-          "ts": 1798228800000,
-          "delta_usd": 38734.070420000004,
-          "green": true
-        }
-      ],
-      "cvd_green_count_3": 2,
-      "cvd_green_streak": 2,
-      "cvd_45m_delta_usd": 38454.76756,
-      "cvd_note": "✅ Pine Z-Delta + true Spot CVD teyitli · son 2×15dk CVD yeşil",
-      "signal_score": 11.523698027563714,
-      "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
-      "signal_time_utc": "2026-12-25T20:00:00+00:00"
-    }
-  ],
+  "movers": [],
   "window": "15m",
   "rule": "Top 200 → Vol Z >= 2.0 + Pine Z-Delta >= 1.0 + taker alıcı payı >= %65 + true Spot CVD > 0",
   "scan_meta": {
@@ -59,7 +8,7 @@
     "binance_spot_matched": 98,
     "scanned": 98,
     "failed": 0,
-    "signal_count_before_cap": 1,
+    "signal_count_before_cap": 0,
     "max_results": 10,
     "universe_mode": "coingecko_market_cap_top200",
     "coingecko_cache_hours": 6,
@@ -69,5 +18,5 @@
   "zscore_formula": "z = (X_current - mean(X_last20_including_current)) / population_stdev(X_last20_including_current)",
   "pine_delta_formula": "raw_delta_15m = sum(1m volume * (+1 if close>=open else -1)); z_delta = zscore(raw_delta_15m, 20)",
   "cvd_rule": "True Spot CVD = taker-buy quote - taker-sell quote; Pine Z-Delta ile karıştırılmaz, ek teyit olarak kullanılır.",
-  "generated_at": "2026-12-25T20:20:30.776674+00:00"
+  "generated_at": "2026-12-26T03:54:53.792007+00:00"
 }
