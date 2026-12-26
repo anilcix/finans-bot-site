@@ -1,5 +1,56 @@
 {
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "PENDLE",
+      "name": "Pendle",
+      "coingecko_id": "pendle",
+      "exchange": "ana piyasa",
+      "exchange_symbol": "PENDLEUSDT",
+      "price": 0.945309,
+      "change_24h": -4.82579,
+      "volume_zscore_15m": 2.7441347431350507,
+      "pine_z_delta_15m": 2.622710081713352,
+      "pine_raw_delta_15m_base": 14092.0,
+      "pine_delta_mean_20": 2774.535,
+      "pine_delta_stdev_20": 4315.179584243859,
+      "zscore_length": 20,
+      "zscore_volume_type": "base_asset_volume",
+      "base_volume_15m": 14137.8,
+      "base_volume_mean_20": 3651.875,
+      "base_volume_stdev_20": 3821.213599744851,
+      "volume_15m_usd": 13382.2521,
+      "buyer_share_pct": 68.23240611346725,
+      "taker_buy_15m_usd": 9131.032599999999,
+      "taker_sell_15m_usd": 4251.219500000001,
+      "spot_delta_15m_usd": 4879.813099999998,
+      "price_change_15m_pct": 0.10570824524311906,
+      "price_candle_green": true,
+      "cvd_last3": [
+        {
+          "ts": 1798279200000,
+          "delta_usd": -1597.7341000000001,
+          "green": false
+        },
+        {
+          "ts": 1798280100000,
+          "delta_usd": 3519.5290000000005,
+          "green": true
+        },
+        {
+          "ts": 1798281000000,
+          "delta_usd": 4879.813099999998,
+          "green": true
+        }
+      ],
+      "cvd_green_count_3": 2,
+      "cvd_green_streak": 2,
+      "cvd_45m_delta_usd": 6801.607999999998,
+      "cvd_note": "✅ Pine Z-Delta + true Spot CVD teyitli · son 2×15dk CVD yeşil",
+      "signal_score": 7.890085436195128,
+      "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
+      "signal_time_utc": "2026-12-26T10:30:00+00:00"
+    }
+  ],
   "window": "15m",
   "rule": "Top 200 → Vol Z >= 2.0 + Pine Z-Delta >= 1.0 + taker alıcı payı >= %65 + true Spot CVD > 0",
   "scan_meta": {
@@ -8,7 +59,7 @@
     "binance_spot_matched": 98,
     "scanned": 98,
     "failed": 0,
-    "signal_count_before_cap": 0,
+    "signal_count_before_cap": 1,
     "max_results": 10,
     "universe_mode": "coingecko_market_cap_top200",
     "coingecko_cache_hours": 6,
@@ -18,5 +69,5 @@
   "zscore_formula": "z = (X_current - mean(X_last20_including_current)) / population_stdev(X_last20_including_current)",
   "pine_delta_formula": "raw_delta_15m = sum(1m volume * (+1 if close>=open else -1)); z_delta = zscore(raw_delta_15m, 20)",
   "cvd_rule": "True Spot CVD = taker-buy quote - taker-sell quote; Pine Z-Delta ile karıştırılmaz, ek teyit olarak kullanılır.",
-  "generated_at": "2026-12-26T03:54:53.792007+00:00"
+  "generated_at": "2026-12-26T10:44:46.824640+00:00"
 }
