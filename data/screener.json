@@ -1,54 +1,54 @@
 {
   "movers": [
     {
-      "symbol": "NVDAB",
-      "name": "NVIDIA (bStocks Tokenized Stock)",
-      "coingecko_id": "nvidia-bstocks",
+      "symbol": "MORPHO",
+      "name": "Morpho",
+      "coingecko_id": "morpho",
       "exchange": "ana piyasa",
-      "exchange_symbol": "NVDABUSDT",
-      "price": 141.1,
-      "change_24h": 0.85491,
-      "volume_zscore_15m": 2.4882019257257224,
-      "pine_z_delta_15m": 3.7727572639124403,
-      "pine_raw_delta_15m_base": 345.76,
-      "pine_delta_mean_20": 38.111,
-      "pine_delta_stdev_20": 81.54486983373019,
+      "exchange_symbol": "MORPHOUSDT",
+      "price": 1.56,
+      "change_24h": -0.33761,
+      "volume_zscore_15m": 2.199082178063737,
+      "pine_z_delta_15m": 3.597704401393181,
+      "pine_raw_delta_15m_base": 8966.18,
+      "pine_delta_mean_20": 735.0335,
+      "pine_delta_stdev_20": 2287.888492676763,
       "zscore_length": 20,
       "zscore_volume_type": "base_asset_volume",
-      "base_volume_15m": 354.216,
-      "base_volume_mean_20": 118.0665,
-      "base_volume_stdev_20": 94.9076911959721,
-      "volume_15m_usd": 49945.22253,
-      "buyer_share_pct": 79.17021922617111,
-      "taker_buy_15m_usd": 39541.742170000005,
-      "taker_sell_15m_usd": 10403.480359999994,
-      "spot_delta_15m_usd": 29138.26181000001,
-      "price_change_15m_pct": 0.028372818839561553,
+      "base_volume_15m": 8966.18,
+      "base_volume_mean_20": 2140.2815,
+      "base_volume_stdev_20": 3103.976089702166,
+      "volume_15m_usd": 13973.44831,
+      "buyer_share_pct": 71.24335911326672,
+      "taker_buy_15m_usd": 9955.15396,
+      "taker_sell_15m_usd": 4018.29435,
+      "spot_delta_15m_usd": 5936.8596099999995,
+      "price_change_15m_pct": 0.32113037893386487,
       "price_candle_green": true,
       "cvd_last3": [
         {
-          "ts": 1798339500000,
-          "delta_usd": 3460.0721000000012,
-          "green": true
+          "ts": 1798365600000,
+          "delta_usd": -434.4022600000003,
+          "green": false
         },
         {
-          "ts": 1798340400000,
-          "delta_usd": 1895.4939300000005,
-          "green": true
+          "ts": 1798366500000,
+          "delta_usd": -514.2604500000001,
+          "green": false
         },
         {
-          "ts": 1798341300000,
-          "delta_usd": 29138.26181000001,
+          "ts": 1798367400000,
+          "delta_usd": 5936.8596099999995,
           "green": true
         }
       ],
-      "cvd_green_count_3": 3,
-      "cvd_green_streak": 3,
-      "cvd_45m_delta_usd": 34493.82784000001,
-      "cvd_note": "✅ Pine Z-Delta + true Spot CVD teyitli · son 3×15dk CVD yeşil",
-      "signal_score": 10.227981112255275,
+      "cvd_green_count_3": 1,
+      "cvd_green_streak": 1,
+      "cvd_45m_delta_usd": 4988.196899999999,
+      "cvd_note": "✅ Pine Z-Delta + true Spot CVD aynı yönde",
+      "signal_score": 8.27112249078359,
       "signal": "Pine Z-Delta + gerçek taker alıcı akışı",
-      "signal_time_utc": "2026-12-27T03:15:00+00:00"
+      "signal_time_utc": "2026-12-27T10:30:00+00:00"
     }
   ],
   "window": "15m",
@@ -69,5 +69,5 @@
   "zscore_formula": "z = (X_current - mean(X_last20_including_current)) / population_stdev(X_last20_including_current)",
   "pine_delta_formula": "raw_delta_15m = sum(1m volume * (+1 if close>=open else -1)); z_delta = zscore(raw_delta_15m, 20)",
   "cvd_rule": "True Spot CVD = taker-buy quote - taker-sell quote; Pine Z-Delta ile karıştırılmaz, ek teyit olarak kullanılır.",
-  "generated_at": "2026-12-27T03:34:53.653985+00:00"
+  "generated_at": "2026-12-27T10:51:14.628082+00:00"
 }
