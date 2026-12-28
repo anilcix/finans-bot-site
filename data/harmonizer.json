@@ -1,18 +1,18 @@
 {
-  "market_score": 45.7,
-  "stance": "Nötr / Bekle-Gör",
+  "market_score": 44.4,
+  "stance": "Temkinli Risk-Off",
   "confidence": 72.0,
   "component_scores": {
     "macro": 33.8,
     "credit": 5,
-    "options": 78,
-    "crypto": 51.1,
+    "options": 68,
+    "crypto": 47.5,
     "crypto_derivatives": 58,
     "equities": 73.0,
     "news": 50
   },
   "plain_summary": [
-    "Ana görüş: piyasa yönü kararsız. Yeni büyük risk almak yerine mevcut pozisyonları korumak ve daha net teyit beklemek daha uygun.",
+    "Ana görüş: aşağı yönlü risk belirginleşmiş durumda. Yeni risk eklemek yerine pozisyon boyutunu küçültmek ve savunmayı artırmak daha uygun.",
     "Pozitif taraf: TGA düşüyor; Hazine harcaması sisteme kısa vadeli likidite bırakıyor. Temkin nedeni: Enflasyon seviyesi hâlâ makro rahatlama alanını sınırlıyor.",
     "Görüşü güçlendirecek teyit: CCC ve IG spreadleri yeniden daralmaya başlar, HY düşük kalırsa risk artırma teyidi. Görüşü bozacak sinyal: HY OAS %4.0 üzerine çıkar veya kredi döngüsü Late Cycle/Contraction'a dönerse riski azalt."
   ],
@@ -33,7 +33,7 @@
   "supportive_factors": [
     "TGA düşüyor; Hazine harcaması sisteme kısa vadeli likidite bırakıyor.",
     "Net likidite 3 haftada yaklaşık $+60B arttı; kısa vadede risk varlıkları için likidite rüzgârı destekleyici.",
-    "VIX 14.82 ve vade yapısı contango; opsiyon piyasası kısa vadede panik rejiminde değil.",
+    "VIX 17.23 ve vade yapısı contango; opsiyon piyasası kısa vadede panik rejiminde değil.",
     "vadeli piyasa ve vadeli piyasa funding pozitif ama aşırı değil; perp talebi şimdilik kontrollü."
   ],
   "risk_factors": [
@@ -44,14 +44,14 @@
     "CCC spreadi %13.32 ve son 3 ayda +2.04 puan genişledi; düşük kaliteli kredide gizli stres var."
   ],
   "cross_asset_read": [
-    "Kriptoda spot momentum: BTC 24s %-1.4, ETH %-0.9.",
+    "Kriptoda spot momentum: BTC 24s %-3.1, ETH %-3.7.",
     "On-chain kullanım teyidi pozitif: BTC aktif adres 7g %+1.9, ETH %+28.3.",
     "Teknoloji içinde genişlik zayıf; bazı yüksek beta hisselerde sert satış varken endeks resmi daha sakin.",
     "Son 96 saatte haber akışı karışık / nötr: 0 destekleyici, 0 risk artırıcı, 0 nötr/karışık benzersiz başlık. Haber skoru 50/100. Yayıncı sayfası bağlamı alınamadığı yerlerde özet başlığa dayanıyor.",
     "Resmi Treasury tentative buyback takviminde 18 operasyon kaydı otomatik izlendi; operasyon duyurusu takvimi supersede edebilir."
   ],
   "investment_view": {
-    "action": "Nötr kal; yeni risk eklemek için teyit bekle, mevcut pozisyonlarda kaliteyi artır.",
+    "action": "Riski azalt; likidite ve savunma ağırlığını yükselt, yüksek beta pozisyonları küçült.",
     "favored": [
       "Geniş endeks / kaliteli büyük şirketler: tekil yüksek-beta teknolojiye göre daha dengeli.",
       "Nakit veya kısa vadeli Hazine bonosu tamponu: yeni fırsatlar ve volatilite için opsiyonellik.",
@@ -243,7 +243,7 @@
     "note": "Tentative schedule planlamadır; preliminary/final announcement ve sonuçlar operasyon günü önceliklidir. Treasury buyback, Fed QE ile aynı mekanizma değildir.",
     "schedule_count": 18,
     "result_count": 0,
-    "generated_at": "2026-12-28T04:01:57.538193+00:00"
+    "generated_at": "2026-12-28T12:53:05.768511+00:00"
   },
   "buyback_news": [],
   "agent_status": {
@@ -258,5 +258,5 @@
     "news": "ok"
   },
   "method": "9 uzman ajan -> normalize alt skorlar -> haber kısa özeti + piyasa etkisi -> veri kalitesi cezası -> mekanizma + on-chain + çapraz-borsa türev + çapraz-varlık yorum katmanı.",
-  "generated_at": "2026-12-28T03:58:21.279169+00:00"
+  "generated_at": "2026-12-28T12:49:32.107220+00:00"
 }
