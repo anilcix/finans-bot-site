@@ -1,37 +1,37 @@
 {
   "btc": {
-    "price": 48268,
-    "change_24h": -3.086394333145613
+    "price": 49021,
+    "change_24h": -0.2785691234621417
   },
   "eth": {
-    "price": 1533.5,
-    "change_24h": -3.699342262848103
+    "price": 1575.0,
+    "change_24h": -0.06279146295387882
   },
   "global": {
-    "total_usd": 1756814307056.2075,
-    "total2_usd": 786094903698.1726,
-    "total3_usd": 598589343492.6069,
-    "btc_dominance": 55.2545251629134,
-    "eth_dominance": 10.673043784562408
+    "total_usd": 1808595268823.2676,
+    "total2_usd": 823611763082.9563,
+    "total3_usd": 631389937115.454,
+    "btc_dominance": 54.46124529459675,
+    "eth_dominance": 10.628238903476085
   },
-  "usdt_market_cap_usd": 169801951514.0895,
-  "usdt_dominance": 9.66533291720608,
-  "stablecoin_supply_usd": 283319101352,
-  "stablecoin_market_cap_usd": 280495475578.8116,
-  "stablecoin_7d_change_pct": 0.24512101813178866,
+  "usdt_market_cap_usd": 169207758941.0291,
+  "usdt_dominance": 9.355755920511797,
+  "stablecoin_supply_usd": 282668671408,
+  "stablecoin_market_cap_usd": 280293609230.64844,
+  "stablecoin_7d_change_pct": 0.1731456719976654,
   "defi": {
     "ok": true,
-    "total_tvl_usd": 60148447662.75729,
+    "total_tvl_usd": 60438185421.4182,
     "chains": {
-      "Base": 4090025452.142691,
-      "Arbitrum": 1095152314.3314476,
-      "BSC": 3525358806.9023685,
-      "Ethereum": 33078908657.012234,
-      "Solana": 4034182557.290767,
-      "Bitcoin": 422251787.0992696
+      "Arbitrum": 1096057237.0043018,
+      "BSC": 3565550310.0099516,
+      "Base": 4103919853.632608,
+      "Ethereum": 33200809796.369156,
+      "Solana": 4070715670.439168,
+      "Bitcoin": 425097798.2753208
     },
-    "stablecoin_market_cap_usd": 280495475578.8116,
-    "stablecoin_7d_change_pct": 0.24512101813178866,
+    "stablecoin_market_cap_usd": 280293609230.64844,
+    "stablecoin_7d_change_pct": 0.1731456719976654,
     "errors": []
   },
   "network": {
@@ -68,7 +68,7 @@
       "days": [
         {
           "date": "2026-12-28",
-          "total_usd_m": 0.0,
+          "total_usd_m": 2.1,
           "funds_usd_m": {}
         },
         {
@@ -97,16 +97,40 @@
         {
           "date": "2026-12-24",
           "total_usd_m": 36.4,
-          "funds_usd_m": {}
+          "funds_usd_m": {
+            "ETHA": 0.0,
+            "ETHB": 0.0,
+            "FETH": 0.0,
+            "ETHW": 0.0,
+            "TETH": 0.0,
+            "ETHV": 0.0,
+            "QETH": 0.0,
+            "EZET": 0.0,
+            "MSSE": 0.0,
+            "ETHE": 0.0,
+            "ETH": 36.4
+          }
         },
         {
           "date": "2026-12-23",
           "total_usd_m": -13.7,
-          "funds_usd_m": {}
+          "funds_usd_m": {
+            "ETHA": -13.7,
+            "ETHB": 0.0,
+            "FETH": 0.0,
+            "ETHW": 0.0,
+            "TETH": 0.0,
+            "ETHV": 0.0,
+            "QETH": 0.0,
+            "EZET": 0.0,
+            "MSSE": 0.0,
+            "ETHE": 0.0,
+            "ETH": 0.0
+          }
         }
       ],
       "ok": true,
-      "transport": "direct"
+      "transport": "mmflow"
     },
     "ok": true,
     "method": "Latest 3 completed US spot ETF trading-day net flows in US$m. Primary transport mmflow; source data Farside Investors."
@@ -120,52 +144,52 @@
         "exchange_code": "A",
         "symbol": "BTCUSDT_PERP.A",
         "symbol_on_exchange": "BTCUSDT",
-        "open_interest_usd": 5710648655.612801,
-        "open_interest_24h_ago_usd": 5939621704.0065,
-        "open_interest_change_24h_pct": -3.8550106354290015,
-        "funding_pct": 0.002459,
-        "long_short_ratio": 1.656,
-        "long_liquidations_24h_usd": 28783354.599100005,
-        "short_liquidations_24h_usd": 11044412.7826,
-        "total_liquidations_24h_usd": 39827767.38170001
+        "open_interest_usd": 5804002270.216,
+        "open_interest_24h_ago_usd": 5797931847.8412,
+        "open_interest_change_24h_pct": 0.10469978837470695,
+        "funding_pct": 0.005821,
+        "long_short_ratio": 1.6838,
+        "long_liquidations_24h_usd": 26050802.895200007,
+        "short_liquidations_24h_usd": 13459524.2425,
+        "total_liquidations_24h_usd": 39510327.13770001
       },
       {
         "exchange": "vadeli piyasa",
         "exchange_code": "6",
         "symbol": "BTCUSDT.6",
         "symbol_on_exchange": "BTCUSDT",
-        "open_interest_usd": 3255351328.0438995,
-        "open_interest_24h_ago_usd": 3590061675.0573,
-        "open_interest_change_24h_pct": -9.323247824372217,
-        "funding_pct": -0.001914,
-        "long_short_ratio": 1.8296547821165818,
-        "long_liquidations_24h_usd": 11499551.7215,
-        "short_liquidations_24h_usd": 3997090.3112,
-        "total_liquidations_24h_usd": 15496642.0327
+        "open_interest_usd": 3220437113.4038005,
+        "open_interest_24h_ago_usd": 3418922011.1507998,
+        "open_interest_change_24h_pct": -5.805481877025609,
+        "funding_pct": 0.001421,
+        "long_short_ratio": 1.9498525073746313,
+        "long_liquidations_24h_usd": 10280688.265600001,
+        "short_liquidations_24h_usd": 4698010.9983,
+        "total_liquidations_24h_usd": 14978699.2639
       },
       {
         "exchange": "vadeli piyasa",
         "exchange_code": "3",
         "symbol": "BTCUSDT_PERP.3",
         "symbol_on_exchange": "BTC-USDT-SWAP",
-        "open_interest_usd": 1687658304.0280073,
-        "open_interest_24h_ago_usd": 1762730600.8522067,
-        "open_interest_change_24h_pct": -4.258863877889518,
-        "funding_pct": -0.00079658652348,
+        "open_interest_usd": 1644765358.7237666,
+        "open_interest_24h_ago_usd": 1673344582.2252066,
+        "open_interest_change_24h_pct": -1.7079102418603775,
+        "funding_pct": 0.00434321676768,
         "long_short_ratio": null,
-        "long_liquidations_24h_usd": 2887028.94215,
-        "short_liquidations_24h_usd": 905760.3468,
-        "total_liquidations_24h_usd": 3792789.28895
+        "long_liquidations_24h_usd": 3003217.2568500005,
+        "short_liquidations_24h_usd": 1980903.0408900003,
+        "total_liquidations_24h_usd": 4984120.297740001
       },
       {
         "exchange": "vadeli piyasa",
         "exchange_code": "H",
         "symbol": "BTC.H",
         "symbol_on_exchange": "BTC",
-        "open_interest_usd": 2498492861.4341598,
-        "open_interest_24h_ago_usd": 2538654578.1531053,
-        "open_interest_change_24h_pct": -1.5820079291040678,
-        "funding_pct": 0.00076662,
+        "open_interest_usd": 2573734709.94552,
+        "open_interest_24h_ago_usd": 2526561495.2124147,
+        "open_interest_change_24h_pct": 1.867091492627182,
+        "funding_pct": 0.00125,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
         "short_liquidations_24h_usd": 0,
@@ -176,10 +200,10 @@
         "exchange_code": "K",
         "symbol": "pf_xbtusd.K",
         "symbol_on_exchange": "pf_xbtusd",
-        "open_interest_usd": 139384321.3995,
-        "open_interest_24h_ago_usd": 114447032.868,
-        "open_interest_change_24h_pct": 21.789370948796893,
-        "funding_pct": -0.0009096325,
+        "open_interest_usd": 134650061.3964,
+        "open_interest_24h_ago_usd": 115440980.52499999,
+        "open_interest_change_24h_pct": 16.639741609990978,
+        "funding_pct": -6.23266666667e-05,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
         "short_liquidations_24h_usd": 0,
@@ -190,9 +214,9 @@
         "exchange_code": "2",
         "symbol": "BTC_USDC-PERPETUAL.2",
         "symbol_on_exchange": "BTC_USDC-PERPETUAL",
-        "open_interest_usd": 106789777.09518,
-        "open_interest_24h_ago_usd": 111831155.52455,
-        "open_interest_change_24h_pct": -4.508026771004148,
+        "open_interest_usd": 100759577.19749999,
+        "open_interest_24h_ago_usd": 107596172.50713,
+        "open_interest_change_24h_pct": -6.353939132153585,
         "funding_pct": 0.0,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
@@ -207,7 +231,7 @@
         "open_interest_usd": null,
         "open_interest_24h_ago_usd": null,
         "open_interest_change_24h_pct": null,
-        "funding_pct": 0.002491,
+        "funding_pct": 0.002781,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
         "short_liquidations_24h_usd": 0,
@@ -220,52 +244,52 @@
         "exchange_code": "A",
         "symbol": "BTCUSDT_PERP.A",
         "symbol_on_exchange": "BTCUSDT",
-        "open_interest_usd": 5710648655.612801,
-        "open_interest_24h_ago_usd": 5939621704.0065,
-        "open_interest_change_24h_pct": -3.8550106354290015,
-        "funding_pct": 0.002459,
-        "long_short_ratio": 1.656,
-        "long_liquidations_24h_usd": 28783354.599100005,
-        "short_liquidations_24h_usd": 11044412.7826,
-        "total_liquidations_24h_usd": 39827767.38170001
+        "open_interest_usd": 5804002270.216,
+        "open_interest_24h_ago_usd": 5797931847.8412,
+        "open_interest_change_24h_pct": 0.10469978837470695,
+        "funding_pct": 0.005821,
+        "long_short_ratio": 1.6838,
+        "long_liquidations_24h_usd": 26050802.895200007,
+        "short_liquidations_24h_usd": 13459524.2425,
+        "total_liquidations_24h_usd": 39510327.13770001
       },
       "Bybit": {
         "exchange": "vadeli piyasa",
         "exchange_code": "6",
         "symbol": "BTCUSDT.6",
         "symbol_on_exchange": "BTCUSDT",
-        "open_interest_usd": 3255351328.0438995,
-        "open_interest_24h_ago_usd": 3590061675.0573,
-        "open_interest_change_24h_pct": -9.323247824372217,
-        "funding_pct": -0.001914,
-        "long_short_ratio": 1.8296547821165818,
-        "long_liquidations_24h_usd": 11499551.7215,
-        "short_liquidations_24h_usd": 3997090.3112,
-        "total_liquidations_24h_usd": 15496642.0327
+        "open_interest_usd": 3220437113.4038005,
+        "open_interest_24h_ago_usd": 3418922011.1507998,
+        "open_interest_change_24h_pct": -5.805481877025609,
+        "funding_pct": 0.001421,
+        "long_short_ratio": 1.9498525073746313,
+        "long_liquidations_24h_usd": 10280688.265600001,
+        "short_liquidations_24h_usd": 4698010.9983,
+        "total_liquidations_24h_usd": 14978699.2639
       },
       "OKX": {
         "exchange": "vadeli piyasa",
         "exchange_code": "3",
         "symbol": "BTCUSDT_PERP.3",
         "symbol_on_exchange": "BTC-USDT-SWAP",
-        "open_interest_usd": 1687658304.0280073,
-        "open_interest_24h_ago_usd": 1762730600.8522067,
-        "open_interest_change_24h_pct": -4.258863877889518,
-        "funding_pct": -0.00079658652348,
+        "open_interest_usd": 1644765358.7237666,
+        "open_interest_24h_ago_usd": 1673344582.2252066,
+        "open_interest_change_24h_pct": -1.7079102418603775,
+        "funding_pct": 0.00434321676768,
         "long_short_ratio": null,
-        "long_liquidations_24h_usd": 2887028.94215,
-        "short_liquidations_24h_usd": 905760.3468,
-        "total_liquidations_24h_usd": 3792789.28895
+        "long_liquidations_24h_usd": 3003217.2568500005,
+        "short_liquidations_24h_usd": 1980903.0408900003,
+        "total_liquidations_24h_usd": 4984120.297740001
       },
       "Hyperliquid": {
         "exchange": "vadeli piyasa",
         "exchange_code": "H",
         "symbol": "BTC.H",
         "symbol_on_exchange": "BTC",
-        "open_interest_usd": 2498492861.4341598,
-        "open_interest_24h_ago_usd": 2538654578.1531053,
-        "open_interest_change_24h_pct": -1.5820079291040678,
-        "funding_pct": 0.00076662,
+        "open_interest_usd": 2573734709.94552,
+        "open_interest_24h_ago_usd": 2526561495.2124147,
+        "open_interest_change_24h_pct": 1.867091492627182,
+        "funding_pct": 0.00125,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
         "short_liquidations_24h_usd": 0,
@@ -276,10 +300,10 @@
         "exchange_code": "K",
         "symbol": "pf_xbtusd.K",
         "symbol_on_exchange": "pf_xbtusd",
-        "open_interest_usd": 139384321.3995,
-        "open_interest_24h_ago_usd": 114447032.868,
-        "open_interest_change_24h_pct": 21.789370948796893,
-        "funding_pct": -0.0009096325,
+        "open_interest_usd": 134650061.3964,
+        "open_interest_24h_ago_usd": 115440980.52499999,
+        "open_interest_change_24h_pct": 16.639741609990978,
+        "funding_pct": -6.23266666667e-05,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
         "short_liquidations_24h_usd": 0,
@@ -290,9 +314,9 @@
         "exchange_code": "2",
         "symbol": "BTC_USDC-PERPETUAL.2",
         "symbol_on_exchange": "BTC_USDC-PERPETUAL",
-        "open_interest_usd": 106789777.09518,
-        "open_interest_24h_ago_usd": 111831155.52455,
-        "open_interest_change_24h_pct": -4.508026771004148,
+        "open_interest_usd": 100759577.19749999,
+        "open_interest_24h_ago_usd": 107596172.50713,
+        "open_interest_change_24h_pct": -6.353939132153585,
         "funding_pct": 0.0,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
@@ -307,7 +331,7 @@
         "open_interest_usd": null,
         "open_interest_24h_ago_usd": null,
         "open_interest_change_24h_pct": null,
-        "funding_pct": 0.002491,
+        "funding_pct": 0.002781,
         "long_short_ratio": null,
         "long_liquidations_24h_usd": 0,
         "short_liquidations_24h_usd": 0,
@@ -319,29 +343,29 @@
       "exchange_code": "A",
       "symbol": "BTCUSDT_PERP.A",
       "symbol_on_exchange": "BTCUSDT",
-      "open_interest_usd": 5710648655.612801,
-      "open_interest_24h_ago_usd": 5939621704.0065,
-      "open_interest_change_24h_pct": -3.8550106354290015,
-      "funding_pct": 0.002459,
-      "long_short_ratio": 1.656,
-      "long_liquidations_24h_usd": 28783354.599100005,
-      "short_liquidations_24h_usd": 11044412.7826,
-      "total_liquidations_24h_usd": 39827767.38170001
+      "open_interest_usd": 5804002270.216,
+      "open_interest_24h_ago_usd": 5797931847.8412,
+      "open_interest_change_24h_pct": 0.10469978837470695,
+      "funding_pct": 0.005821,
+      "long_short_ratio": 1.6838,
+      "long_liquidations_24h_usd": 26050802.895200007,
+      "short_liquidations_24h_usd": 13459524.2425,
+      "total_liquidations_24h_usd": 39510327.13770001
     },
     "binance_available": true,
-    "aggregate_oi_usd": 13992835368.92791,
-    "oi_change_24h_pct": -4.68809307143252,
-    "oi_weighted_funding_pct": 0.0009510842786443588,
+    "aggregate_oi_usd": 14064239314.203928,
+    "oi_change_24h_pct": -1.1836539614177966,
+    "oi_weighted_funding_pct": 0.004386466080330547,
     "liquidations_24h": {
-      "long_usd": 43169935.26275,
-      "short_usd": 15947263.4406,
-      "total_usd": 59117198.70335,
+      "long_usd": 39334708.417650014,
+      "short_usd": 20138438.28169,
+      "total_usd": 59473146.699340016,
       "dominant_side": "long"
     },
-    "long_short_ratio_avg": 1.7428273910582908,
+    "long_short_ratio_avg": 1.8168262536873157,
     "total_all_exchanges": {
-      "aggregate_oi_usd": 13992835368.92791,
-      "oi_weighted_funding_pct": 0.0009510842786443588,
+      "aggregate_oi_usd": 14064239314.203928,
+      "oi_weighted_funding_pct": 0.004386466080330547,
       "exchange_count": 15,
       "market_count": 15,
       "markets": [
@@ -350,34 +374,34 @@
           "symbol": "BTCUSDT.S",
           "symbol_on_exchange": "BTCUSDT",
           "open_interest_usd": null,
-          "funding_pct": 0.002491
+          "funding_pct": 0.002781
         },
         {
           "exchange": "ana piyasa",
           "symbol": "BTCUSDT_PERP.A",
           "symbol_on_exchange": "BTCUSDT",
-          "open_interest_usd": 5710648655.612801,
-          "funding_pct": 0.002459
+          "open_interest_usd": 5804002270.216,
+          "funding_pct": 0.005821
         },
         {
           "exchange": "Bitfinex",
           "symbol": "BTCUSDT_PERP.F",
           "symbol_on_exchange": "BTCF0:USTF0",
-          "open_interest_usd": 473026711.96292216,
-          "funding_pct": 0.01183
+          "open_interest_usd": 468751166.0777391,
+          "funding_pct": 0.025743
         },
         {
           "exchange": "vadeli piyasa",
           "symbol": "BTCUSDT.6",
           "symbol_on_exchange": "BTCUSDT",
-          "open_interest_usd": 3255351328.0438995,
-          "funding_pct": -0.001914
+          "open_interest_usd": 3220437113.4038005,
+          "funding_pct": 0.001421
         },
         {
           "exchange": "opsiyon veri sağlayıcısı",
           "symbol": "BTC_USDC-PERPETUAL.2",
           "symbol_on_exchange": "BTC_USDC-PERPETUAL",
-          "open_interest_usd": 106789777.09518,
+          "open_interest_usd": 100759577.19749999,
           "funding_pct": 0.0
         },
         {
@@ -385,28 +409,28 @@
           "symbol": "BTC_USDT.Y",
           "symbol_on_exchange": "BTC_USDT",
           "open_interest_usd": null,
-          "funding_pct": -0.00345
+          "funding_pct": 0.01
         },
         {
           "exchange": "Huobi",
           "symbol": "BTCUSDT_PERP.4",
           "symbol_on_exchange": "BTC-USDT",
-          "open_interest_usd": 85016825.734,
-          "funding_pct": -0.0083860848815545
+          "open_interest_usd": 80503713.8292,
+          "funding_pct": 0.0094630669042148
         },
         {
           "exchange": "vadeli piyasa",
           "symbol": "BTC.H",
           "symbol_on_exchange": "BTC",
-          "open_interest_usd": 2498492861.4341598,
-          "funding_pct": 0.00076662
+          "open_interest_usd": 2573734709.94552,
+          "funding_pct": 0.00125
         },
         {
           "exchange": "vadeli piyasa",
           "symbol": "pf_xbtusd.K",
           "symbol_on_exchange": "pf_xbtusd",
-          "open_interest_usd": 139384321.3995,
-          "funding_pct": -0.0009096325
+          "open_interest_usd": 134650061.3964,
+          "funding_pct": -6.23266666667e-05
         },
         {
           "exchange": "Lighter",
@@ -419,43 +443,43 @@
           "exchange": "vadeli piyasa",
           "symbol": "BTCUSDT_PERP.3",
           "symbol_on_exchange": "BTC-USDT-SWAP",
-          "open_interest_usd": 1687658304.0280073,
-          "funding_pct": -0.00079658652348
+          "open_interest_usd": 1644765358.7237666,
+          "funding_pct": 0.00434321676768
         },
         {
           "exchange": "Phemex",
           "symbol": "BTCUSD.7",
           "symbol_on_exchange": "BTCUSD",
           "open_interest_usd": null,
-          "funding_pct": 0.006444
+          "funding_pct": 0.004699
         },
         {
           "exchange": "Polymarket",
           "symbol": "6.O",
           "symbol_on_exchange": "6",
           "open_interest_usd": null,
-          "funding_pct": -0.000428
+          "funding_pct": -0.000136
         },
         {
           "exchange": "WOO X",
           "symbol": "PERP_BTC_USDT.W",
           "symbol_on_exchange": "PERP_BTC_USDT",
-          "open_interest_usd": 12584794.267439999,
-          "funding_pct": 0.002457
+          "open_interest_usd": 12790786.7886,
+          "funding_pct": 0.005812
         },
         {
           "exchange": "dYdX",
           "symbol": "BTC-USD.8",
           "symbol_on_exchange": "BTC-USD",
-          "open_interest_usd": 23881789.35,
-          "funding_pct": 0.0058
+          "open_interest_usd": 23844556.625400003,
+          "funding_pct": 0.0031625
         }
       ],
       "definition": "Her desteklenen borsadan bir ana BTC perpetual kontratı; OI USD olarak toplanır, funding OI-ağırlıklı ortalamadır."
     },
     "core_exchanges": {
-      "aggregate_oi_usd": 10653658287.684708,
-      "oi_weighted_funding_pct": 0.0006070568969275195,
+      "aggregate_oi_usd": 10669204742.343567,
+      "oi_weighted_funding_pct": 0.004265070540579665,
       "exchange_count": 3,
       "market_count": 3,
       "markets": [
@@ -463,22 +487,22 @@
           "exchange": "ana piyasa",
           "symbol": "BTCUSDT_PERP.A",
           "symbol_on_exchange": "BTCUSDT",
-          "open_interest_usd": 5710648655.612801,
-          "funding_pct": 0.002459
+          "open_interest_usd": 5804002270.216,
+          "funding_pct": 0.005821
         },
         {
           "exchange": "vadeli piyasa",
           "symbol": "BTCUSDT.6",
           "symbol_on_exchange": "BTCUSDT",
-          "open_interest_usd": 3255351328.0438995,
-          "funding_pct": -0.001914
+          "open_interest_usd": 3220437113.4038005,
+          "funding_pct": 0.001421
         },
         {
           "exchange": "vadeli piyasa",
           "symbol": "BTCUSDT_PERP.3",
           "symbol_on_exchange": "BTC-USDT-SWAP",
-          "open_interest_usd": 1687658304.0280073,
-          "funding_pct": -0.00079658652348
+          "open_interest_usd": 1644765358.7237666,
+          "funding_pct": 0.00434321676768
         }
       ],
       "exchanges": [
@@ -523,11 +547,11 @@
     "market_count": 7,
     "all_exchange_count": 15
   },
-  "funding_pct": 0.0009510842786443588,
+  "funding_pct": 0.004386466080330547,
   "open_interest_btc": null,
-  "open_interest_usd": 13992835368.92791,
-  "core3_open_interest_usd": 10653658287.684708,
-  "core3_funding_pct": 0.0006070568969275195,
+  "open_interest_usd": 14064239314.203928,
+  "core3_open_interest_usd": 10669204742.343567,
+  "core3_funding_pct": 0.004265070540579665,
   "core3_exchanges": [
     "ana piyasa",
     "vadeli piyasa",
@@ -542,36 +566,32 @@
     "ok_count": 5,
     "grade": "A"
   },
-  "stablecoin_top50_market_cap_usd": 283319101352,
+  "stablecoin_top50_market_cap_usd": 282668671408,
   "btc_liquidity": {
     "ok": true,
-    "fetched_at": "2026-12-28T12:49:51.911266+00:00",
+    "fetched_at": "2026-12-29T00:02:45.176410+00:00",
     "coins": {
       "USDT": {
         "id": "1",
-        "supply_usd": 169299952823.5664,
-        "price_usd": 0.999,
-        "peg_deviation_pct": -0.1,
+        "supply_usd": 169136817603.5032,
+        "price_usd": 0.99898,
+        "peg_deviation_pct": -0.102,
         "peg_status": "normal",
         "changes": {
           "1d": {
-            "usd": 99.697998046875,
-            "pct": 5.8888383058786076e-08
+            "usd": -159745731.92230225,
+            "pct": -0.09435852020563962
           },
           "7d": {
-            "usd": -671838329.4058228,
-            "pct": -0.39526460529040186
+            "usd": -831570710.807312,
+            "pct": -0.48925021826384807
           },
           "30d": {
-            "usd": -4393194841.155792,
-            "pct": -2.5292850640463493
+            "usd": -4552852720.925415,
+            "pct": -2.6212570456385254
           }
         },
         "history": [
-          {
-            "date": "2025-12-27",
-            "supply_usd": 186858907098.0
-          },
           {
             "date": "2025-12-28",
             "supply_usd": 186807049372.0
@@ -2040,29 +2060,25 @@
       },
       "USDC": {
         "id": "2",
-        "supply_usd": 69167599464.89261,
-        "price_usd": 0.9997792552000001,
-        "peg_deviation_pct": -0.02207448,
+        "supply_usd": 69162397058.84914,
+        "price_usd": 0.9997891919999999,
+        "peg_deviation_pct": -0.0210808,
         "peg_status": "normal",
         "changes": {
           "1d": {
-            "usd": -108040176.52626038,
-            "pct": -0.15595695266834575
+            "usd": -113931112.73516846,
+            "pct": -0.16445893675683942
           },
           "7d": {
-            "usd": -130216159.85171509,
-            "pct": -0.1879080295356661
+            "usd": -136107316.46759033,
+            "pct": -0.1964072929055427
           },
           "30d": {
-            "usd": -203247364.29873657,
-            "pct": -0.29298671356742245
+            "usd": -209139246.77130127,
+            "pct": -0.30147702920968467
           }
         },
         "history": [
-          {
-            "date": "2025-12-27",
-            "supply_usd": 76461141912.0
-          },
           {
             "date": "2025-12-28",
             "supply_usd": 76381181643.0
@@ -3531,29 +3547,25 @@
       },
       "USDe": {
         "id": "146",
-        "supply_usd": 5065049595.0007305,
-        "price_usd": 0.999669363,
-        "peg_deviation_pct": -0.0330637,
+        "supply_usd": 5063511117.513637,
+        "price_usd": 0.999694596,
+        "peg_deviation_pct": -0.0305404,
         "peg_status": "normal",
         "changes": {
           "1d": {
-            "usd": 16975394.506637573,
-            "pct": 0.33627466301855424
+            "usd": 15309496.833415031,
+            "pct": 0.30326635074753305
           },
           "7d": {
-            "usd": 237127803.74660873,
-            "pct": 4.911591653704295
+            "usd": 235467463.01645947,
+            "pct": 4.877078168030402
           },
           "30d": {
-            "usd": 135463661.99413204,
-            "pct": 2.7479724227367663
+            "usd": 133800755.12423325,
+            "pct": 2.7141707177169794
           }
         },
         "history": [
-          {
-            "date": "2025-12-27",
-            "supply_usd": 6318800608.0
-          },
           {
             "date": "2025-12-28",
             "supply_usd": 6305548753.0
@@ -5022,29 +5034,25 @@
       },
       "USDS": {
         "id": "209",
-        "supply_usd": 4750028123.785473,
+        "supply_usd": 4761339867.440012,
         "price_usd": 0.9999,
         "peg_deviation_pct": -0.01,
         "peg_status": "normal",
         "changes": {
           "1d": {
-            "usd": 3258492.07935524,
-            "pct": 0.06864651820450707
+            "usd": 14570235.733894348,
+            "pct": 0.30695055510114866
           },
           "7d": {
-            "usd": 222838844.21010303,
-            "pct": 4.922233872912085
+            "usd": 234150587.86464214,
+            "pct": 5.172096269997439
           },
           "30d": {
-            "usd": 1631982169.4364314,
-            "pct": 52.3399011217313
+            "usd": 1643293913.0909705,
+            "pct": 52.70268421794455
           }
         },
         "history": [
-          {
-            "date": "2025-12-27",
-            "supply_usd": 6152650011.0
-          },
           {
             "date": "2025-12-28",
             "supply_usd": 6161877478.0
@@ -6514,26 +6522,22 @@
     },
     "total": {
       "label": "USDT + USDC + USDe + USDS",
-      "supply_usd": 248282630007.2452,
+      "supply_usd": 248124065647.306,
       "changes": {
         "1d": {
-          "usd": -87806190.24227905,
-          "pct": -0.03535291542204888
+          "usd": -243797112.09014893,
+          "pct": -0.0981596851466704
         },
         "7d": {
-          "usd": -342087841.30081177,
-          "pct": -0.1375920480719106
+          "usd": -498059976.3937988,
+          "pct": -0.20032809837191579
         },
         "30d": {
-          "usd": -2828996374.0239563,
-          "pct": -1.1265891646644155
+          "usd": -2984897299.4815063,
+          "pct": -1.1886860845003122
         }
       },
       "history": [
-        {
-          "date": "2025-12-27",
-          "supply_usd": 275791499629.0
-        },
         {
           "date": "2025-12-28",
           "supply_usd": 275655657246.0
@@ -8317,32 +8321,34 @@
           "usdt_supply_usd": 169299952823.5664,
           "usdt_dominance_pct": 9.66533291720608,
           "total_crypto_market_cap_usd": 1756814307056.2075
+        },
+        {
+          "date": "2026-12-29",
+          "observed_at": "2026-12-29T00:02:45.176410+00:00",
+          "usdt_supply_usd": 169136817603.5032,
+          "usdt_dominance_pct": 9.355755920511797,
+          "total_crypto_market_cap_usd": 1808595268823.2676
         }
       ],
       "signals": {
         "1d": {
-          "status": "warning",
-          "dominance_change_pp": 0.13606280893127654,
-          "supply_change_usd": -38977967.20452881
+          "status": "normal",
+          "dominance_change_pp": -0.3095769966942825,
+          "supply_change_usd": -163135220.0632019
         },
         "7d": {
           "status": "normal",
-          "dominance_change_pp": -0.3303491025341003,
-          "supply_change_usd": -655322760.2554626
+          "dominance_change_pp": -0.6407582268368888,
+          "supply_change_usd": -822066347.7431641
         },
         "30d": {
           "status": "warning",
-          "dominance_change_pp": 1.2433990301932134,
-          "supply_change_usd": -4162968032.2463074
+          "dominance_change_pp": 0.9421063693184006,
+          "supply_change_usd": -4358266729.822266
         }
       }
     },
     "alerts": [
-      {
-        "type": "liquidity_contraction",
-        "period": "1d",
-        "message": "USDT dominansı yükselirken arzı azalıyor: likidite daralması uyarısı."
-      },
       {
         "type": "liquidity_contraction",
         "period": "30d",
@@ -8353,7 +8359,7 @@
     "methodology": "Arz, $1 nominal değerle gösterilir; borsa net akışı veya BTC hareketinin kanıtlanmış nedeni değildir. Dominans günlük UTC gözlemleridir; geçmiş toplam piyasa değeri uydurulmaz. Peg uyarısı ≥%0,5, kritik ≥%1."
   },
   "coinalyze_all_exchange_count": 15,
-  "generated_at": "2026-12-28T12:49:32.107220+00:00",
+  "generated_at": "2026-12-29T00:00:07.484193+00:00",
   "sector_rotation": {
     "method": "ALPHA equal-weight representative basket; every constituent normalized to 100 at the common start date, then averaged.",
     "window_days": 31,
@@ -8376,131 +8382,131 @@
         ],
         "points": [
           {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "value": 100.0
           },
           {
-            "date": "2026-11-29",
-            "value": 100.24771962293596
-          },
-          {
             "date": "2026-11-30",
-            "value": 101.4642318681055
+            "value": 101.2162484167785
           },
           {
             "date": "2026-12-01",
-            "value": 101.00847548826651
+            "value": 100.7627085888086
           },
           {
             "date": "2026-12-02",
-            "value": 99.39388151699198
+            "value": 99.15031664633416
           },
           {
             "date": "2026-12-03",
-            "value": 95.45838687283947
+            "value": 95.22954954132253
           },
           {
             "date": "2026-12-04",
-            "value": 81.49000865882658
+            "value": 81.29683830151764
           },
           {
             "date": "2026-12-05",
-            "value": 79.06326744835022
+            "value": 78.88097882112258
           },
           {
             "date": "2026-12-06",
-            "value": 84.7582074446354
+            "value": 84.56169401346891
           },
           {
             "date": "2026-12-07",
-            "value": 84.73092989456539
+            "value": 84.53813571054023
           },
           {
             "date": "2026-12-08",
-            "value": 84.66754623081438
+            "value": 84.47750671712754
           },
           {
             "date": "2026-12-09",
-            "value": 87.1938902491908
+            "value": 86.99152973258727
           },
           {
             "date": "2026-12-10",
-            "value": 83.42084558199886
+            "value": 83.2345644538729
           },
           {
             "date": "2026-12-11",
-            "value": 84.51722070964644
+            "value": 84.33492861749903
           },
           {
             "date": "2026-12-12",
-            "value": 84.73036739725163
+            "value": 84.54751068234546
           },
           {
             "date": "2026-12-13",
-            "value": 85.11557272429673
+            "value": 84.93137825730685
           },
           {
             "date": "2026-12-14",
-            "value": 81.90618055670338
+            "value": 81.73070618233957
           },
           {
             "date": "2026-12-15",
-            "value": 81.11155058569025
+            "value": 80.94336965045561
           },
           {
             "date": "2026-12-16",
-            "value": 80.86871867753099
+            "value": 80.70494997697863
           },
           {
             "date": "2026-12-17",
-            "value": 84.02068429207104
+            "value": 83.85022863555032
           },
           {
             "date": "2026-12-18",
-            "value": 86.50675754293407
+            "value": 86.3258358066267
           },
           {
             "date": "2026-12-19",
-            "value": 89.10567818085563
+            "value": 88.91680367997417
           },
           {
             "date": "2026-12-20",
-            "value": 87.63210552516678
+            "value": 87.44563916961044
           },
           {
             "date": "2026-12-21",
-            "value": 84.77055072310263
+            "value": 84.58508076843647
           },
           {
             "date": "2026-12-22",
-            "value": 88.03570440750293
+            "value": 87.8362804346455
           },
           {
             "date": "2026-12-23",
-            "value": 86.8420831126291
+            "value": 86.64979216408261
           },
           {
             "date": "2026-12-24",
-            "value": 88.91296779391583
+            "value": 88.71438011445913
           },
           {
             "date": "2026-12-25",
-            "value": 89.35851505876583
+            "value": 89.1564663211476
           },
           {
             "date": "2026-12-26",
-            "value": 87.85600485226108
+            "value": 87.65615560441695
           },
           {
             "date": "2026-12-27",
-            "value": 86.99315901984556
+            "value": 86.79396724615584
           },
           {
             "date": "2026-12-28",
-            "value": 85.00038553996167
+            "value": 85.78064662759044
+          },
+          {
+            "date": "2026-12-29",
+            "value": 85.71600678104964
           }
         ],
-        "return_pct": -14.99961446003833
+        "return_pct": -14.283993218950357
       },
       "L1": {
         "label": "L1",
@@ -8518,131 +8524,131 @@
         ],
         "points": [
           {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "value": 100.0
           },
           {
-            "date": "2026-11-29",
-            "value": 99.93035795724525
-          },
-          {
             "date": "2026-11-30",
-            "value": 101.98537590235894
+            "value": 102.06090700931095
           },
           {
             "date": "2026-12-01",
-            "value": 101.71697499398778
+            "value": 101.78931368694347
           },
           {
             "date": "2026-12-02",
-            "value": 100.17755594199306
+            "value": 100.24723761943044
           },
           {
             "date": "2026-12-03",
-            "value": 101.54051711520621
+            "value": 101.5907755621242
           },
           {
             "date": "2026-12-04",
-            "value": 90.41318890231187
+            "value": 90.42683251147854
           },
           {
             "date": "2026-12-05",
-            "value": 94.55491884723682
+            "value": 94.54616532647003
           },
           {
             "date": "2026-12-06",
-            "value": 96.78222572182192
+            "value": 96.78462186124825
           },
           {
             "date": "2026-12-07",
-            "value": 94.73321026751823
+            "value": 94.75261919617715
           },
           {
             "date": "2026-12-08",
-            "value": 92.815619783186
+            "value": 92.85048940916549
           },
           {
             "date": "2026-12-09",
-            "value": 93.61811586598513
+            "value": 93.6533951990482
           },
           {
             "date": "2026-12-10",
-            "value": 90.10109998009747
+            "value": 90.13124715998183
           },
           {
             "date": "2026-12-11",
-            "value": 90.96993604004322
+            "value": 90.99600691565233
           },
           {
             "date": "2026-12-12",
-            "value": 89.17317858671603
+            "value": 89.21037197235238
           },
           {
             "date": "2026-12-13",
-            "value": 89.42010637613001
+            "value": 89.45538725789272
           },
           {
             "date": "2026-12-14",
-            "value": 85.56264162670792
+            "value": 85.593647220983
           },
           {
             "date": "2026-12-15",
-            "value": 85.90509553733607
+            "value": 85.92649927770785
           },
           {
             "date": "2026-12-16",
-            "value": 85.22885086824098
+            "value": 85.25870404060655
           },
           {
             "date": "2026-12-17",
-            "value": 88.79999966219258
+            "value": 88.82638781400897
           },
           {
             "date": "2026-12-18",
-            "value": 91.82031698818169
+            "value": 91.8461816525421
           },
           {
             "date": "2026-12-19",
-            "value": 93.88009231747989
+            "value": 93.90611483479536
           },
           {
             "date": "2026-12-20",
-            "value": 91.98489937272703
+            "value": 92.00264636556317
           },
           {
             "date": "2026-12-21",
-            "value": 87.60509440420351
+            "value": 87.62578716080596
           },
           {
             "date": "2026-12-22",
-            "value": 91.87935263202927
+            "value": 91.88710178962756
           },
           {
             "date": "2026-12-23",
-            "value": 90.87915390416252
+            "value": 90.8879550147462
           },
           {
             "date": "2026-12-24",
-            "value": 93.46384989720086
+            "value": 93.46989293347886
           },
           {
             "date": "2026-12-25",
-            "value": 93.09084872894714
+            "value": 93.09931581295642
           },
           {
             "date": "2026-12-26",
-            "value": 91.10114320027365
+            "value": 91.10810048885783
           },
           {
             "date": "2026-12-27",
-            "value": 89.57054672628905
+            "value": 89.57767342520759
           },
           {
             "date": "2026-12-28",
-            "value": 87.97521063705346
+            "value": 89.46901175711898
+          },
+          {
+            "date": "2026-12-29",
+            "value": 89.36166056907315
           }
         ],
-        "return_pct": -12.024789362946535
+        "return_pct": -10.638339430926848
       },
       "L2": {
         "label": "L2",
@@ -8655,131 +8661,131 @@
         ],
         "points": [
           {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "value": 100.0
           },
           {
-            "date": "2026-11-29",
-            "value": 99.0880916432034
-          },
-          {
             "date": "2026-11-30",
-            "value": 100.7600971564441
+            "value": 101.68793795186208
           },
           {
             "date": "2026-12-01",
-            "value": 99.79524082770511
+            "value": 100.65862336021208
           },
           {
             "date": "2026-12-02",
-            "value": 97.401471906743
+            "value": 98.19423265303287
           },
           {
             "date": "2026-12-03",
-            "value": 101.76067044670262
+            "value": 102.77975434422756
           },
           {
             "date": "2026-12-04",
-            "value": 88.62618985901824
+            "value": 89.57267411209173
           },
           {
             "date": "2026-12-05",
-            "value": 107.9528719080561
+            "value": 109.7353417241879
           },
           {
             "date": "2026-12-06",
-            "value": 109.34294172333026
+            "value": 110.99746600559595
           },
           {
             "date": "2026-12-07",
-            "value": 104.76585735722365
+            "value": 106.29898851889398
           },
           {
             "date": "2026-12-08",
-            "value": 101.6668216691596
+            "value": 103.07002112831424
           },
           {
             "date": "2026-12-09",
-            "value": 97.94312743466394
+            "value": 99.20308214562367
           },
           {
             "date": "2026-12-10",
-            "value": 94.54319703280264
+            "value": 95.75724218957535
           },
           {
             "date": "2026-12-11",
-            "value": 93.96433080624062
+            "value": 95.13747696498692
           },
           {
             "date": "2026-12-12",
-            "value": 91.30716004312033
+            "value": 92.39360478759428
           },
           {
             "date": "2026-12-13",
-            "value": 92.16903401278458
+            "value": 93.28231899829544
           },
           {
             "date": "2026-12-14",
-            "value": 92.17089944482872
+            "value": 93.384899427955
           },
           {
             "date": "2026-12-15",
-            "value": 92.37747960782612
+            "value": 93.61279588013898
           },
           {
             "date": "2026-12-16",
-            "value": 90.52446061478773
+            "value": 91.61360763200989
           },
           {
             "date": "2026-12-17",
-            "value": 93.23384501133037
+            "value": 94.38027497736667
           },
           {
             "date": "2026-12-18",
-            "value": 98.45701979380219
+            "value": 99.73111322752607
           },
           {
             "date": "2026-12-19",
-            "value": 98.90919714942751
+            "value": 100.1994270588292
           },
           {
             "date": "2026-12-20",
-            "value": 102.73677027550033
+            "value": 104.2939779499792
           },
           {
             "date": "2026-12-21",
-            "value": 96.60042954996302
+            "value": 98.00165194736857
           },
           {
             "date": "2026-12-22",
-            "value": 105.13389457563214
+            "value": 106.73051553482215
           },
           {
             "date": "2026-12-23",
-            "value": 103.04694581296785
+            "value": 104.58204993348735
           },
           {
             "date": "2026-12-24",
-            "value": 111.3152611594865
+            "value": 113.156179764905
           },
           {
             "date": "2026-12-25",
-            "value": 109.04343423454058
+            "value": 110.78718488397882
           },
           {
             "date": "2026-12-26",
-            "value": 106.42375373491495
+            "value": 108.12715023750191
           },
           {
             "date": "2026-12-27",
-            "value": 103.06311723519426
+            "value": 104.6939625136783
           },
           {
             "date": "2026-12-28",
-            "value": 98.76108186014193
+            "value": 101.08638567437374
+          },
+          {
+            "date": "2026-12-29",
+            "value": 100.69158999325573
           }
         ],
-        "return_pct": -1.2389181398580718
+        "return_pct": 0.6915899932557323
       },
       "DEFI": {
         "label": "DEFI",
@@ -8796,131 +8802,131 @@
         ],
         "points": [
           {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "value": 100.0
           },
           {
-            "date": "2026-11-29",
-            "value": 99.38071709314085
-          },
-          {
             "date": "2026-11-30",
-            "value": 101.71028586370905
+            "value": 102.35142749049437
           },
           {
             "date": "2026-12-01",
-            "value": 102.06468491062243
+            "value": 102.7045368033875
           },
           {
             "date": "2026-12-02",
-            "value": 100.4159057839532
+            "value": 101.04863774060539
           },
           {
             "date": "2026-12-03",
-            "value": 97.1769228160774
+            "value": 97.78362991356319
           },
           {
             "date": "2026-12-04",
-            "value": 80.14418231183328
+            "value": 80.63613366154537
           },
           {
             "date": "2026-12-05",
-            "value": 77.39481693784458
+            "value": 77.90544864445832
           },
           {
             "date": "2026-12-06",
-            "value": 82.04180158937899
+            "value": 82.5767282727153
           },
           {
             "date": "2026-12-07",
-            "value": 80.7728603172802
+            "value": 81.30371389508736
           },
           {
             "date": "2026-12-08",
-            "value": 83.44408136371632
+            "value": 84.00948629720521
           },
           {
             "date": "2026-12-09",
-            "value": 84.20803311185267
+            "value": 84.76640678647723
           },
           {
             "date": "2026-12-10",
-            "value": 80.8560810842287
+            "value": 81.39155207234997
           },
           {
             "date": "2026-12-11",
-            "value": 82.45993996196862
+            "value": 82.99640763748725
           },
           {
             "date": "2026-12-12",
-            "value": 82.17656574277433
+            "value": 82.71328227553172
           },
           {
             "date": "2026-12-13",
-            "value": 83.23787676939511
+            "value": 83.78372392492852
           },
           {
             "date": "2026-12-14",
-            "value": 79.79834315603973
+            "value": 80.32190452778842
           },
           {
             "date": "2026-12-15",
-            "value": 79.00193246646037
+            "value": 79.53121147825968
           },
           {
             "date": "2026-12-16",
-            "value": 79.67730178055128
+            "value": 80.21999395478569
           },
           {
             "date": "2026-12-17",
-            "value": 84.50260410927109
+            "value": 85.0981663842842
           },
           {
             "date": "2026-12-18",
-            "value": 88.06718827393104
+            "value": 88.69478404227904
           },
           {
             "date": "2026-12-19",
-            "value": 91.52017137964913
+            "value": 92.18746617156143
           },
           {
             "date": "2026-12-20",
-            "value": 88.14539280173403
+            "value": 88.78301908642965
           },
           {
             "date": "2026-12-21",
-            "value": 85.65133772504456
+            "value": 86.2641770919672
           },
           {
             "date": "2026-12-22",
-            "value": 87.8618104559342
+            "value": 88.48347948237745
           },
           {
             "date": "2026-12-23",
-            "value": 88.17755694307283
+            "value": 88.8112453196365
           },
           {
             "date": "2026-12-24",
-            "value": 90.17402945209417
+            "value": 90.82253067204849
           },
           {
             "date": "2026-12-25",
-            "value": 91.15605340390462
+            "value": 91.80859362188117
           },
           {
             "date": "2026-12-26",
-            "value": 90.98592065789384
+            "value": 91.64016980368109
           },
           {
             "date": "2026-12-27",
-            "value": 89.61493668431194
+            "value": 90.25370451018088
           },
           {
             "date": "2026-12-28",
-            "value": 87.04051218941034
+            "value": 90.8200426844041
+          },
+          {
+            "date": "2026-12-29",
+            "value": 90.56008017559496
           }
         ],
-        "return_pct": -12.959487810589664
+        "return_pct": -9.439919824405038
       },
       "MEME": {
         "label": "MEME",
@@ -8934,131 +8940,131 @@
         ],
         "points": [
           {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "value": 100.0
           },
           {
-            "date": "2026-11-29",
-            "value": 100.92252928946736
-          },
-          {
             "date": "2026-11-30",
-            "value": 103.96485446609832
+            "value": 103.01829519219687
           },
           {
             "date": "2026-12-01",
-            "value": 102.1036252846023
+            "value": 101.18079193853909
           },
           {
             "date": "2026-12-02",
-            "value": 100.4907993674958
+            "value": 99.58742274066833
           },
           {
             "date": "2026-12-03",
-            "value": 98.30911546371316
+            "value": 97.4217007206787
           },
           {
             "date": "2026-12-04",
-            "value": 83.13895117035804
+            "value": 82.38687660821508
           },
           {
             "date": "2026-12-05",
-            "value": 85.23534069849076
+            "value": 84.45559940081608
           },
           {
             "date": "2026-12-06",
-            "value": 92.9117588414084
+            "value": 92.03508582850417
           },
           {
             "date": "2026-12-07",
-            "value": 93.05807288970466
+            "value": 92.18347823102367
           },
           {
             "date": "2026-12-08",
-            "value": 92.46753471968653
+            "value": 91.5830220033612
           },
           {
             "date": "2026-12-09",
-            "value": 92.7809283006762
+            "value": 91.89919757696003
           },
           {
             "date": "2026-12-10",
-            "value": 90.74809647044674
+            "value": 89.88184747228168
           },
           {
             "date": "2026-12-11",
-            "value": 91.15206615296928
+            "value": 90.29169705135111
           },
           {
             "date": "2026-12-12",
-            "value": 89.98512207947384
+            "value": 89.13833298189569
           },
           {
             "date": "2026-12-13",
-            "value": 90.81307892528629
+            "value": 89.94830129898178
           },
           {
             "date": "2026-12-14",
-            "value": 86.94093500152361
+            "value": 86.11179161419216
           },
           {
             "date": "2026-12-15",
-            "value": 85.34670839003435
+            "value": 84.5322742233492
           },
           {
             "date": "2026-12-16",
-            "value": 87.96066407821267
+            "value": 87.11603787853903
           },
           {
             "date": "2026-12-17",
-            "value": 91.6611754918128
+            "value": 90.78782058296257
           },
           {
             "date": "2026-12-18",
-            "value": 94.91030000856476
+            "value": 93.99728487823096
           },
           {
             "date": "2026-12-19",
-            "value": 98.54972181608919
+            "value": 97.60084514447588
           },
           {
             "date": "2026-12-20",
-            "value": 95.47367765727954
+            "value": 94.55259440433196
           },
           {
             "date": "2026-12-21",
-            "value": 92.34990138995697
+            "value": 91.45258191535675
           },
           {
             "date": "2026-12-22",
-            "value": 95.80632343728443
+            "value": 94.87843280640125
           },
           {
             "date": "2026-12-23",
-            "value": 94.06143623532351
+            "value": 93.15563666815937
           },
           {
             "date": "2026-12-24",
-            "value": 95.4708996619966
+            "value": 94.55480288598517
           },
           {
             "date": "2026-12-25",
-            "value": 95.89968606218804
+            "value": 94.98439124628486
           },
           {
             "date": "2026-12-26",
-            "value": 93.47607597908673
+            "value": 92.57886785154771
           },
           {
             "date": "2026-12-27",
-            "value": 91.92696611865294
+            "value": 91.04594120673606
           },
           {
             "date": "2026-12-28",
-            "value": 89.89572270239745
+            "value": 89.81865374263425
+          },
+          {
+            "date": "2026-12-29",
+            "value": 89.50110720250136
           }
         ],
-        "return_pct": -10.10427729760255
+        "return_pct": -10.498892797498641
       },
       "AI": {
         "label": "AI",
@@ -9070,131 +9076,131 @@
         ],
         "points": [
           {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "value": 100.0
           },
           {
-            "date": "2026-11-29",
-            "value": 99.94709792513171
-          },
-          {
             "date": "2026-11-30",
-            "value": 99.95917957213568
+            "value": 100.02734559197319
           },
           {
             "date": "2026-12-01",
-            "value": 98.28537990258155
+            "value": 98.34866341732537
           },
           {
             "date": "2026-12-02",
-            "value": 97.82084314226672
+            "value": 97.88392112713748
           },
           {
             "date": "2026-12-03",
-            "value": 94.86265178533122
+            "value": 94.91617025213196
           },
           {
             "date": "2026-12-04",
-            "value": 77.38366160754703
+            "value": 77.42244317102652
           },
           {
             "date": "2026-12-05",
-            "value": 76.3867261850682
+            "value": 76.41245207909954
           },
           {
             "date": "2026-12-06",
-            "value": 79.19608525761278
+            "value": 79.21037830962173
           },
           {
             "date": "2026-12-07",
-            "value": 78.33093399127198
+            "value": 78.35338940362203
           },
           {
             "date": "2026-12-08",
-            "value": 77.265431596341
+            "value": 77.29448731012535
           },
           {
             "date": "2026-12-09",
-            "value": 78.48102706528483
+            "value": 78.52871243067668
           },
           {
             "date": "2026-12-10",
-            "value": 75.90824572805214
+            "value": 75.94832885061918
           },
           {
             "date": "2026-12-11",
-            "value": 76.20264990657964
+            "value": 76.24083065468392
           },
           {
             "date": "2026-12-12",
-            "value": 75.67427739221598
+            "value": 75.70478165915975
           },
           {
             "date": "2026-12-13",
-            "value": 76.04494593556132
+            "value": 76.07415486453085
           },
           {
             "date": "2026-12-14",
-            "value": 72.60505989582902
+            "value": 72.6222375799571
           },
           {
             "date": "2026-12-15",
-            "value": 71.67164094558272
+            "value": 71.68379577762923
           },
           {
             "date": "2026-12-16",
-            "value": 73.49012380289888
+            "value": 73.49620143369161
           },
           {
             "date": "2026-12-17",
-            "value": 78.28552432705757
+            "value": 78.29007071090871
           },
           {
             "date": "2026-12-18",
-            "value": 82.22602160750378
+            "value": 82.27695789375548
           },
           {
             "date": "2026-12-19",
-            "value": 86.2405963938962
+            "value": 86.2679931472185
           },
           {
             "date": "2026-12-20",
-            "value": 80.80346989418203
+            "value": 80.83168333196264
           },
           {
             "date": "2026-12-21",
-            "value": 78.05595971850838
+            "value": 78.06400833742151
           },
           {
             "date": "2026-12-22",
-            "value": 79.96330387070248
+            "value": 79.9830310181292
           },
           {
             "date": "2026-12-23",
-            "value": 80.67338249397962
+            "value": 80.70668455333485
           },
           {
             "date": "2026-12-24",
-            "value": 82.47686596436009
+            "value": 82.53467852744168
           },
           {
             "date": "2026-12-25",
-            "value": 83.106151300306
+            "value": 83.14729285003459
           },
           {
             "date": "2026-12-26",
-            "value": 83.42683276225507
+            "value": 83.42957216264567
           },
           {
             "date": "2026-12-27",
-            "value": 81.70874302210655
+            "value": 81.70943782872268
           },
           {
             "date": "2026-12-28",
-            "value": 79.5919995769818
+            "value": 80.24546921462694
+          },
+          {
+            "date": "2026-12-29",
+            "value": 80.04812517664537
           }
         ],
-        "return_pct": -20.408000423018194
+        "return_pct": -19.95187482335463
       },
       "DEPIN": {
         "label": "DEPIN",
@@ -9206,131 +9212,131 @@
         ],
         "points": [
           {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "value": 100.0
           },
           {
-            "date": "2026-11-29",
-            "value": 99.88258570929075
-          },
-          {
             "date": "2026-11-30",
-            "value": 101.98628983542172
+            "value": 102.10336847333414
           },
           {
             "date": "2026-12-01",
-            "value": 101.37509994030599
+            "value": 101.4955030116963
           },
           {
             "date": "2026-12-02",
-            "value": 99.612605712013
+            "value": 99.72897359533971
           },
           {
             "date": "2026-12-03",
-            "value": 97.03604325976238
+            "value": 97.14870608840359
           },
           {
             "date": "2026-12-04",
-            "value": 80.68209072470259
+            "value": 80.79141171006444
           },
           {
             "date": "2026-12-05",
-            "value": 81.62522777106436
+            "value": 81.73713282264691
           },
           {
             "date": "2026-12-06",
-            "value": 84.64402540937259
+            "value": 84.75381059475983
           },
           {
             "date": "2026-12-07",
-            "value": 84.34508827251966
+            "value": 84.4635142456352
           },
           {
             "date": "2026-12-08",
-            "value": 83.7941584109289
+            "value": 83.91876354083583
           },
           {
             "date": "2026-12-09",
-            "value": 86.9413629837465
+            "value": 87.07754120120285
           },
           {
             "date": "2026-12-10",
-            "value": 84.51288252743625
+            "value": 84.64567933457481
           },
           {
             "date": "2026-12-11",
-            "value": 84.58258111382085
+            "value": 84.70612441815877
           },
           {
             "date": "2026-12-12",
-            "value": 83.99716828434134
+            "value": 84.12087163423826
           },
           {
             "date": "2026-12-13",
-            "value": 84.00853334072032
+            "value": 84.12515371832691
           },
           {
             "date": "2026-12-14",
-            "value": 79.72105896327037
+            "value": 79.83470082111461
           },
           {
             "date": "2026-12-15",
-            "value": 78.4295924977084
+            "value": 78.53627018490668
           },
           {
             "date": "2026-12-16",
-            "value": 79.79016523159831
+            "value": 79.89006232865617
           },
           {
             "date": "2026-12-17",
-            "value": 84.77353765043188
+            "value": 84.8706612770002
           },
           {
             "date": "2026-12-18",
-            "value": 88.03452491265352
+            "value": 88.11961301731051
           },
           {
             "date": "2026-12-19",
-            "value": 90.77135859027025
+            "value": 90.88390906360878
           },
           {
             "date": "2026-12-20",
-            "value": 87.78539652326768
+            "value": 87.892738700658
           },
           {
             "date": "2026-12-21",
-            "value": 85.20490876924585
+            "value": 85.29356078148479
           },
           {
             "date": "2026-12-22",
-            "value": 87.94988369391666
+            "value": 88.04315463617107
           },
           {
             "date": "2026-12-23",
-            "value": 85.91977249276505
+            "value": 86.0148433380541
           },
           {
             "date": "2026-12-24",
-            "value": 87.10862452791585
+            "value": 87.21271222519674
           },
           {
             "date": "2026-12-25",
-            "value": 87.66338551064894
+            "value": 87.76819774959357
           },
           {
             "date": "2026-12-26",
-            "value": 85.21749766605865
+            "value": 85.31442597815882
           },
           {
             "date": "2026-12-27",
-            "value": 84.2917878443383
+            "value": 84.39379344832362
           },
           {
             "date": "2026-12-28",
-            "value": 82.33775655157936
+            "value": 83.52345546105317
+          },
+          {
+            "date": "2026-12-29",
+            "value": 83.28148755197698
           }
         ],
-        "return_pct": -17.66224344842064
+        "return_pct": -16.71851244802302
       }
     },
     "unsupported": [
@@ -9342,53 +9348,46 @@
     "ok": true,
     "points": [
       {
-        "date": "2026-09-29",
-        "inflow_btc": 28302.36254991,
-        "outflow_btc": 26433.32263442,
-        "netflow_btc": 1869.0399154900006,
-        "ma7_btc": 1869.0399154900006
-      },
-      {
         "date": "2026-09-30",
         "inflow_btc": 20094.33904693,
         "outflow_btc": 24558.19711266,
         "netflow_btc": -4463.858065730001,
-        "ma7_btc": -1297.4090751200001
+        "ma7_btc": -4463.858065730001
       },
       {
         "date": "2026-10-01",
         "inflow_btc": 25840.51639189,
         "outflow_btc": 30196.19744482,
         "netflow_btc": -4355.681052930002,
-        "ma7_btc": -2316.833067723334
+        "ma7_btc": -4409.769559330001
       },
       {
         "date": "2026-10-02",
         "inflow_btc": 29853.0066675,
         "outflow_btc": 33160.62756788,
         "netflow_btc": -3307.6209003799995,
-        "ma7_btc": -2564.5300258875004
+        "ma7_btc": -4042.386673013334
       },
       {
         "date": "2026-10-03",
         "inflow_btc": 11665.42695857,
         "outflow_btc": 16605.95507745,
         "netflow_btc": -4940.528118879998,
-        "ma7_btc": -3039.729644486
+        "ma7_btc": -4266.92203448
       },
       {
         "date": "2026-10-04",
         "inflow_btc": 13724.1910604,
         "outflow_btc": 15887.16637805,
         "netflow_btc": -2162.97531765,
-        "ma7_btc": -2893.6039233466668
+        "ma7_btc": -3846.132691114
       },
       {
         "date": "2026-10-05",
         "inflow_btc": 28848.83966341,
         "outflow_btc": 31831.56558725,
         "netflow_btc": -2982.72592384,
-        "ma7_btc": -2906.335637702857
+        "ma7_btc": -3702.231563235
       },
       {
         "date": "2026-10-06",
@@ -9976,5 +9975,5 @@
     "method": "Exchange netflow = labeled-wallet inflow - labeled-wallet outflow. Positive = net coins moving to exchanges; negative = net coins leaving exchanges.",
     "note": null
   },
-  "crypto_intelligence_ext_generated_at": "2026-12-28T12:53:06.317649+00:00"
+  "crypto_intelligence_ext_generated_at": "2026-12-29T00:05:50.415911+00:00"
 }
